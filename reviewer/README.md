@@ -1,0 +1,54 @@
+# Shanghai typhoon risk R05 reviewer reproduction
+
+Extract this archive and run `python -B verify.py` with Python 3.11 or newer.
+The entry point needs the standard library and has no network calls. It writes
+recomputed CSV tables to `recomputed` and checks key numeric summaries against
+independently aggregated author outputs. Read `manifest.json` for SHA-256
+checksums, the catalogue names, and the mapping from configuration numbers to
+catalogue, seed, member count, scenario, loss method and defence profile.
+
+The compressed inputs contain event-level city results and district aggregates
+across the native, hourly and 5-seed by 3-size perturbation catalogues. They contain
+no building-level inventory, addresses, claims or listing records. The verifier
+checks all supplied event weights, the 16-district sums and compound loss
+accounting. It recomputes annual wind and surge components, district rankings and
+A/B/C contrasts for 1945–2023, 1980–2023 and 1995–2023. Costs use 2019 CNY. The
+surge contribution includes the joint adjustment. An event receives the parent's
+window-specific annual frequency divided by its archived number of members.
+The three profiles represent open boundaries, the idealised coastal crest,
+and the added idealised Huangpu protection.
+
+The open-profile factorial study uses annual district aggregates as its starting
+point for all 162 catalogue-by-window, propagation, wind onset and damage curve
+combinations on the matched four-use portfolio. The verifier recomputes relative
+losses per thousand, ordinal ranks, city shares, 54 paired changes in percentage
+points and strict upward crossings of half the total. The nine primary groups
+are also checked against the event-level reconstruction.
+
+See ACCESS.md and sources.csv for source locators and access restrictions.
+The verifier also runs cri/verify_cri.py on 372 processed monthly inputs, reconstructs
+the damage multiplier and monthly CRI, reruns the 24-order attribution, computes annual
+model/bulletin contrasts and retrospective fold errors, and runs the independent
+coupling, river-response, valuation and frequency/severity checks. See the module READMEs for their inputs.
+
+The package also provides the 1993–2023 monthly CRI and its H/E/V/D decomposition.
+The verifier checks that the four Shapley contributions reconstruct each index value,
+that the monthly dates are continuous, and that the December 2023 anchor matches the
+reported value. The decomposition is a historical output series, not a substitute for
+the upstream population, hazard and land-cover inputs used to estimate it.
+
+The index inputs are paired simulated paths. The verifier recomputes monthly
+quantiles for the pure housing alternative in the dynamic scenario and December
+2050 quantiles for its fixed hazard drift counterpart. It recomputes matched
+500-path index endpoints for the pure, fixed and dynamic tail-loss alternatives
+and their changes relative to the December 2023 index anchors and the 2050
+reference. The December 2023 anchors are frozen model inputs. CCHI for each
+path is the square root of the product of CRI and HSI.
+
+The tabular outputs support independent reconstruction of the plotted loss
+and index estimates. Wind-field, inundation and building-level loss generation,
+housing-price model estimation, forest plots or map production, and the complete
+stochastic uncertainty experiments require the author environment and inputs.
+Read the main paper and Supplementary Information for the data sources,
+limitations and geographic scope. The included model output tables contain
+derived summaries for reproducibility.

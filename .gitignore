@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+recomputed/
+upstream_cache/
+science/work/
+science/environment/active/

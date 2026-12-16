@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "objective": "Audit and test changes to sustained wind forcing without selecting a model against Yagi's property records.",
+  "catalogue": "The fixed R05 USA-preferred historical catalogue through the 2025 archive cutoff. No candidate adds or removes storm families for scoring.",
+  "station_ids": {
+    "583670": "Hongqiao",
+    "583211": "Pudong",
+    "583620": "Shanghai 583620",
+    "582650": "Lusi",
+    "584770": "Dinghai",
+    "548525": "Nantong",
+    "582390": "Ningbo",
+    "584570": "Xiaoshan",
+    "583213": "Zhoushan Airport"
+  },
+  "new_station_coverage_start": {
+    "583670": 1997, "583211": 2005, "583620": 1997, "582650": 1997,
+    "584770": 1997, "548525": 2005, "582390": 2005, "584570": 1997, "583213": 2011
+  },
+  "new_station_coverage_end": {"583213": 2014},
+  "noaa_reports": ["FM-12", "FM-15", "FM-16"],
+  "preferred_reports": ["FM-15", "FM-16", "FM-12"],
+  "matched_window_hours_each_side": 36,
+  "common_validation_time_step_hours": 0.5,
+  "maximum_time_offset_minutes": 10,
+  "eye_range_km": 300,
+  "validation_hazard_storage_floor_ms": 0.0,
+  "historical_hazard_storage_floor_ms": 17.5,
+  "structural_thresholds_ms": [23, 25.7, 28.5],
+  "primary_threshold_ms": 25.7,
+  "obs_wind_speed_factors": [1.0, 1.05, 1.11],
+  "yagi_id": "2018218N18134",
+  "candidate_order": [
+    "USA_H10_pressure_vmax", "USA_H10_reported_vmax", "USA_H08",
+    "CMA_H10_pressure_vmax", "USA_H10_450km"
+  ],
+  "stages": {
+    "development": "Hongqiao and Pudong, local year 1997–2014",
+    "new_geography": "Newly archived observations at sites outside Hongqiao/Pudong, 2015–2023 except Yagi",
+    "new_year": "All archived observations in 2025",
+    "diagnostic": "Yagi, the previously examined 2024 events, early new sites, and other records outside the three scoring partitions"
+  },
+  "selection_rule": "Require a lower storm-group-weighted mean station peak absolute error, lower storm-group-weighted in-range RMSE, and no greater 25.7 m/s false-negative count on the same continuation pairs in development and new_geography. In a group with a reference-threshold hit, report whether misses can actually be compared. Apply the same scoring conditions to the 2025-only set when it contains at least three independent groups. Positive threshold support in new_geography is necessary to replace the main wind model. Eligible candidates are ordered by development peak error, then development in-range RMSE, then the frozen candidate order. If none qualify retain the R05 H10 family and archive its uncensored diagnostic intensities. Yagi does not select a candidate.",
+  "full_window_rule": "Zero model wind outside calculated support is retained as a storm-only contribution. Absolute all-weather winds are checked separately from conditional in-range errors. Time matches and group membership are fixed across models.",
+  "declustering_rule": "Keep overlapping validation windows in the same storm cluster and give each cluster equal weight; keep Yagi as a diagnosis, never a fit target.",
+  "damage_rule": "Preserve the 25.7 m/s conventional structural baseline. Use weak-roof/window cases to diagnose separately observed component damage. A distinct component model or tree-impact model requires surveyed denominators and damage outcomes, or remains a scenario without central monetary attribution."
+}

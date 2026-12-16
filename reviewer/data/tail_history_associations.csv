@@ -1,0 +1,17 @@
+﻿tail_control,tail_window_type,date_scope,months,rank_levels,rank_adjacent_changes
+60m,trailing,all_available,145,0.69242245316,0.24894702998
+60m,trailing,matched_centered_window,121,0.70047419049,0.32316827557
+60m,centered_diagnostic,all_available,121,0.7717585693,0.21709146469
+60m,centered_diagnostic,matched_centered_window,121,0.7717585693,0.21709146469
+36m,trailing,all_available,145,0.6203865533,0.20874527771
+36m,trailing,matched_centered_window,133,0.56807214781,0.26366923555
+36m,centered_diagnostic,all_available,133,0.72075371604,0.19962119038
+36m,centered_diagnostic,matched_centered_window,133,0.72075371604,0.19962119038
+120m,trailing,all_available,145,-0.18889938592,0.021328671329
+120m,trailing,matched_centered_window,91,-0.35754100971,0.10742890069
+120m,centered_diagnostic,all_available,91,0.89098582577,0.43749434087
+120m,centered_diagnostic,matched_centered_window,91,0.89098582577,0.43749434087
+60m_omit_muifa,trailing,all_available,145,0.61091954023,0.28085362913
+60m_omit_muifa,trailing,matched_centered_window,121,0.70047419049,0.32316827557
+60m_omit_muifa,centered_diagnostic,all_available,121,0.60138870072,0.32336967845
+60m_omit_muifa,centered_diagnostic,matched_centered_window,121,0.60138870072,0.32336967845

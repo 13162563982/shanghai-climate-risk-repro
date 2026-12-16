@@ -1,0 +1,30 @@
+year,amount,scope,source_url,source_locator
+1995,,"statement of no surge disaster, monetary amount not tabulated",https://gc.mnr.gov.cn/201806/t20180619_1797998.html,附表及二（一）台风风暴潮；上海市没有发生台风风暴潮灾害，未给人民币金额
+1996,,Shanghai surge amount unavailable,https://gc.mnr.gov.cn/201806/t20180619_1797999.html,附表1受灾严重地区；第8号台风正文描述上海防汛墙渗漏、漫溢、倒灌及闸门
+1997,933662989.72993565,positive Shanghai surge amount,https://gc.mnr.gov.cn/201806/t20180619_1798000.html,附表1 中国海主要海洋灾害情况统计，上海行；9711号台风段经济损失约6亿元
+1998,,Shanghai surge amount unavailable,https://gc.mnr.gov.cn/201806/t20180619_1798001.html,9806号台风风暴潮灾：上海高桥最大增水103厘米；未给上海潮灾金额
+1999,,Shanghai surge amount unavailable,https://gc.mnr.gov.cn/201806/t20180619_1798002.html,风暴潮灾害统计为事件和分区材料；次年展望提及上海，未作为当年上海金额
+2000,209411334.55210239,positive Shanghai surge amount,https://gc.mnr.gov.cn/201806/t20180619_1798003.html,表1沿海省海洋灾害统计 上 海（1.5亿元）；表2风暴潮含近岸台风浪 上海市（1.4亿元）
+2001,,Shanghai surge amount unavailable,https://gc.mnr.gov.cn/201806/t20180619_1798004.html,表2 风暴潮（含近岸台风浪）灾害损失统计，未列上海
+2002,2976896.4889939968,positive Shanghai surge amount,https://gc.mnr.gov.cn/201806/t20180619_1798005.html,表2 潮灾影响地区—上海；16处防潮设施，表额0.02亿元、正文约210万元
+2003,,Shanghai surge amount unavailable,https://gc.mnr.gov.cn/201806/t20180619_1798006.html,表2 风暴潮（含近岸浪）灾害损失统计，未列上海；表1为全国灾种总表
+2004,20385833.778252359,positive Shanghai surge amount,https://gc.mnr.gov.cn/201806/t20180619_1798007.html,表2 风暴潮（含近岸浪）灾害损失统计，上海行0.14亿元；蒲公英、云娜正文
+2005,2492243257.535696,positive Shanghai surge amount,https://gc.mnr.gov.cn/201806/t20180619_1798008.html,表2 风暴潮（含近岸浪）灾害损失统计，上海行17.28亿元、房屋损毁1.64万间
+2006,,Shanghai surge amount unavailable,https://gc.mnr.gov.cn/201806/t20180619_1798009.html,表2 风暴潮（含近岸浪）灾害损失统计，未列上海
+2007,,Shanghai surge amount unavailable,https://gc.mnr.gov.cn/201806/t20180619_1798010.html,表2 风暴潮（含近岸浪）灾害损失统计，未列上海
+2008,,Shanghai surge amount unavailable,https://gc.mnr.gov.cn/201806/t20180619_1798011.html,表3 风暴潮（含近岸浪）灾害损失统计，七省区及合计，无上海；扫描附件M2008_04
+2009,,Shanghai surge amount unavailable,https://gc.mnr.gov.cn/201806/t20180619_1798012.html,表3 风暴潮含近岸浪年度表未列上海；表1上海市为海浪0.03亿元
+2010,,Shanghai surge amount unavailable,https://gc.mnr.gov.cn/201806/t20180619_1798014.html,表3 风暴潮含近岸浪年度表，未列上海
+2011,14509235.998226689,positive Shanghai surge amount,https://gc.mnr.gov.cn/201806/t20180619_1798015.html,表3 风暴潮含近岸浪 上海市；梅花正文上海水产养殖1.50千公顷、防波堤0.14千米、0.12亿元
+2012,7054461.8479666626,positive Shanghai surge amount,https://gc.mnr.gov.cn/201806/t20180619_1798016.html,表3 上海房屋损毁0间、防波堤0.30千米；表4海葵及正文上海600万元
+2013,0,zero inferred from explicit all-marine zero,https://gc.mnr.gov.cn/201806/t20180619_1798017.html,表3风暴潮年度表未列上海；表2注“河北、天津、上海海洋灾害未造成直接经济损失和人员死亡（含失踪）”
+2014,0,zero inferred from explicit all-marine zero,https://gc.mnr.gov.cn/201806/t20180619_1798018.html,表3未列上海（M2014_06）；表2主要海洋灾害上海行，无、0亿元（M2014_04）
+2015,5466328.1667557461,positive Shanghai surge amount,https://gc.mnr.gov.cn/201806/t20180619_1798019.html,表2风暴潮年度省表上海行（M2015_06）；0.05亿元，房屋损毁0间、海岸工程0.02千米
+2016,0,zero inferred from explicit all-marine zero,https://gc.mnr.gov.cn/201806/t20180619_1798020.html,表2未列上海（M2016_06）；表1主要海洋灾害上海行，无、0亿元（M2016_03）
+2017,0,zero inferred from explicit all-marine zero,https://gc.mnr.gov.cn/201806/t20180619_1798021.html,表2未列上海（M2017_06）；表1主要海洋灾害上海行，无、0亿元（M2017_03）
+2018,55346110.484780163,positive Shanghai surge amount,https://gi.mnr.gov.cn/201905/P020190510558818640482.pdf,PDF页8表1上海行致灾原因为风暴潮；页11表2上海行0.54亿元
+2019,3000000,positive Shanghai surge amount,https://gi.mnr.gov.cn/202004/P020200430592486753915.pdf,PDF页11表2上海行0.03亿元；页8表1致灾原因为风暴潮
+2020,0,zero inferred from explicit all-marine zero,https://gi.mnr.gov.cn/202104/P020210426570491980420.pdf,PDF页11表2未列上海；页8表1上海致灾原因为无，当年直接经济损失0万元
+2021,50007058.86962717,positive Shanghai surge amount,https://gi.mnr.gov.cn/202205/P020220507388929214813.pdf,PDF页11表2上海行5147.39万元；页12表3烟花、灿都
+2022,698146.79791546031,positive Shanghai surge amount,https://gi.mnr.gov.cn/202304/P020230412572202855422.pdf,PDF页13表3上海行，台风潮1次、温带潮0次、73.68万元
+2023,0,explicit 2023 zero,https://gi.mnr.gov.cn/202404/P020240429416932189100.pdf,PDF页13表3上海行，发生0次、0万元；页9表1亦为0

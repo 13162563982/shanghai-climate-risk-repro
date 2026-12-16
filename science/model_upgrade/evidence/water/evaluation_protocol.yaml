@@ -1,0 +1,16 @@
+protocol_version: 1
+observation_rules:
+  - "Model comparison is matched by station and UTC on a fixed common-support sample. Preserve observation kind, source, vertical datum and time standard."
+  - "Dong values remain unclassified as to absolute datum and are likely tide-bearing. Preserve original water levels. No meteorological residual ranking unless the tide removal is source-verified."
+  - "Dong 1997 with-minus-without-wind is a published model diagnostic, which does not serve as observations."
+  - "Use only the archived published digitized de-tided sequences for quantitative observed residual scoring. The track-only model and corrected station candidates use identical observations and times."
+  - "Report sample count, RMSE, MAE, signed bias, peak magnitude errors and time errors per storm/station and bootstrap or whole-storm robustness if sample supports it."
+  - "Both storms already informed earlier model review. External event evidence is diagnostic. No nonlinear parameter fitting for two storm records."
+  - "Use current shoreline and observed station coordinates for site diagnostic normals. Local river forcing remains distinct from offshore tide forcing."
+  - "A candidate must reduce both station RMSEs on this fixed support before consideration as a replacement, and still requires independent storm holdouts for central use."
+hydraulics:
+  - "A paired comparison uses the same physical source mask, topography, boundary stage trajectory, inland mask and elapsed overpass times."
+  - "Start with a finite-volume solver at a dry barrier and a dam-break/wet front, measure mass conservation and compare timestep or grid convergence before interpretation."
+  - "Revisit Pudong with a river-only forcing variant matching the synthetic legacy experiment. Document channel and geometry proxies. Do not treat model-vs-model comparison as historical validation."
+  - "Historic site validation needs the tide-gauge series and surveyed embankment/ground elevations tied to same datum, defensible upstream and downstream forcing, and contemporaneous defence operation records."
+  - "Compare the SAR mask only at its acquisition time. Its geometry and candidate class require either ground control or explicit model-to-proxy qualification."

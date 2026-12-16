@@ -1,0 +1,2358 @@
+{
+  "catalogues": [
+    {
+      "name": "native",
+      "event_path": "data/native_events.csv.gz",
+      "district_path": "data/native_districts.csv.gz",
+      "members_per_family": 1,
+      "configurations": [
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "all_high",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "all_high",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "all_high",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "all_low",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "all_low",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "all_low",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "directional",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "directional",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "directional",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "five_uses",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "five_uses",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "five_uses",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "higher_wind_onset",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "higher_wind_onset",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "higher_wind_onset",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "local_legacy_depth",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "local_legacy_depth",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "local_legacy_depth",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "local_runoff_kappa",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "local_runoff_kappa",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "local_runoff_kappa",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "lower_wind_onset",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "lower_wind_onset",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "lower_wind_onset",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "paired_offshore_tide",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "paired_offshore_tide",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "paired_offshore_tide",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "primary",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "scaled_connected",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "scaled_connected",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "scaled_connected",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "scaled_legacy_depth",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "scaled_legacy_depth",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "scaled_legacy_depth",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "stage_higher_0p5m",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "stage_higher_0p5m",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "stage_higher_0p5m",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "stage_higher_1m",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "stage_higher_1m",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "stage_higher_1m",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "stage_lower_1m",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "stage_lower_1m",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "stage_lower_1m",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "unscaled_connected",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "unscaled_connected",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "unscaled_connected",
+          "nodef"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "unscaled_legacy_depth",
+          "coastal_crest_only"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "unscaled_legacy_depth",
+          "full_defence"
+        ],
+        [
+          "native",
+          0,
+          0,
+          "hist_replay",
+          "unscaled_legacy_depth",
+          "nodef"
+        ]
+      ],
+      "event_records": 5457,
+      "district_event_records": 87312
+    },
+    {
+      "name": "hourly",
+      "event_path": "data/hourly_events.csv.gz",
+      "district_path": "data/hourly_districts.csv.gz",
+      "members_per_family": 1,
+      "configurations": [
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "all_high",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "all_high",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "all_high",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "all_low",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "all_low",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "all_low",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "directional",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "directional",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "directional",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "five_uses",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "five_uses",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "five_uses",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "higher_wind_onset",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "higher_wind_onset",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "higher_wind_onset",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "local_legacy_depth",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "local_legacy_depth",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "local_legacy_depth",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "local_runoff_kappa",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "local_runoff_kappa",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "local_runoff_kappa",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "lower_wind_onset",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "lower_wind_onset",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "lower_wind_onset",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "paired_offshore_tide",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "paired_offshore_tide",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "paired_offshore_tide",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "scaled_connected",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "scaled_connected",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "scaled_connected",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "scaled_legacy_depth",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "scaled_legacy_depth",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "scaled_legacy_depth",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "stage_higher_0p5m",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "stage_higher_0p5m",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "stage_higher_0p5m",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "stage_higher_1m",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "stage_higher_1m",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "stage_higher_1m",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "stage_lower_1m",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "stage_lower_1m",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "stage_lower_1m",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "unscaled_connected",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "unscaled_connected",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "unscaled_connected",
+          "nodef"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "unscaled_legacy_depth",
+          "coastal_crest_only"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "unscaled_legacy_depth",
+          "full_defence"
+        ],
+        [
+          "hourly",
+          0,
+          0,
+          "present_2023_baseline",
+          "unscaled_legacy_depth",
+          "nodef"
+        ]
+      ],
+      "event_records": 5457,
+      "district_event_records": 87312
+    },
+    {
+      "name": "n10_s54",
+      "event_path": "data/n10_s54_events.csv.gz",
+      "district_path": "data/n10_s54_districts.csv.gz",
+      "members_per_family": 11,
+      "configurations": [
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "all_high",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "all_high",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "all_high",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "all_low",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "all_low",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "all_low",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "directional",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "directional",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "directional",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "five_uses",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "five_uses",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "five_uses",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "higher_wind_onset",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "higher_wind_onset",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "higher_wind_onset",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "local_legacy_depth",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "local_legacy_depth",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "local_legacy_depth",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "local_runoff_kappa",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "local_runoff_kappa",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "local_runoff_kappa",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "lower_wind_onset",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "lower_wind_onset",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "lower_wind_onset",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "paired_offshore_tide",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "paired_offshore_tide",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "paired_offshore_tide",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "scaled_connected",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "scaled_connected",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "scaled_connected",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "scaled_legacy_depth",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "scaled_legacy_depth",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "scaled_legacy_depth",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "stage_higher_0p5m",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "stage_higher_0p5m",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "stage_higher_0p5m",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "stage_higher_1m",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "stage_higher_1m",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "stage_higher_1m",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "stage_lower_1m",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "stage_lower_1m",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "stage_lower_1m",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "unscaled_connected",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "unscaled_connected",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "unscaled_connected",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "unscaled_legacy_depth",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "unscaled_legacy_depth",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "present_2023_baseline",
+          "unscaled_legacy_depth",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "all_high",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "all_high",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "all_high",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "all_low",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "all_low",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "all_low",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "paired_offshore_tide",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "paired_offshore_tide",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "paired_offshore_tide",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "primary",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "stage_higher_1m",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "stage_higher_1m",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp245_ar6_primary",
+          "stage_higher_1m",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "all_high",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "all_high",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "all_high",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "all_low",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "all_low",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "all_low",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "paired_offshore_tide",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "paired_offshore_tide",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "paired_offshore_tide",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "primary",
+          "nodef"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "stage_higher_1m",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "stage_higher_1m",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          10,
+          "ssp585_ar6_primary",
+          "stage_higher_1m",
+          "nodef"
+        ]
+      ],
+      "event_records": 95337,
+      "district_event_records": 1525392
+    },
+    {
+      "name": "n10_s1501",
+      "event_path": "data/n10_s1501_events.csv.gz",
+      "district_path": "data/n10_s1501_districts.csv.gz",
+      "members_per_family": 11,
+      "configurations": [
+        [
+          "expanded",
+          1501,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          1501,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          1501,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 3531,
+      "district_event_records": 56496
+    },
+    {
+      "name": "n10_s2843",
+      "event_path": "data/n10_s2843_events.csv.gz",
+      "district_path": "data/n10_s2843_districts.csv.gz",
+      "members_per_family": 11,
+      "configurations": [
+        [
+          "expanded",
+          2843,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          2843,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          2843,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 3531,
+      "district_event_records": 56496
+    },
+    {
+      "name": "n10_s4181",
+      "event_path": "data/n10_s4181_events.csv.gz",
+      "district_path": "data/n10_s4181_districts.csv.gz",
+      "members_per_family": 11,
+      "configurations": [
+        [
+          "expanded",
+          4181,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          4181,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          4181,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 3531,
+      "district_event_records": 56496
+    },
+    {
+      "name": "n10_s7907",
+      "event_path": "data/n10_s7907_events.csv.gz",
+      "district_path": "data/n10_s7907_districts.csv.gz",
+      "members_per_family": 11,
+      "configurations": [
+        [
+          "expanded",
+          7907,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          7907,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          7907,
+          10,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 3531,
+      "district_event_records": 56496
+    },
+    {
+      "name": "n30_s54",
+      "event_path": "data/n30_s54_events.csv.gz",
+      "district_path": "data/n30_s54_districts.csv.gz",
+      "members_per_family": 31,
+      "configurations": [
+        [
+          "expanded",
+          54,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 9951,
+      "district_event_records": 159216
+    },
+    {
+      "name": "n30_s1501",
+      "event_path": "data/n30_s1501_events.csv.gz",
+      "district_path": "data/n30_s1501_districts.csv.gz",
+      "members_per_family": 31,
+      "configurations": [
+        [
+          "expanded",
+          1501,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          1501,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          1501,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 9951,
+      "district_event_records": 159216
+    },
+    {
+      "name": "n30_s2843",
+      "event_path": "data/n30_s2843_events.csv.gz",
+      "district_path": "data/n30_s2843_districts.csv.gz",
+      "members_per_family": 31,
+      "configurations": [
+        [
+          "expanded",
+          2843,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          2843,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          2843,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 9951,
+      "district_event_records": 159216
+    },
+    {
+      "name": "n30_s4181",
+      "event_path": "data/n30_s4181_events.csv.gz",
+      "district_path": "data/n30_s4181_districts.csv.gz",
+      "members_per_family": 31,
+      "configurations": [
+        [
+          "expanded",
+          4181,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          4181,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          4181,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 9951,
+      "district_event_records": 159216
+    },
+    {
+      "name": "n30_s7907",
+      "event_path": "data/n30_s7907_events.csv.gz",
+      "district_path": "data/n30_s7907_districts.csv.gz",
+      "members_per_family": 31,
+      "configurations": [
+        [
+          "expanded",
+          7907,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          7907,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          7907,
+          30,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 9951,
+      "district_event_records": 159216
+    },
+    {
+      "name": "n50_s54",
+      "event_path": "data/n50_s54_events.csv.gz",
+      "district_path": "data/n50_s54_districts.csv.gz",
+      "members_per_family": 51,
+      "configurations": [
+        [
+          "expanded",
+          54,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          54,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          54,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 16371,
+      "district_event_records": 261936
+    },
+    {
+      "name": "n50_s1501",
+      "event_path": "data/n50_s1501_events.csv.gz",
+      "district_path": "data/n50_s1501_districts.csv.gz",
+      "members_per_family": 51,
+      "configurations": [
+        [
+          "expanded",
+          1501,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          1501,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          1501,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 16371,
+      "district_event_records": 261936
+    },
+    {
+      "name": "n50_s2843",
+      "event_path": "data/n50_s2843_events.csv.gz",
+      "district_path": "data/n50_s2843_districts.csv.gz",
+      "members_per_family": 51,
+      "configurations": [
+        [
+          "expanded",
+          2843,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          2843,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          2843,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 16371,
+      "district_event_records": 261936
+    },
+    {
+      "name": "n50_s4181",
+      "event_path": "data/n50_s4181_events.csv.gz",
+      "district_path": "data/n50_s4181_districts.csv.gz",
+      "members_per_family": 51,
+      "configurations": [
+        [
+          "expanded",
+          4181,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          4181,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          4181,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 16371,
+      "district_event_records": 261936
+    },
+    {
+      "name": "n50_s7907",
+      "event_path": "data/n50_s7907_events.csv.gz",
+      "district_path": "data/n50_s7907_districts.csv.gz",
+      "members_per_family": 51,
+      "configurations": [
+        [
+          "expanded",
+          7907,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "coastal_crest_only"
+        ],
+        [
+          "expanded",
+          7907,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "full_defence"
+        ],
+        [
+          "expanded",
+          7907,
+          50,
+          "present_2023_baseline",
+          "primary",
+          "nodef"
+        ]
+      ],
+      "event_records": 16371,
+      "district_event_records": 261936
+    }
+  ],
+  "has_indices": true,
+  "has_factorial": true,
+  "format_version": 3,
+  "districts": [
+    "Baoshan",
+    "Changning",
+    "Chongming",
+    "Fengxian",
+    "Hongkou",
+    "Huangpu",
+    "Jiading",
+    "Jing'an",
+    "Jinshan",
+    "Minhang",
+    "Pudong",
+    "Putuo",
+    "Qingpu",
+    "Songjiang",
+    "Xuhui",
+    "Yangpu"
+  ],
+  "frequency_note": "Archive frequency is 1/(81 * members per family). Annual losses use the parent window length (79, 44 or 29 years) and divide by member count.",
+  "files": [
+    {
+      "path": "data/native_events.csv.gz",
+      "bytes": 149331,
+      "sha256": "0f9a1ab192538d37a9fdd5ce6369020cfb77d2efe689c8615c61e85184f0dd2a"
+    },
+    {
+      "path": "data/native_districts.csv.gz",
+      "bytes": 427105,
+      "sha256": "1ce716b54ff7c18deb65eb9c3790145c314361cbf65ed91006a798496a9d5680"
+    },
+    {
+      "path": "data/hourly_events.csv.gz",
+      "bytes": 150208,
+      "sha256": "acf5b65c485f497e9b28c4fbd823b8cfb69ee34c5f7501abd4a4cf66c08444f1"
+    },
+    {
+      "path": "data/hourly_districts.csv.gz",
+      "bytes": 448794,
+      "sha256": "3f6ecc6244977a4ac029944b67b646eadf114801a83dfb8e6e9bfd6da6e5823e"
+    },
+    {
+      "path": "data/n10_s54_events.csv.gz",
+      "bytes": 3487052,
+      "sha256": "c877608a39a33f2c60372c5d1fac53d704472c0c24287c79e3ceafec67395fab"
+    },
+    {
+      "path": "data/n10_s54_districts.csv.gz",
+      "bytes": 5938683,
+      "sha256": "3aafa5e447546d3bb6edfdc5a6d41c241901906fc15fc96750bdde5e2824ed08"
+    },
+    {
+      "path": "data/n10_s1501_events.csv.gz",
+      "bytes": 113503,
+      "sha256": "e44c6088f8605d32ed87f49e7635396d7f6fe19a3ad64ca22125f659069b8733"
+    },
+    {
+      "path": "data/n10_s1501_districts.csv.gz",
+      "bytes": 159465,
+      "sha256": "7651c73fa92383441395c0c502cdfa025b620b4f49e3425ba459b3472f8c1571"
+    },
+    {
+      "path": "data/n10_s2843_events.csv.gz",
+      "bytes": 114626,
+      "sha256": "765084d9bf34d1deab66ebf11fa9744a977f5a8233c0e4ef09f3d52e0fbd7d25"
+    },
+    {
+      "path": "data/n10_s2843_districts.csv.gz",
+      "bytes": 156034,
+      "sha256": "f42e337a5dd84cfaf039874967326bacc30e032e0c52d3530682b4f196fedbbe"
+    },
+    {
+      "path": "data/n10_s4181_events.csv.gz",
+      "bytes": 117778,
+      "sha256": "36d517316c373561d9cba2aaeb40903d447ea0fce0aca985a8f7c17175315949"
+    },
+    {
+      "path": "data/n10_s4181_districts.csv.gz",
+      "bytes": 175346,
+      "sha256": "5b38d6e582403f815b5eb7d07d4ce10f0b8f30c5fab9df5580381530f2a7c453"
+    },
+    {
+      "path": "data/n10_s7907_events.csv.gz",
+      "bytes": 113662,
+      "sha256": "1515bc0e1a09a04a43c92cf938485ac48c85fd717d619c1dc08aff89dde087df"
+    },
+    {
+      "path": "data/n10_s7907_districts.csv.gz",
+      "bytes": 158704,
+      "sha256": "53c24c602662a392f0ec2a1c420a935beba79b286a79f956563bf9248d3ada1d"
+    },
+    {
+      "path": "data/n30_s54_events.csv.gz",
+      "bytes": 311457,
+      "sha256": "b12890d8b962bfeb7b4bea48343ae0386a445e7b941fd3add375fb703edfe335"
+    },
+    {
+      "path": "data/n30_s54_districts.csv.gz",
+      "bytes": 451006,
+      "sha256": "499a6b5b18b8edefc1bd7dead48e22655c139a2d44426c3a9d50b5a4c620ba28"
+    },
+    {
+      "path": "data/n30_s1501_events.csv.gz",
+      "bytes": 304751,
+      "sha256": "98b25523eb392152a14446a3b3507a80150704749d4c693ff8daf99f76231a3b"
+    },
+    {
+      "path": "data/n30_s1501_districts.csv.gz",
+      "bytes": 424316,
+      "sha256": "5ff40dba15881c552644f08d3bbb993f610832c45e9146a06cefed93fb9c94d4"
+    },
+    {
+      "path": "data/n30_s2843_events.csv.gz",
+      "bytes": 311494,
+      "sha256": "2dd4c9c841868b37bf1cd876d406fe252d008a293fa13fe2082d175d2a92d0da"
+    },
+    {
+      "path": "data/n30_s2843_districts.csv.gz",
+      "bytes": 441164,
+      "sha256": "0b7a60bab27a5f9c8b57ec01ca0cf51dfe6a3e691f02a3bab3b18e027b2aca9e"
+    },
+    {
+      "path": "data/n30_s4181_events.csv.gz",
+      "bytes": 310954,
+      "sha256": "c64e2842854775035938130a3e1b2f70c835a909dbc172a7bf66236ad5ab5ae5"
+    },
+    {
+      "path": "data/n30_s4181_districts.csv.gz",
+      "bytes": 457273,
+      "sha256": "95a8a898f5d705d221ce1024fe9a309bc6f3ad84f00d701e7f5ead5039eb055e"
+    },
+    {
+      "path": "data/n30_s7907_events.csv.gz",
+      "bytes": 307453,
+      "sha256": "9e4bba3b418c6610a7273f83f4f4ee178860a70ef4e6de136d82461d84447acf"
+    },
+    {
+      "path": "data/n30_s7907_districts.csv.gz",
+      "bytes": 425983,
+      "sha256": "ccb948304c9e75f81fe19ed886892d0920d035d01a260727c9c98ebb836d0982"
+    },
+    {
+      "path": "data/n50_s54_events.csv.gz",
+      "bytes": 504911,
+      "sha256": "ec832639b8d01fccdbecbc654338e249ec2f8756548f480981841e95184f3498"
+    },
+    {
+      "path": "data/n50_s54_districts.csv.gz",
+      "bytes": 720286,
+      "sha256": "246ed0da885b7513fab37088e550e165fd2255b906dd5107a6039a3f5905a775"
+    },
+    {
+      "path": "data/n50_s1501_events.csv.gz",
+      "bytes": 501631,
+      "sha256": "becee0de4d69a03faf52cc42675ce8acd5401d4b9388b91f5b44d7841745cc9c"
+    },
+    {
+      "path": "data/n50_s1501_districts.csv.gz",
+      "bytes": 690390,
+      "sha256": "69b9d97160df7cf8d3bad47c79efb791fcca09adc3c246c804a8a2ff8edf267f"
+    },
+    {
+      "path": "data/n50_s2843_events.csv.gz",
+      "bytes": 504405,
+      "sha256": "ce6dca8ff1c5b4aed3ca9dd38acb80270d3b08397757adbab2c3c07678183723"
+    },
+    {
+      "path": "data/n50_s2843_districts.csv.gz",
+      "bytes": 699895,
+      "sha256": "46b7eb3e29901c082863b6b339c4a9e1792f967c5a4e943d96ede3b384b71737"
+    },
+    {
+      "path": "data/n50_s4181_events.csv.gz",
+      "bytes": 502706,
+      "sha256": "8247199b7e9081e5dfaec56744f230b3d913ce417c8a4fc7bd9bc47884190f48"
+    },
+    {
+      "path": "data/n50_s4181_districts.csv.gz",
+      "bytes": 712835,
+      "sha256": "87fce1e6366c13fc2ea2cc87effaec5fab638caee18ae5274cf879be86a26ee1"
+    },
+    {
+      "path": "data/n50_s7907_events.csv.gz",
+      "bytes": 496970,
+      "sha256": "1d86ba56a5cf567ff0df5093515a4f0544579b7d6dbf070510704d92f08c4237"
+    },
+    {
+      "path": "data/n50_s7907_districts.csv.gz",
+      "bytes": 681739,
+      "sha256": "348d1210438ca79a56d543deee6badb15bda2ace875e809b6f3a103a75de4b8b"
+    },
+    {
+      "path": "data/index_monthly_paths.csv.gz",
+      "bytes": 11271701,
+      "sha256": "3a6f2ac1e1f2ceaaf389d8f70703a78977e8dcaae45d0a770fe8480e5d78b7b1"
+    },
+    {
+      "path": "data/index_paired_endpoints.csv.gz",
+      "bytes": 175844,
+      "sha256": "be6b474e5eb7fa55b9c68ad5abae230750d99e579baf2fc2fcfb4beae4bfcf3a"
+    },
+    {
+      "path": "data/index_origin_2023.csv",
+      "bytes": 1123,
+      "sha256": "9f0d45ec70142fd63df8b729a68d57111367459b6d9408efb66253cbf8505809"
+    },
+    {
+      "path": "data/factorial_district.csv",
+      "bytes": 264812,
+      "sha256": "11fda6e74e7a4544d0fa7fcdb9c42827e738e8db40bf44a5adc6b8976ef293b6"
+    },
+    {
+      "path": "data/cri_historical_components.csv.gz",
+      "bytes": 17364,
+      "sha256": "aacdb5036cbdf3db111dabc1a659c47eddcb659042501806f4946edc0b549ca0"
+    },
+    {
+      "path": "upgrade_public.py",
+      "bytes": 6109,
+      "sha256": "12151e656e848b563767531a2297b337df60325eb1b66c9c25c39e0789e66ca4"
+    },
+    {
+      "path": "rates/checksums.json",
+      "bytes": 97,
+      "sha256": "bf80ed4f2d0cc1f188f125c84f86c61520683319ef2d5c820371ed189bce7f8f"
+    },
+    {
+      "path": "rates/rate_paths.csv.gz",
+      "bytes": 132965,
+      "sha256": "18f9414ccb82715abfa1c317a02ea1f63534328d3e2161883f59f26a1fba1a92"
+    },
+    {
+      "path": "rates/README.md",
+      "bytes": 2074,
+      "sha256": "6ed7689e261ad97fdaf9f1801fe97d07938a2ab1cc86274554fced9ecd9f57d6"
+    },
+    {
+      "path": "rates/verify_rate.py",
+      "bytes": 2412,
+      "sha256": "920620af63ea4e2b65b03aedda50ea9d45e3c9c6937a58a97d6efd71c04c0c9d"
+    },
+    {
+      "path": "cri/cri_monthly.csv",
+      "bytes": 27718,
+      "sha256": "542413027443e5b84b34c7d1cb75db81d4e474636b52c122092ee17e6c581394"
+    },
+    {
+      "path": "cri/verify_cri.py",
+      "bytes": 3883,
+      "sha256": "600146e2167a86f57c8d381d772203ada29d9b0b7bd8c941f19d8cc61648c24a"
+    },
+    {
+      "path": "coupling/checksums.json",
+      "bytes": 472,
+      "sha256": "240830e345cf2b779de63b39b86010de508c0e4a6ca930ca7b3d064822eecd6d"
+    },
+    {
+      "path": "coupling/event_district.csv.gz",
+      "bytes": 1451570,
+      "sha256": "6c46303a1dc7116ba3bc4d942e3dd95b8b75a376a3eca92a61d5c5f65aeae710"
+    },
+    {
+      "path": "coupling/kappa_designs.csv",
+      "bytes": 873,
+      "sha256": "272c613fd294732edbd69b37d83072949a13c9d16f8cfa20058a4f95c445a291"
+    },
+    {
+      "path": "coupling/kappa_extra.csv.gz",
+      "bytes": 12097,
+      "sha256": "0af6eb12b67bb8c6b15518f1f0cb2a8e6542f7c1743f3d011f5a610642f11ea8"
+    },
+    {
+      "path": "coupling/README.md",
+      "bytes": 2958,
+      "sha256": "0c9775aae9cc241f901d9aa98739226fabbb1709ee7fac4ef63f52888fece4e0"
+    },
+    {
+      "path": "coupling/river_extra.csv.gz",
+      "bytes": 1179,
+      "sha256": "e5eff05eb0405791374fbfe184856a3e47f9e932133d0b893b55c274e46622f3"
+    },
+    {
+      "path": "coupling/river_stage.csv.gz",
+      "bytes": 34436,
+      "sha256": "31b5ff16b3c2e4b3ec3f34db48887d446b5633b55c0d1932419a82ba4a7d0c9f"
+    },
+    {
+      "path": "coupling/verify_numeric.py",
+      "bytes": 8517,
+      "sha256": "eacbbb89376a647c7e66f62811d443edce12fdd0d470ff8d79f47e273e8dc640"
+    },
+    {
+      "path": "exposure/checksums.json",
+      "bytes": 283,
+      "sha256": "374da9b31cbe7d45ef0fb5dc44a436b831fa8e56ad1df54788db4cb21b176d64"
+    },
+    {
+      "path": "exposure/coverage.csv",
+      "bytes": 1241,
+      "sha256": "74774920264d17d451b002ea7d84c70385fefa75c2c9495229793e4d25430701"
+    },
+    {
+      "path": "exposure/district_exposure.csv",
+      "bytes": 8424,
+      "sha256": "97be12909079515984bde568329b7e31b90235b682204c5525225743349bbf1a"
+    },
+    {
+      "path": "exposure/district_year.csv.gz",
+      "bytes": 787407,
+      "sha256": "f990c3d20d6864a44b872aab734d403b7d9cec4fd08c78d097338086cdebe865"
+    },
+    {
+      "path": "exposure/README.md",
+      "bytes": 3064,
+      "sha256": "ee26cea43d20f9aaf3ed3611a9f775b9487ad883c2be3b5091f49c5b2f9b34ba"
+    },
+    {
+      "path": "exposure/verify_exposure.py",
+      "bytes": 4426,
+      "sha256": "93896446614c6ef50fc5b25535d68626ffa42e796b270cd7385b005bf36ea6e1"
+    },
+    {
+      "path": "data/regional_catalogue_diagnostics.csv",
+      "bytes": 91224,
+      "sha256": "bc418d4706c6b0a65f5d31dc1d005b7988f519fe6247c22b9ed190019864a9b9"
+    },
+    {
+      "path": "data/folds.csv",
+      "bytes": 16651,
+      "sha256": "0d24ccf4a4c42850b6e1772d699f783f30aa207ff3af4b3f00272fabf6575dbf"
+    },
+    {
+      "path": "data/building_inventory_by_district_use.csv",
+      "bytes": 7742,
+      "sha256": "907773ebe1454889fd2090e2802240bed0177c026853e97faa3e9900433469c2"
+    },
+    {
+      "path": "data/tail_history_associations.csv",
+      "bytes": 1259,
+      "sha256": "443d0f4da6d59a5c8726991574e038b4f9734072c0b32033bca3916be85fbcf8"
+    },
+    {
+      "path": "data/external_annual_robustness.csv",
+      "bytes": 128280,
+      "sha256": "704681c7fc1bc6f7ccae7f4276e369031acb2692a51c3f39b546f44c51abc586"
+    },
+    {
+      "path": "data/cri_case_settings.csv",
+      "bytes": 2021,
+      "sha256": "0c4dfe41f01ea732e3e675c3a870be40c8c6d899d64d087acc8b1e0a010ad3b4"
+    },
+    {
+      "path": "data/housing_parameter_contrasts.csv",
+      "bytes": 368,
+      "sha256": "b9bda1766dfa55e36793e203ee6585f98e8b3f10e5affba7d2658c97c7fc69d6"
+    },
+    {
+      "path": "data/bulletin.csv",
+      "bytes": 5590,
+      "sha256": "50e55fb4cf12a406738bb395a94070d7217ba0382914b15c0eec7e650caf8703"
+    },
+    {
+      "path": "sources.csv",
+      "bytes": 6824,
+      "sha256": "50e585762ff125172e21c60e3cbeba3abdb7a88619c14c84567fa7e771dfa1fe"
+    },
+    {
+      "path": "ACCESS.md",
+      "bytes": 2718,
+      "sha256": "6638d619ae6c6825cebcf6ff5c2fcd9eac192295b99bcd228647d54aa3774465"
+    },
+    {
+      "path": "expected.json",
+      "bytes": 6484492,
+      "sha256": "f6ffc2fd7c99f485deaab359e75262e27a5c8ddbc18d3c786711695d4a342a19"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 50654,
+      "sha256": "b6273caf0fe2773ca3bfcefa34c2a9e0ba3a2389435b0ef9b36b0f44e654d9f7"
+    }
+  ]
+}

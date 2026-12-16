@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite the study, software snapshot and data providers separately."
+title: "How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai"
+type: software
+version: 2.0.0
+authors:
+  - family-names: Zhu
+    given-names: Zhengjia
+  - family-names: Chen
+    given-names: Jian
+repository-code: https://github.com/13162563982/shanghai-climate-risk-repro

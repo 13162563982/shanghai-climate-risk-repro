@@ -1,0 +1,18 @@
+{
+  "revision": "R05 model upgrade",
+  "historical_windows_start": [1945,1980,1995],
+  "end_year": 2023,
+  "members_other_than_parent": [10,30,50],
+  "seeds": [54,1501,2843,4181,7907],
+  "primary_occupancies": ["Residence","Office","Business","Industry"],
+  "wind_candidate_requires": ["lower storm-weighted station peak MAE","lower storm-weighted in-range RMSE","no higher threshold miss rate"],
+  "unverified_wind_rule": "Native preferred-agency H10 with explicit wind archive threshold of 0.0001 m/s; apply 25.7 m/s only to structural wind damage.",
+  "wind_sensitivity_m_s": [23,25.7,28.5],
+  "tide_sampling_seed": 20261216,
+  "compound_main": "Physical depth, Tu/Ke affected floors, overlap; runoff and kappa diagnostic",
+  "flood_sources": "Separate coastal and Huangpu topology, layered barriers, common elevation for scenario coordinates, 0.10 m reporting threshold",
+  "adote": "Absolute stage and shoreline connectivity are scenario assumptions where survey data are incomplete. Historic hindcast requires common datum, dated forcing, observed protection and independent wet/dry evidence.",
+  "benchmarking": "Same cells, full boundary stage time series and source locations for local comparisons. Historical observations, external hydrodynamic products, constructed scenarios and unavailable information are identified separately.",
+  "reporting": "No tuning towards Yagi nonzero losses, legacy wind share or any target rank. Apply paired forcing and weights before opening the comparison.",
+  "absolute_price_year": 2019
+}

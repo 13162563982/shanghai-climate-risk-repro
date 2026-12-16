@@ -1,0 +1,37 @@
+# Shanghai typhoon risk — R05
+
+Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.0 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments.
+
+## Run the independent checks
+
+Use Python 3.11 or newer. The numerical checks use only the standard library. No network connection, Git LFS, environmental data downloads or previous releases are needed. From the checked-out repository root run
+
+```
+python -B check.py
+```
+
+`check.py` verifies sizes and SHA-256 in `PUBLIC_FILES.csv` and runs five independent review checks. To check bytes alone use `python -B check.py --files-only`. Computed tables appear in the corresponding `recomputed/` directories underneath `reviewer/`. See the reviewer README and nested numeric README for file definitions, units, experimental controls and coverage.
+
+1. The event-level verifier starts with simulated city and district losses, factorial district summaries, index anchors and paired paths. It checks catalogue weighting, the 16 districts, loss decomposition, inter-catalogue comparisons and conditional index summaries. Family weights in an analysis window use the number of calendar years in that window, including years without selected storms.
+2. The historical CRI check starts with 372 monthly processed city-level hazard, exposure and surface-cover components and the monthly model loss. It rebuilds smoothed damage feedback and checks the supplied D series. It uses 6 to 12 available months for the trailing average, June 1993 as 100 and all 24 orders for Shapley decomposition. The 367 monthly decompositions appear in `cri_and_contributions.csv`.
+3. The additional numeric check starts with district-event amounts and changes relative to the reference. It reproduces the separate coupling sweep, the Huangpu response correction, scenario comparisons and district rankings.
+
+4. The exposure check starts with district-year amounts and valuation control totals. It recomputes the city and 16-district results for alternative replacement costs, area and age configurations.
+
+5. The index sensitivity check recomputes both fixed and rematched joint medians from 500 paired simulation endpoints per design. These checks apply to the index, not to the annual physical loss estimate.
+
+## Data access
+
+- [Historical source register](provenance/legacy_sources.csv) covers provider access and excluded historical layers. A listed product may have been superseded. V1 inputs and previously released files are unnecessary for the reviewer checks.
+- [Upgrade sources](provenance/upgrade_sources.csv) identifies versions, checksums, roles and access limits. [Supporting evidence](provenance/evidence_sources.csv) lists source records for case studies and diagnostic data.
+- [Upstream retrieval table](provenance/upstream_downloads.csv) lists optional original sources, checksums and transfer sizes. Use `python -B download.py` to list the files without downloading. To retrieve a specific file run `python -B download.py --download --match 583620-99999-2018.gz`. Repeat with `--check` in place of `--download` for offline verification. Use a distinct substring or omit `--match` for the full list. Retrieved data stay under `upstream_cache/`. Provider updates may cause hash failures. Do not silently replace the vintage used in the study.
+
+The [CMAB v7 Shanghai archive](https://doi.org/10.6084/m9.figshare.27992417.v7) contains all 105 components of the 21 shapefile sets used for the building inventory. File 53799290 was matched to the author inputs by SHA-256. Run `python -B download.py --download --match CMAB-v7` to retrieve the 337,102,437-byte source and verify every member. DataCite records CC BY 4.0 whereas the Figshare v7 record leaves its licence fields blank. This project uses direct retrieval without mirroring the archive. Community attributes, construction-year matching and other derived assignments are separate inputs.
+
+## Scientific source and limits
+
+The [source guide](SCIENCE.md) identifies the original model modules and Windows environment locks. The code is provided for inspection and reuse subject to data access. The public calculation begins at the processed inputs described above. It does not rebuild the original meteorological products, storm ensemble, inundation and individual building losses, price model, all sensitivities or manuscript artwork from raw data. In particular, source-specific processing of temperature grids, community attributes, exact housing-price vintages, matching files and administrative layers must be obtained separately under provider terms. Neither public GSOD observations nor other commercial price editions have been shown to reproduce those processed inputs exactly.
+
+## Rights
+
+The inherited MIT notice in [LICENSE](LICENSE) covers the original software. The authors retain rights in new materials unless separately licensed. No licence to provider records is granted by the repository. The study-area figure uses NOAA ETOPO 2022, Natural Earth, geoBoundaries and OpenStreetMap. FABDEM is used in the numerical model, not as the figure basemap, and the original raster is not included. The author-created atlas PDF and PNG are presentation outputs. Rebuilding the spatial figure requires private building inventory inputs, which are absent from the public repository. Cite original data producers using the source registers.
