@@ -1,0 +1,29 @@
+{
+  "origin": "2023-12-01",
+  "training_last_month": "2023-12-01",
+  "holdout_first": "2024-01-01",
+  "holdout_last": "2025-06-01",
+  "development_one_step_months": 84,
+  "decision_rule": "parametric-null p<0.05, alternative converged, better development mean log score",
+  "selected": "diffusion",
+  "development_mean_log_score": {
+    "diffusion": 2.156650001516515,
+    "jump": 2.103498694225337
+  },
+  "primary_lrt": {
+    "origin": "2023-12-01",
+    "exclude_pandemic": false,
+    "n": 155,
+    "ll0": 354.8720412163948,
+    "ll1": 377.8253267319134,
+    "lr": 45.906571031037174,
+    "p_boot": 0.001,
+    "parametric_bootstrap_n": 999,
+    "lr_zero_boot_fraction": 0.6896896896896897,
+    "lr_solver_converged_fraction": 0.986986986986987,
+    "alternative_optimizer_verified": true,
+    "significant": true
+  },
+  "covariance": "paired moving blocks; main 12 months, sensitivity 6 and 24 months; 2000 fits each",
+  "currency": "monthly city-level second-hand price, CNY per m²"
+}

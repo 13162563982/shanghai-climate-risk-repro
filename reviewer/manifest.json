@@ -2191,8 +2191,8 @@
     },
     {
       "path": "upgrade_public.py",
-      "bytes": 6109,
-      "sha256": "12151e656e848b563767531a2297b337df60325eb1b66c9c25c39e0789e66ca4"
+      "bytes": 10575,
+      "sha256": "10ccd3008e11721b4921c048917d0c46c9a6886e7252f3ccbb17d347afae1b2a"
     },
     {
       "path": "rates/checksums.json",
@@ -2330,14 +2330,49 @@
       "sha256": "b9bda1766dfa55e36793e203ee6585f98e8b3f10e5affba7d2658c97c7fc69d6"
     },
     {
+      "path": "data/housing_association_blocks.csv",
+      "bytes": 314,
+      "sha256": "9289fba19f1b8aa99f7e6023e88ea8f0f5f2f4f9be36ebeec74b69c8910be260"
+    },
+    {
+      "path": "data/housing_serial_diagnostics.csv",
+      "bytes": 725,
+      "sha256": "42205af99f985db6731075a23e6a6b645b0f74e34a1eefc07ed3fe6226251f60"
+    },
+    {
+      "path": "data/housing_fixed_18.csv",
+      "bytes": 493,
+      "sha256": "ba28720a300d3875fbda69b4fbadaecbe767baf2d26206a21430acc74db6267c"
+    },
+    {
+      "path": "data/housing_forecast_scores.csv",
+      "bytes": 797,
+      "sha256": "0b202156f3a7e5592c10e03aa6ad2c9d8c0285d399ed866819935b2f20fccfc7"
+    },
+    {
+      "path": "data/housing_parameter_bootstrap.csv",
+      "bytes": 22240,
+      "sha256": "a7a2b88b154603f686cb4046855ebab2b945e99cba498445d3b2697ab82940b4"
+    },
+    {
+      "path": "data/housing_bootstrap_audit.csv",
+      "bytes": 795,
+      "sha256": "7ce14da0c116152ed35ad8819aaebc0b339a4c282d33eda53ef1978bc8e34692"
+    },
+    {
+      "path": "data/housing_model_selection.json",
+      "bytes": 1017,
+      "sha256": "2e0a16079201d806f7a6056387106c98496e7c4943e9c71927db99b6cd60a678"
+    },
+    {
       "path": "data/bulletin.csv",
       "bytes": 5590,
       "sha256": "50e55fb4cf12a406738bb395a94070d7217ba0382914b15c0eec7e650caf8703"
     },
     {
       "path": "sources.csv",
-      "bytes": 6824,
-      "sha256": "50e585762ff125172e21c60e3cbeba3abdb7a88619c14c84567fa7e771dfa1fe"
+      "bytes": 7078,
+      "sha256": "7dfca7e376d328d44cbfe8acbe64b5dd028504e1fb41f3d892141c01e7727cc2"
     },
     {
       "path": "ACCESS.md",
@@ -2351,8 +2386,8 @@
     },
     {
       "path": "verify.py",
-      "bytes": 50654,
-      "sha256": "b6273caf0fe2773ca3bfcefa34c2a9e0ba3a2389435b0ef9b36b0f44e654d9f7"
+      "bytes": 51090,
+      "sha256": "215ff6bf829675efc40213088d12acb9923508717e4ed6ccb38f1e5accf3fde8"
     }
   ]
 }

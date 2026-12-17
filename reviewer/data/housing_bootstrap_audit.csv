@@ -1,0 +1,13 @@
+origin,exclude_pandemic,block_months,n_pairs,replicates,optimizer_converged_fraction,boundary_zero_rate_fraction,unresolved_numerical_fits,effective_block_shortened_for_short_segment
+2023-12-01,False,12,155,2000,0.9835,0.0125,33,False
+2023-12-01,False,6,155,2000,0.9825,0.013,35,False
+2023-12-01,False,24,155,2000,0.9825,0.0125,35,False
+2023-12-01,True,12,107,2000,0.981,0.187,38,False
+2023-12-01,True,6,107,2000,0.977,0.2545,46,False
+2023-12-01,True,24,107,2000,0.9625,0.1135,75,False
+2025-06-01,False,12,173,2000,0.9875,0.006,25,False
+2025-06-01,False,6,173,2000,0.9825,0.002,35,False
+2025-06-01,False,24,173,2000,0.984,0.0005,32,False
+2025-06-01,True,12,124,2000,0.989,0.12,22,False
+2025-06-01,True,6,124,2000,0.9905,0.1695,19,False
+2025-06-01,True,24,124,2000,0.977,0.0,46,True

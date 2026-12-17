@@ -780,6 +780,13 @@ the damage multiplier and monthly CRI, reruns the 24-order attribution, computes
 model/bulletin contrasts and retrospective fold errors, and runs the independent
 coupling, river-response, valuation and frequency/severity checks. See the module READMEs for their inputs.
 
+The archive includes aggregate housing-model diagnostics used in the revision:
+price-only correlation intervals for 6-, 12- and 24-month moving blocks, current
+145-month serial-dependence statistics, fixed-origin holdout scores, parameter
+bootstrap summaries, and fit-convergence and boundary counts. These are derived
+summaries; restricted provider price records are not included and cannot be
+reconstructed from this archive.
+
 The package also provides the 1993–2023 monthly CRI and its H/E/V/D decomposition.
 The verifier checks that the four Shapley contributions reconstruct each index value,
 that the monthly dates are continuous, and that the December 2023 anchor matches the

@@ -53,10 +53,42 @@ def run(root,manifest,out):
     if len(inventory)!=96 or sum(int(x['count']) for x in inventory)!=585033 or sum(int(x['source_l1']) for x in inventory)!=497848 or sum(int(x['source_l2']) for x in inventory)!=87185:
         raise ValueError('District-by-use inventory coverage failed')
     save(out/'building_inventory_by_district_use.csv',inventory)
-    return dict(annual=errors[0],later=errors[6],folds=r)
+    block=list(read(root/'data/housing_association_blocks.csv'))
+    if [int(r['block_months']) for r in block] != [6,12,24] or any(int(r['n'])!=145 for r in block):
+        raise ValueError('The three current price-only correlation block diagnostics are required')
+    if abs(float(block[0]['ci025'])-0.0571796238989356)>1e-10 or \
+       abs(float(block[1]['ci025'])+0.119718315487609)>1e-10 or \
+       abs(float(block[2]['ci025'])+0.371890671209107)>1e-10:
+        raise ValueError('Price-only correlation block intervals do not match the frozen results')
+    serial=list(read(root/'data/housing_serial_diagnostics.csv'))
+    if len(serial)!=9 or any(int(r['months'])!=145 for r in serial):
+        raise ValueError('The current CRI, price-only and dynamic-tail serial diagnostics are incomplete')
+    serial12={r['series']:r for r in serial if int(r['lag'])==12}
+    for key,value in [('CRI',0.6281251036807866),('Price only',-0.06200211035373474),('Dynamic tail',0.2222845294115289)]:
+        if key not in serial12 or abs(float(serial12[key]['acf'])-value)>1e-10:
+            raise ValueError('A current lag-12 autocorrelation does not match')
+    fixed=list(read(root/'data/housing_fixed_18.csv'))
+    fixed_score={r['model']:r for r in fixed}
+    if int(fixed_score['selected_diffusion']['n'])!=18 or \
+       abs(float(fixed_score['selected_diffusion']['rmse'])-0.142109503640089)>1e-10 or \
+       abs(float(fixed_score['last_price']['rmse'])-0.0660901747344323)>1e-10:
+        raise ValueError('Fixed-origin price scores do not match the documented holdout')
+    audit=list(read(root/'data/housing_bootstrap_audit.csv'))
+    current=[r for r in audit if r['origin']=='2023-12-01' and r['block_months']=='12']
+    if len(current)!=2:
+        raise ValueError('Expected full and pandemic-excluded price bootstrap audits')
+    full=next(r for r in current if r['exclude_pandemic']=='False')
+    excluded=next(r for r in current if r['exclude_pandemic']=='True')
+    if int(full['unresolved_numerical_fits'])!=33 or int(excluded['unresolved_numerical_fits'])!=38:
+        raise ValueError('Price fit convergence audit does not match')
+    return dict(annual=errors[0],later=errors[6],folds=r,
+                housing=dict(block_intervals=len(block),serial_rows=len(serial),
+                             fixed_origin_months=18,bootstrap_fit_audits=len(audit)))
 def stage(base,work,staging):
     import shutil
     import pandas as pd
+    import numpy as np
+    from scipy.stats import chi2
     F=base/'model_upgrade/finalization'
     files=[]
     def add(p,dest):
@@ -84,6 +116,37 @@ def stage(base,work,staging):
     files.append(inv)
     for f in ['tail_history_associations','external_annual_robustness','cri_case_settings','housing_parameter_contrasts']:
         add(work/('indices_diagnostics/'+f+'.csv'),'data/'+f+'.csv')
+    association=pd.read_csv(work/'indices/historical_association.csv').query(
+        "source=='listing' and segment=='all' and variant=='pure' and transform=='level' and block_months in [6,12,24]")
+    association[['source','variant','transform','block_months','n','rho','ci025','ci975']].to_csv(
+        staging/'data/housing_association_blocks.csv',index=False,float_format='%.17g',lineterminator='\n')
+    files.append(staging/'data/housing_association_blocks.csv')
+    history=pd.read_csv(work/'indices/historical_housing.csv')
+    serial=[]
+    for column,label in [('CRI','CRI'),('pure','Price only'),('dynamic','Dynamic tail')]:
+        values=history[column].to_numpy(dtype=float)
+        values=values-values.mean()
+        n=len(values)
+        denominator=float(values@values)
+        acf=[float(values[lag:]@values[:-lag]/denominator) for lag in range(1,13)]
+        for lag in (1,6,12):
+            q=n*(n+2)*sum(acf[k-1]**2/(n-k) for k in range(1,lag+1))
+            serial.append(dict(series=label,lag=lag,months=n,acf=acf[lag-1],Q=q,p=float(chi2.sf(q,lag))))
+    pd.DataFrame(serial).to_csv(staging/'data/housing_serial_diagnostics.csv',index=False,float_format='%.17g',lineterminator='\n')
+    files.append(staging/'data/housing_serial_diagnostics.csv')
+    hsi=base/'portable/legacy/planner-executor-documentations/manifests/S5-direct-R01/hsi'
+    fixed=base/'portable/legacy/终审_R03/indices/results/housing_fixed_18.csv'
+    for source,destination in [
+        (fixed,'data/housing_fixed_18.csv'),
+        (hsi/'forecast_scores.csv','data/housing_forecast_scores.csv'),
+        (hsi/'jump_parameters.csv','data/housing_parameter_bootstrap.csv'),
+        (hsi/'bootstrap_audit.csv','data/housing_bootstrap_audit.csv')
+    ]:
+        add(source,destination)
+    selection=json.loads((hsi/'model_selection.json').read_text(encoding='utf-8'))
+    target=staging/'data/housing_model_selection.json'
+    target.write_text(json.dumps(selection,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+    files.append(target)
     b=pd.read_csv(base/'results/closure/damage/annual_observation_status.csv')
     t=staging/'data/bulletin.csv'
     b[['year','reported_surge_2019_CNY','status','source_url','source_locator']].rename(columns={'reported_surge_2019_CNY':'amount','status':'scope'}).to_csv(t,index=False,lineterminator='\n',float_format='%.17g')
