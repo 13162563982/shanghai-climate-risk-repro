@@ -190,18 +190,28 @@ def render(work,edition):
     ax.legend(handles=[Line2D([0],[0],marker=m,color=c,mfc="white",label=l) for m,c,l in zip(["o","s","D"],COL,original.CATLABEL)],
               loc="upper center",bbox_to_anchor=(.51,1.56),ncol=3,fontsize=7)
     ax=block(fig,[.25,.12,.63,.29],"b","Model sensitivity for 1980–2023","x")
-    condition=[("primary","Shanghai, connected"),("higher_wind_onset","Higher wind onset"),
-               ("scaled_connected","Legacy 0.176, connected"),("unscaled_connected","Legacy unscaled, connected"),
-               ("local_legacy_depth","Shanghai, legacy inundation"),("paired_offshore_tide","Paired tide sensitivity")]
-    sel=reference(city).query("profile=='A' and start_year==1980")
-    for i,(method,label) in enumerate(condition):
-        t=sel.query("method==@method").set_index("catalogue").loc[["native","expanded"]]
+    # The legacy curves in tables/city.csv also activate runoff and coupling.
+    # Table 9 instead compares the curves with both adjustments switched off.
+    condition=[("connected",25.7,"Tu","Shanghai, connected"),
+               ("connected",28.5,"Tu","Higher wind onset"),
+               ("connected",25.7,"legacy_scaled","Legacy 0.176, connected"),
+               ("connected",25.7,"legacy_unscaled","Legacy unscaled, connected"),
+               ("legacy",25.7,"Tu","Shanghai, legacy inundation"),
+               (None,None,None,"Site setup and paired tide")]
+    factorial=pd.read_csv(work/"factorial/city.csv").query("start_year==1980")
+    tide=reference(city).query("profile=='A' and start_year==1980 and method=='paired_offshore_tide'")
+    for i,(propagation,onset,curve,label) in enumerate(condition):
+        rows=tide if propagation is None else factorial.loc[
+            (factorial.propagation==propagation)&(factorial.onset==onset)&(factorial.curve==curve)]
+        t=rows.set_index("catalogue",verify_integrity=True).loc[["native","expanded"]]
         x=t.wind_share.to_numpy()*100
+        np.testing.assert_allclose(x,100*t.wind/t.total,rtol=1e-9)
         ax.plot(x,[i,i],color=B,lw=1)
-        ax.scatter(x,[i,i],c=[A,WIND],marker="o",s=14,zorder=3)
+        for value,color,marker in zip(x,(COL[0],COL[2]),("o","D")):
+            ax.scatter(value,i,edgecolors=color,facecolors="white",marker=marker,s=16,linewidths=1,zorder=3)
     ax.axvline(50,color=A,lw=.7,ls="--")
     ax.set(xlim=(0,100),ylim=(len(condition)-.5,-.5),yticks=np.arange(len(condition)),
-           yticklabels=[x[1] for x in condition],xlabel="Wind share (%)")
+           yticklabels=[x[-1] for x in condition],xlabel="Wind share (%)")
     save(fig,4)
 
     fig=figure(85)
@@ -237,7 +247,8 @@ def render(work,edition):
     ax.set(ylabel="Change from June 1993 (points)")
     ax=block(fig,[.62,.61,.31,.26],"b","Bulletin loss versus index")
     ax.scatter(an.dynamic_ev_CRI_mean,an.surge_observation_cny2019/1e6,color=SEA,s=12)
-    ax.set(yscale="symlog",xlabel="Annual mean climate risk index",ylabel="Loss (million 2019 CNY)")
+    ax.set_yscale("symlog",linthresh=1.)
+    ax.set(xlabel="Annual mean climate risk index",ylabel="Loss (million 2019 CNY)")
     rho=an.dynamic_ev_CRI_mean.corr(an.surge_observation_cny2019,method="spearman")
     ax.text(.96,.92,f"ρ = {rho:.3f}\nn = {len(an)} years",transform=ax.transAxes,ha="right",va="top",fontsize=7)
     ax=block(fig,[.21,.14,.34,.26],"c","Climate and housing stress association","x")
