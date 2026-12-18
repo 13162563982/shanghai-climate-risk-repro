@@ -83,3 +83,5 @@ Version v2.0.12 adds dependence/README.md for Table U27 (historical estimates, a
 Version v2.0.13 adds composite/README.md for Table U28 (fixed-tail replay and monthly joint trajectories).
 
 Version v2.0.14 adds interaction/README.md for Table U29 (submitted defence replay and stage stress).
+
+Version v2.0.15 adds the matched astronomical tide switch in Supplementary Table U30. See tide/README.md.

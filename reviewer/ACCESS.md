@@ -31,3 +31,5 @@ U27 uses processed indices, ranks, simulated means and endpoints. See dependence
 U28 uses derived tail series, processed indices, ranks and simulated paths. See composite/README.md for source tables and limits.
 
 U29 uses city-level submitted-model outputs and event-by-district increments in the revised stage stress. See interaction/README.md for source tables and limits.
+
+U30 starts from modelled district-event losses and city event stage and wet-count summaries. No raw terrain, buildings, or prices are included.

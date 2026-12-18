@@ -857,6 +857,9 @@ def main() -> None:
         trace = runpy.run_path(str(root / "interaction/verify_interaction.py"))
         trace["write"](args.output)
         print("Verified Supplementary Table U29.", flush=True)
+        tide = runpy.run_path(str(root / "tide/verify_tide.py"))
+        tide["write"](args.output)
+        print("Verified Supplementary Table U30.", flush=True)
     else:
         parser.add_argument("--work", type=Path, default=ROOT / "model_upgrade/run")
         parser.add_argument("--output", type=Path, default=ROOT /
