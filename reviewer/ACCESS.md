@@ -27,3 +27,5 @@ U25 uses dimensionless index factors and paired endpoints. See drivers/README.md
 U26 uses derived indices, fitted bootstrap parameters and simulated endpoints. See housing/README.md for source tables and limits.
 
 U27 uses processed indices, ranks, simulated means and endpoints. See dependence/README.md for source tables and limits.
+
+U28 uses derived tail series, processed indices, ranks and simulated paths. See composite/README.md for source tables and limits.

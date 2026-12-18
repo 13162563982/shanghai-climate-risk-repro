@@ -1,6 +1,6 @@
 # Shanghai typhoon risk — R05
 
-Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.12 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
+Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.13 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
 
 ## Run the independent checks
 
@@ -146,3 +146,12 @@ grid with alternative estimates, and cross the price fit with the target window.
 See [inputs and limits](reviewer/dependence/README.md) and
 [design](science/model_upgrade/finalization/numeric/r2m5/protocol.md).
 The original monthly simulations and provider prices are excluded.
+
+## Fixed tail and the composite index (Table U28 and Figure S27)
+
+Run `python -B check.py` and optionally `python -B reviewer/composite/draw.py`
+with ReportLab. Replay the submitted fixed-tail endpoint comparison and rebuild
+the current monthly joint quantiles with price-only, fixed and dynamic housing
+definitions. See [inputs and limits](reviewer/composite/README.md) and
+[design](science/model_upgrade/finalization/numeric/r2m6/protocol.md).
+The original provider and building records are excluded.
