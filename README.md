@@ -1,6 +1,6 @@
 # Shanghai typhoon risk — R05
 
-Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.7 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
+Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.8 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
 
 ## Run the independent checks
 
@@ -97,3 +97,14 @@ vector pages. See [the source and reuse notes](reviewer/levels/README.md).
 The public calculation uses district aggregates and values adapted from
 Liang et al. (2026), https://doi.org/10.1371/journal.pone.0343974 (CC BY 4.0).
 Author-side regeneration needs upstream assets, terrain and wind checkpoints.
+
+## Retrospective loss comparison (Table U23 and Figure S24)
+
+Version v2.0.8 adds a 1995–2014 fit and a 2015–2023 evaluation against
+multisector reports. Neither scaling rule improves later agreement. The
+main model remains unscaled. Run `python -B check.py` for the fits, annual
+deviations, year omissions and 17 catalogues. Run
+`python -B reviewer/transfer/draw.py` with ReportLab for the vector pages.
+See [inputs, event sources and access limits](reviewer/transfer/README.md).
+City-level summaries and seven attributed CFDID rows (CC BY 4.0) support the comparison. Building identities,
+floor-level records and provider inputs are not released.

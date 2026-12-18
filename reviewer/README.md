@@ -69,3 +69,5 @@ Version v2.0.5 adds timing/README.md for the age and tail diagnostics in Table U
 Version v2.0.6 adds pairing/README.md for Table U21 and Figure S22.
 
 Version v2.0.7 adds levels/README.md for Table U22 and Figure S23.
+
+Version v2.0.8 adds transfer/README.md for Table U23 and Figure S24.

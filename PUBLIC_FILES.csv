@@ -1,10 +1,10 @@
 path,bytes,sha256,role
 .gitattributes,8,705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da,"Documentation, hashes or setup"
 .gitignore,89,13c6ec46620c56e807b4ae70c476b4de0ba072ea77fc34d11634afb21b1b598b,"Documentation, hashes or setup"
-CITATION.cff,426,e1fc24232d470dc46863073c7d241313fb3685e5cc816b7c5a598d88f4edf033,"Documentation, hashes or setup"
+CITATION.cff,426,fa7522dfb7f2d6c50d23136841ea39eafafcf4c319d9a0dfc40c102c3f2595be,"Documentation, hashes or setup"
 DATA_SOURCES.md,449,21d2fd80395fd20715702e1ed5471e781bf4a9ad205fbadad51bfd29ef0fe962,"Documentation, hashes or setup"
 LICENSE,1496,d927a37497bd3b56ca6740f32fbf020084f556ccfd3c5c2a3023fc18affb57fa,"Documentation, hashes or setup"
-README.md,10939,4fe5b3c1e1af2f07186759cbc147dc01edae50ce9ca737f53ef0e973782bf906,Run instructions and scope
+README.md,11603,6c1bbfa5f372bbf36e1b35fe188642e78b31a6319feca210cba3af12ed5af107,Run instructions and scope
 SCIENCE.md,2761,85c534e506435875e9a27dd4425283cd517f9ab1a37fcc21641fc495303546df,"Documentation, hashes or setup"
 check.py,1617,6721c660377f7e163ac761a7ab0d251d460fce86478dd9c5df2fba221e41d7d8,Author software
 district_age.py,2738,3e52a9c19ec8622c0fb70ea4dd4fc79eada5f214daaa3d86958298310cebd03d,Optional comparison of district ranks from public aggregates
@@ -14,8 +14,8 @@ provenance/evidence_sources.csv,13440,696a195a4e8aab8295162d3205ba676b2a8929d8af
 provenance/legacy_sources.csv,7479,5795d755d09e93899399f3261612bc1270726bcbdf71d3ae21ff66cecf4c8c7d,"Documentation, hashes or setup"
 provenance/upgrade_sources.csv,79738,e5deea91dd30c2f3acead89d85ea9c5c4d260495313cd4f687aaf53b4feae97b,"Documentation, hashes or setup"
 provenance/upstream_downloads.csv,40606,0363132d7f2ea1cf3228f43f6ba697c06fcd61b6ac476d81245d33cf7e3ac0af,"Documentation, hashes or setup"
-reviewer/ACCESS.md,3695,6edf9d422bf32d4200bb0603ebd202caa2fbe52b0edd67e535ad9bc07fd43003,Study output or control
-reviewer/README.md,4632,b91112a046772c9d81df1bd04aafbc118ee9f632c3333b00d08c4a3f955e5504,Study output or control
+reviewer/ACCESS.md,3846,acc3a847181f5c9ad8f90e08474edd4a771834e8d74794bf23d5521d1c8cc410,Study output or control
+reviewer/README.md,4702,2506dd607e9819268b7c0ae7e9df170ec627490464ca2e85575bc40bf4fa3450,Study output or control
 reviewer/allocation/README.md,1455,77ef9c0c68d3fe7ad9cebdf77e152fb3a7f1858c9e8c7db4c62cfcd3b689b4b4,Wind and surge attribution: review computation or aggregate
 reviewer/allocation/amplification.csv,54915,d6e8fb545893d244fea8ed8c9c7dc92f044ea812cff504d2b0a6ec48dbd0f8a1,Wind and surge attribution: review computation or aggregate
 reviewer/allocation/protocol.md,1550,f8b332243125da027f6d278a24099b779ef97d231d5db3b2ab2d45077919b4d7,Wind and surge attribution: review computation or aggregate
@@ -98,7 +98,7 @@ reviewer/levels/draw.py,9743,acb3f4f97ebc4eb048558685fc9f2c95276681036fa7f8ccceb
 reviewer/levels/liang.csv,182,1f31d22636f41c3f9495357188f2d36bff53d637a5f9cfab906f29274198e18e,Stage offset checks: review computation or aggregate
 reviewer/levels/loss.csv.gz,706630,2b3126a7d7a4a08748202ef31194ad17b15474fb36ab59b64e734d513d85c861,Stage offset checks: review computation or aggregate
 reviewer/levels/verify_levels.py,2768,56f372b68b573ba7cc6ec88b337458170a8d0f4ddb1c0e9269cc57f8dc424bbb,Stage offset checks: review computation or aggregate
-reviewer/manifest.json,57060,6c73ae7f57c056c6975eb6b8e5120e6bee8b81eae50c8ea643818b2a60599cd7,Study output or control
+reviewer/manifest.json,57990,e2d108b455ed2c1f92fa6623938d15e5a53c5532d252bcbab89d7ebaa9dc52f6,Study output or control
 reviewer/pairing/README.md,2099,82648db3a52e0c73f90f61faaef6aa7d3b2de12a52fd28b8f2b778cc8d973688,Simulation pairing checks: review computation or aggregate
 reviewer/pairing/draw.py,7183,602f94691411103bbad30ed7e8ccf56348b6e9994970b7e7c740ff3c955773e6,Simulation pairing checks: review computation or aggregate
 reviewer/pairing/simulated.csv,1492432,3df1277de1b4ea447cb8c212cfda99744e31380add46d7d380aa4ab79df44b5d,Simulation pairing checks: review computation or aggregate
@@ -120,8 +120,14 @@ reviewer/timing/README.md,1000,95a4f288d1a7577e9c7af3fac1335c0986073b8aa641cb515
 reviewer/timing/counts.csv,349,b9eb934b0d990a9eed42ff7ba5da965e29d04a27b6dec94f711c9efb231e7ea1,Age and window checks: review computation or aggregate
 reviewer/timing/ranks.csv,8862,1ba1b0669d1b4d5072e6d59ecbdff9cb806cbca1824d0fd2c422059d5a14ce67,Age and window checks: review computation or aggregate
 reviewer/timing/verify_timing.py,3715,d6bbdd9d111e332eb671d4f81341211d913021f6c79322f5b5790c75658fb68e,Age and window checks: review computation or aggregate
+reviewer/transfer/README.md,4080,95016f35eb794ed32904ab862148f32ece48e4388da528b137c72bdeed475baf,Retrospective loss comparison: review computation or aggregate
+reviewer/transfer/bounded.csv,132368,4195766f0e725fcd4ec4dc92c610af603f3d1fc85f8a84c8a7f39fa758b2a665,Retrospective loss comparison: review computation or aggregate
+reviewer/transfer/cfdid.csv,188,caf972ec758f84fc34c562d839cf2a16913c44606d9553d6eb25a0e47d4f8602,"Retrospective loss comparison: Cui et al. 2026 CFDID v1.1, CC BY 4.0, adapted rows"
+reviewer/transfer/draw.py,12541,179cc1e485237b5f5cd3f165906b86c2890d3ad74cf0ae2d7fc876f92626ed00,Retrospective loss comparison: review computation or aggregate
+reviewer/transfer/events.csv,5977,a28c49190fea3fca8b30e389f24e4b17b7b3c84f5f77ad5da6881ce2723d96f0,Retrospective loss comparison: review computation or aggregate
+reviewer/transfer/verify_transfer.py,6760,3fef2cc45b6b044c3b0036edabd2a4e105cbf52c97b0bc3b32b0aaae71983207,Retrospective loss comparison: review computation or aggregate
 reviewer/upgrade_public.py,10575,10ccd3008e11721b4921c048917d0c46c9a6886e7252f3ccbb17d347afae1b2a,Author software
-reviewer/verify.py,52242,429c43edc9693b803162eedd421bbc129ec1a9bd1d579218630100dcbfebac4c,Author software
+reviewer/verify.py,52421,9f9b6635df867b95d27d604b1698fa3e24f972dd7ebebcf495a68b4ec9b09899,Author software
 science/environment/install.py,3525,ae0ab1362c50df84f6be005a5af21346ba9715b4d17f8ecdce0915367dc379bf,Author software
 science/environment/runtime/sitecustomize.py,1951,48dda707b20d3e5766d83e5cfe0f8ae674fbe811ecd50ce9d3e6fef42c1a508b,Author software
 science/model_upgrade/evidence/water/evaluation_protocol.yaml,2259,132a34e19f0d237209fb866dc9c4b4b0092eb7ea8f28b40f20d6ae4347176db3,"Documentation, hashes or setup"
@@ -137,6 +143,11 @@ science/model_upgrade/finalization/numeric/r1m5/run.py,843,9b885424a0be40b55dede
 science/model_upgrade/finalization/numeric/r1m5/scan.py,2693,55270d78e3a311cbf8447cb0a92ddc92f44034a38b6f23e46cfee37d92d4e815,Wind and surge attribution: author code or protocol
 science/model_upgrade/finalization/numeric/r1minor/author.py,5416,611311052e46dd053cb2e36f4ba03b7cf62a1bb09e8dba930b813b27fa61e8ad,Age and window checks: author code or protocol
 science/model_upgrade/finalization/numeric/r1minor/curves.py,7169,0200b0b94c5c60da5a979d73139fa13a786e0ae5d8fc48e8b7ebc93b00bdcf18,Age and window checks: author code or protocol
+science/model_upgrade/finalization/numeric/r2m1/audit.py,2252,4d828615ccf8fffcdc9cf937785384468cddae9aa9dfcd3c249e4df3375e65d0,Retrospective loss comparison: author code or protocol
+science/model_upgrade/finalization/numeric/r2m1/check_direct.py,4704,13e557d87f99374d30723c89695a1fdafa906462a3e31a6e4e6409b9531fa649,Retrospective loss comparison: author code or protocol
+science/model_upgrade/finalization/numeric/r2m1/inputs.py,3140,adf1ef998e627eda0ea2df093abf6f111b737be7b201a92b49710cbd45d95ac1,Retrospective loss comparison: author code or protocol
+science/model_upgrade/finalization/numeric/r2m1/protocol.md,2117,8943cbc0d7138aa532cbe0551303696ef8fbe201b6085fd4bb714338bc6bb893,Retrospective loss comparison: author code or protocol
+science/model_upgrade/finalization/numeric/r2m1/run_check.py,867,3c06204e70771aa502d8977ba3f8da530c2ed77f8685e8c460b86335c27a8807,Retrospective loss comparison: author code or protocol
 science/model_upgrade/finalization/numeric/r2n1/author.py,3703,c65e28739e321bf078cacb63a4bf36f6876f5433b3c1708c049c5e54d1083f0a,Simulation pairing checks: author code or protocol
 science/model_upgrade/finalization/numeric/r2n2/extension.md,317,ee4c60a1f50fbd9680d7533f19e4e7408e7b42f6047b19094e30517aa3d16118,Stage offset checks: author code or protocol
 science/model_upgrade/finalization/numeric/r2n2/inputs.py,2266,fbedba83a6ff6b0a47a0125f370894c13fb8615074e2585726e58a2fbfbc4647,Stage offset checks: author code or protocol
