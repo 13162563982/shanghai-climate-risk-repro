@@ -1,6 +1,6 @@
 # Shanghai typhoon risk — R05
 
-Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.6 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
+Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.7 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
 
 ## Run the independent checks
 
@@ -86,3 +86,14 @@ supplementary pages. See [the pairing notes](reviewer/pairing/README.md).
 The public calculation uses simulated trajectories and summaries.
 The optional author script under science/model_upgrade/finalization/numeric/r2n1/
 requires a populated author workspace with access to the underlying data.
+
+## Water-level offsets and loss dominance (Table U22 and Figure S23)
+
+Version v2.0.7 compares annual wind and surge losses at 101 uniform offsets
+for three windows, three profiles and 17 catalogues. Run `python -B check.py`
+to recompute city totals, district rankings, area ratios and crossing brackets.
+With ReportLab installed, run `python -B reviewer/levels/draw.py` for the
+vector pages. See [the source and reuse notes](reviewer/levels/README.md).
+The public calculation uses district aggregates and values adapted from
+Liang et al. (2026), https://doi.org/10.1371/journal.pone.0343974 (CC BY 4.0).
+Author-side regeneration needs upstream assets, terrain and wind checkpoints.

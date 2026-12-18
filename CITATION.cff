@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Cite the study, software snapshot and data providers separately."
 title: "How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai"
 type: software
-version: 2.0.6
+version: 2.0.7
 date-released: 2026-12-18
 authors:
   - family-names: Zhu

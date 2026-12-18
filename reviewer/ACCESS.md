@@ -15,3 +15,5 @@ Table U19 uses aggregate simulation results and the existing paired endpoints. N
 The U20 additions are aggregate counts and index rank statistics. No building records, quotes or provider files are included.
 
 U21 adds model-generated path summaries and random permutation indices only. No price histories or building data.
+
+U22 adds district loss aggregates and a CC BY 4.0 adaptation of the Liang et al. tables. See levels/README.md for full attribution.

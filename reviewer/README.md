@@ -67,3 +67,5 @@ Version v2.0.4 adds the Table U19 attribution and denominator tests. See allocat
 Version v2.0.5 adds timing/README.md for the age and tail diagnostics in Table U20.
 
 Version v2.0.6 adds pairing/README.md for Table U21 and Figure S22.
+
+Version v2.0.7 adds levels/README.md for Table U22 and Figure S23.

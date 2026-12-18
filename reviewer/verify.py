@@ -833,6 +833,9 @@ def main() -> None:
         pairing = runpy.run_path(str(root / "pairing/verify_pairing.py"))
         pairing["write"](args.output)
         print("Verified Supplementary Table U21.", flush=True)
+        levels = runpy.run_path(str(root / "levels/verify_levels.py"))
+        levels["write"](args.output)
+        print("Verified Supplementary Table U22.", flush=True)
     else:
         parser.add_argument("--work", type=Path, default=ROOT / "model_upgrade/run")
         parser.add_argument("--output", type=Path, default=ROOT /
