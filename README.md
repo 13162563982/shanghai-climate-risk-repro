@@ -1,6 +1,6 @@
 # Shanghai typhoon risk — R05
 
-Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.2 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
+Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.3 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
 
 ## Run the independent checks
 
@@ -10,7 +10,7 @@ Use Python 3.11 or newer. The numerical checks use only the standard library. No
 python -B check.py
 ```
 
-`check.py` verifies sizes and SHA-256 in `PUBLIC_FILES.csv` and runs five independent review checks. To check bytes alone use `python -B check.py --files-only`. Computed tables appear in the corresponding `recomputed/` directories underneath `reviewer/`. See the reviewer README and nested numeric README for file definitions, units, experimental controls and coverage.
+`check.py` verifies sizes and SHA-256 in `PUBLIC_FILES.csv` and runs the independent review checks. To check bytes alone use `python -B check.py --files-only`. Computed tables appear in the corresponding `recomputed/` directories underneath `reviewer/`. See the reviewer README and nested numeric README for file definitions, units, experimental controls and coverage.
 
 1. The event-level verifier starts with simulated city and district losses, factorial district summaries, index anchors and paired paths. It checks catalogue weighting, the 16 districts, loss decomposition, inter-catalogue comparisons and conditional index summaries. Family weights in an analysis window use the number of calendar years in that window, including years without selected storms.
 2. The historical CRI check starts with 372 monthly processed city-level hazard, exposure and surface-cover components and the monthly model loss. It rebuilds smoothed damage feedback and checks the supplied D series. It uses 6 to 12 available months for the trailing average, June 1993 as 100 and all 24 orders for Shapley decomposition. The 367 monthly decompositions appear in `cri_and_contributions.csv`.
@@ -35,3 +35,11 @@ The [source guide](SCIENCE.md) identifies the original model modules and Windows
 ## Rights
 
 The inherited MIT notice in [LICENSE](LICENSE) covers the original software. The authors retain rights in new materials unless separately licensed. No licence to provider records is granted by the repository. The study-area figure uses NOAA ETOPO 2022, Natural Earth, geoBoundaries and OpenStreetMap. FABDEM is used in the numerical model, not as the figure basemap, and the original raster is not included. The author-created atlas PDF and PNG are presentation outputs. Rebuilding the spatial figure requires private building inventory inputs, which are absent from the public repository. Cite original data producers using the source registers.
+
+## Huangpu River sensitivity in Supplementary Table U18
+
+Version v2.0.3 adds the four-parameter tests and the paired original and corrected response curves. Running the main command also produces `reviewer/recomputed/huangpu_U18.json`. See [the input definitions](reviewer/river/README.md) and [the experiment protocol](reviewer/river/protocol.md).
+
+The verifier uses annual district losses and catalogue aggregates. It checks all 16 district sums, the matched catalogue comparisons, the effective reach bound and the defence contrasts under regional stages and a uniform 1 m increase. The counts describe a model grid with shared inputs. The threshold anchors and propagation distances have no independent historical calibration.
+
+The author-side scripts in `science/model_upgrade/finalization/numeric/river4` require the full upstream scientific workspace, including terrain and building inputs that are excluded from this release. The v2.0.2 baseline estimates and figures are unchanged.

@@ -2376,8 +2376,8 @@
     },
     {
       "path": "ACCESS.md",
-      "bytes": 3069,
-      "sha256": "6c58c4fed3079910844ef54eae0616a9fcdff91840549ce4e696555ea0139363"
+      "bytes": 3210,
+      "sha256": "7f92d81aa5b1c0befac843a32eb073fb809994edde603929dda383740d1332da"
     },
     {
       "path": "expected.json",
@@ -2386,8 +2386,53 @@
     },
     {
       "path": "verify.py",
-      "bytes": 51090,
-      "sha256": "215ff6bf829675efc40213088d12acb9923508717e4ed6ccb38f1e5accf3fde8"
+      "bytes": 51538,
+      "sha256": "fc712128463696e3ea3620baf523b8a999391baff3d4bb4737b3c4f63d9ef87c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4314,
+      "sha256": "c3f8ec650e3c1c12eac9216068924fde9c299259cd06e90e8a524a7e00fa8fdf"
+    },
+    {
+      "path": "river/city.csv",
+      "bytes": 587191,
+      "sha256": "86646bfa0f5ee526e94c6aa1c92f40e34adb1f08d415236350c0593c79e3592b"
+    },
+    {
+      "path": "river/district.csv",
+      "bytes": 11366972,
+      "sha256": "dbe01285b90fef317672060f96d5d630b14194b89951d77ec427cf7439f93053"
+    },
+    {
+      "path": "river/factorial.csv",
+      "bytes": 169362,
+      "sha256": "435f55c22fc3ffed2ffae81bee572955c54aab05a6db7b9c95d3e35d0630c2a7"
+    },
+    {
+      "path": "river/curve_ensemble.csv",
+      "bytes": 7360,
+      "sha256": "d1c52c491cd2ebcb1532307d855944608bae2ac5bfd6857987b5e40adafa1e5b"
+    },
+    {
+      "path": "river/verify_river.py",
+      "bytes": 5580,
+      "sha256": "e0c2bf5f0dcc8e6d9fc3684259b37ea3a9d560e41de49b93e379bf5749572a21"
+    },
+    {
+      "path": "river/protocol.md",
+      "bytes": 1845,
+      "sha256": "2513cb98c9411aa285aebb718bb867320d2926953843420de9b2b150ae456c7c"
+    },
+    {
+      "path": "river/summary.json",
+      "bytes": 5203,
+      "sha256": "bb02387d9e363f368d4205fa3dc73d4293ab929cd8c4621d9fd49d7b90781624"
+    },
+    {
+      "path": "river/README.md",
+      "bytes": 935,
+      "sha256": "4d2808990cbcc343a30a264133a8ab67f0c9a308c6f4d7a019408e1be3afcdcf"
     }
   ]
 }

@@ -59,3 +59,5 @@ stochastic uncertainty experiments require the author environment and inputs.
 Read the main paper and Supplementary Information for the data sources,
 limitations and geographic scope. The included model output tables contain
 derived summaries for reproducibility.
+
+This submission copy adds the Huangpu sensitivity analyses in Supplementary Table U18. The outputs start from simulated aggregates. See river/README.md. The baseline v2.0.2 public tag predates this addendum.
