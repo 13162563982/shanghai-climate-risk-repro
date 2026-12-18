@@ -13,3 +13,5 @@ The Huangpu addendum contains annual aggregate loss estimates and no terrain rou
 Table U19 uses aggregate simulation results and the existing paired endpoints. No source records were added.
 
 The U20 additions are aggregate counts and index rank statistics. No building records, quotes or provider files are included.
+
+U21 adds model-generated path summaries and random permutation indices only. No price histories or building data.

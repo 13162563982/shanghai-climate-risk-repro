@@ -1,6 +1,6 @@
 # Shanghai typhoon risk — R05
 
-Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.5 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
+Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.6 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
 
 ## Run the independent checks
 
@@ -76,3 +76,13 @@ draws Supplementary Figures S4, S5 and S12 from the model constants using
 NumPy and ReportLab. Run it with Python 3.11 or newer. It saves curves.pdf
 beside the script. The accompanying author.py depends on the complete local
 author workspace and source data, including upstream price and age inputs.
+
+## Trajectory means and monthly correlations (Table U21 and Figure S22)
+
+Version v2.0.6 compares five pairing rules with five seeds and two nested
+sample sizes. Run `python -B check.py` to rebuild the diagnostics, then
+`python -B reviewer/pairing/draw.py` with ReportLab to redraw the two
+supplementary pages. See [the pairing notes](reviewer/pairing/README.md).
+The public calculation uses simulated trajectories and summaries.
+The optional author script under science/model_upgrade/finalization/numeric/r2n1/
+requires a populated author workspace with access to the underlying data.

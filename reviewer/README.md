@@ -65,3 +65,5 @@ This submission copy adds the Huangpu sensitivity analyses in Supplementary Tabl
 Version v2.0.4 adds the Table U19 attribution and denominator tests. See allocation/README.md.
 
 Version v2.0.5 adds timing/README.md for the age and tail diagnostics in Table U20.
+
+Version v2.0.6 adds pairing/README.md for Table U21 and Figure S22.

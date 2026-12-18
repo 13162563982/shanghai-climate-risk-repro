@@ -830,6 +830,9 @@ def main() -> None:
         timing = runpy.run_path(str(root / "timing/verify_timing.py"))
         timing["write"](args.output)
         print("Verified Supplementary Table U20.", flush=True)
+        pairing = runpy.run_path(str(root / "pairing/verify_pairing.py"))
+        pairing["write"](args.output)
+        print("Verified Supplementary Table U21.", flush=True)
     else:
         parser.add_argument("--work", type=Path, default=ROOT / "model_upgrade/run")
         parser.add_argument("--output", type=Path, default=ROOT /
