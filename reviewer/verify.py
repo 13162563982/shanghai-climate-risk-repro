@@ -824,6 +824,9 @@ def main() -> None:
         assert json.loads(json.dumps(table)) == json.loads((root / "river/summary.json").read_text("utf8"))
         (args.output / "huangpu_U18.json").write_text(json.dumps(table, indent=2)+"\n", encoding="utf8")
         print("Verified Supplementary Table U18.", flush=True)
+        allocation = runpy.run_path(str(root / "allocation/verify_allocation.py"))
+        allocation["write"](args.output)
+        print("Verified Supplementary Table U19.", flush=True)
     else:
         parser.add_argument("--work", type=Path, default=ROOT / "model_upgrade/run")
         parser.add_argument("--output", type=Path, default=ROOT /

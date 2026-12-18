@@ -2376,8 +2376,8 @@
     },
     {
       "path": "ACCESS.md",
-      "bytes": 3210,
-      "sha256": "7f92d81aa5b1c0befac843a32eb073fb809994edde603929dda383740d1332da"
+      "bytes": 3320,
+      "sha256": "b76f9634d0febef20acf63d75d2031452994f4bf7a00da8e1ca7a270db319ae4"
     },
     {
       "path": "expected.json",
@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 51538,
-      "sha256": "fc712128463696e3ea3620baf523b8a999391baff3d4bb4737b3c4f63d9ef87c"
+      "bytes": 51725,
+      "sha256": "ba04216cb8e17ad3e44eccb2c0c348c5f09941460077ed442260f94d0bdea406"
     },
     {
       "path": "README.md",
-      "bytes": 4314,
-      "sha256": "c3f8ec650e3c1c12eac9216068924fde9c299259cd06e90e8a524a7e00fa8fdf"
+      "bytes": 4410,
+      "sha256": "f24c499ba090500920cb625c73e00db7c6ad1f218d3fe576375b1c060d187412"
     },
     {
       "path": "river/city.csv",
@@ -2433,6 +2433,36 @@
       "path": "river/README.md",
       "bytes": 935,
       "sha256": "4d2808990cbcc343a30a264133a8ab67f0c9a308c6f4d7a019408e1be3afcdcf"
+    },
+    {
+      "path": "allocation/water.csv",
+      "bytes": 65023,
+      "sha256": "7dfb3dcca3e5a4f7bb2cf710074e1bd1bca3b2666647960d9024cb0f4a489753"
+    },
+    {
+      "path": "allocation/water_factorial.csv",
+      "bytes": 132675,
+      "sha256": "ce03b25fb49e59a77edd317e35c95dab9f78dac28b82fc162030d42d455fa83b"
+    },
+    {
+      "path": "allocation/amplification.csv",
+      "bytes": 54915,
+      "sha256": "d6e8fb545893d244fea8ed8c9c7dc92f044ea812cff504d2b0a6ec48dbd0f8a1"
+    },
+    {
+      "path": "allocation/verify_allocation.py",
+      "bytes": 6584,
+      "sha256": "f327b04a18d205c582327366ac41acf644fd350aa696ce7b4bf10f9b8fcdac27"
+    },
+    {
+      "path": "allocation/protocol.md",
+      "bytes": 1550,
+      "sha256": "f8b332243125da027f6d278a24099b779ef97d231d5db3b2ab2d45077919b4d7"
+    },
+    {
+      "path": "allocation/README.md",
+      "bytes": 1455,
+      "sha256": "77ef9c0c68d3fe7ad9cebdf77e152fb3a7f1858c9e8c7db4c62cfcd3b689b4b4"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Shanghai typhoon risk — R05
 
-Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.3 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
+Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.4 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
 
 ## Run the independent checks
 
@@ -48,4 +48,16 @@ The author-side scripts in `science/model_upgrade/finalization/numeric/river4` r
 
 After downloading this revision, run `python -B district_age.py` from the repository root with Python 3.11 or newer. This additional check uses the unmodified v2.0.3 exposure files. It writes `recomputed/district_age.json`. The two community-year designs agree on matched residences and differ only on missing years. In each of 27 comparisons, the rank pairs list the oldest assignment first and the district-by-height mixture second. Keys ending in `_mix_vs_primary` compare CMAB first with the community mixture second. The three historical windows overlap. Counts across settings describe sensitivity, without probability weights.
 
-The standard workflow and v2.0.3 reviewer archive are unchanged. The optional calculation starts from aggregated district-year losses. It cannot verify the underlying building ages or reconstruct individual matches.
+The optional calculation starts from aggregated district-year losses. It cannot verify the underlying building ages or reconstruct individual matches.
+
+## Allocation of overlapping wind and surge damage (Table U19)
+
+Run `python -B check.py`. The new outputs in `reviewer/recomputed/` are
+`attribution_U19.json` and `attribution_pairs.csv`. They compare three accounting
+rules, recompute both avoided fractions and use paired paths for the two 2050
+comparisons. The additional inputs are annual model aggregates. See
+[the allocation guide](reviewer/allocation/README.md). The calculations require
+no restricted data. Rebuilding those aggregates in the author environment
+requires the U18 routes, U5 losses and the coupling audit. The scripts are
+under `science/model_upgrade/finalization/numeric/r1m5/`. Run `run.py` and
+`run.py --amplify` after those upstream stages.

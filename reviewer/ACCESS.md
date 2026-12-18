@@ -9,3 +9,5 @@ The included data are numerical research outputs, derived indicator inputs and t
 * Processed monthly indicators, district summaries and model event amounts permit the stated calculations without those source files. The program does not independently validate geocoding, imputation, hazard simulation, numerical hydrodynamics or original price fits. No access to an exact historical provider snapshot is guaranteed. This archive has no licensing effect on third-party material. No repository identifier for an unpublished release is implied.
 
 The Huangpu addendum contains annual aggregate loss estimates and no terrain routes, building records or private depth-survey observations.
+
+Table U19 uses aggregate simulation results and the existing paired endpoints. No source records were added.
