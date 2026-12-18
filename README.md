@@ -1,6 +1,6 @@
 # Shanghai typhoon risk — R05
 
-Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.9 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
+Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.10 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
 
 ## Run the independent checks
 
@@ -119,3 +119,12 @@ totals and a case check. Run `python -B check.py`, followed optionally by
 See [sources, assumptions and limits](reviewer/trace/README.md).
 The private exposure and hazard files required for an individual-building
 replay are excluded. The main catalogue estimates are unchanged.
+
+## Climate index attribution (Table U25 and Figure S25)
+
+Compare the earlier and revised indices, their annual trends, population
+and surface terms, matched 2050 scenarios and alternative hazard weights.
+Run `python -B check.py` and optionally `python -B reviewer/drivers/draw.py`
+with ReportLab. See [definitions and limits](reviewer/drivers/README.md).
+The [author protocol](science/model_upgrade/finalization/numeric/r2m3/protocol.md)
+documents the exploratory design. Shares describe a formula, not damage causation.

@@ -21,3 +21,5 @@ U22 adds district loss aggregates and a CC BY 4.0 adaptation of the Liang et al.
 U23 uses city-level event aggregates and a CC BY 4.0 extract from Cui et al. (2026), CFDID v1.1. See transfer/README.md for source tables and limits.
 
 U24 uses reconstructed annual summaries, official bulletin locators and local wind reports. See trace/README.md for source tables and limits.
+
+U25 uses dimensionless index factors and paired endpoints. See drivers/README.md for source tables and limits.
