@@ -19,3 +19,5 @@ U21 adds model-generated path summaries and random permutation indices only. No 
 U22 adds district loss aggregates and a CC BY 4.0 adaptation of the Liang et al. tables. See levels/README.md for full attribution.
 
 U23 uses city-level event aggregates and a CC BY 4.0 extract from Cui et al. (2026), CFDID v1.1. See transfer/README.md for source tables and limits.
+
+U24 uses reconstructed annual summaries, official bulletin locators and local wind reports. See trace/README.md for source tables and limits.

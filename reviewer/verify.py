@@ -839,6 +839,9 @@ def main() -> None:
         transfer = runpy.run_path(str(root / "transfer/verify_transfer.py"))
         transfer["write"](args.output)
         print("Verified Supplementary Table U23.", flush=True)
+        trace = runpy.run_path(str(root / "trace/verify_trace.py"))
+        trace["write"](args.output)
+        print("Verified Supplementary Table U24.", flush=True)
     else:
         parser.add_argument("--work", type=Path, default=ROOT / "model_upgrade/run")
         parser.add_argument("--output", type=Path, default=ROOT /

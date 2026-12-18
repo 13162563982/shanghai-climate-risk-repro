@@ -71,3 +71,5 @@ Version v2.0.6 adds pairing/README.md for Table U21 and Figure S22.
 Version v2.0.7 adds levels/README.md for Table U22 and Figure S23.
 
 Version v2.0.8 adds transfer/README.md for Table U23 and Figure S24.
+
+Version v2.0.9 adds trace/README.md for Table U24 (historical calibration).

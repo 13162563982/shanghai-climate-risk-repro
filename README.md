@@ -1,6 +1,6 @@
 # Shanghai typhoon risk — R05
 
-Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.8 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
+Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.9 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
 
 ## Run the independent checks
 
@@ -108,3 +108,14 @@ deviations, year omissions and 17 catalogues. Run
 See [inputs, event sources and access limits](reviewer/transfer/README.md).
 City-level summaries and seven attributed CFDID rows (CC BY 4.0) support the comparison. Building identities,
 floor-level records and provider inputs are not released.
+
+## Historical calibration and local wind checks (Table U24)
+
+The earlier period fit and the production loss estimates used different
+settings. Version v2.0.9 adds an annual reporting reconciliation,
+a reconstruction using the rounded wind parameter, the earlier district
+totals and a case check. Run `python -B check.py`, followed optionally by
+`python -B reviewer/trace/draw.py` with ReportLab to redraw U24.
+See [sources, assumptions and limits](reviewer/trace/README.md).
+The private exposure and hazard files required for an individual-building
+replay are excluded. The main catalogue estimates are unchanged.
