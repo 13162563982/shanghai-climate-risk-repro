@@ -25,3 +25,5 @@ U24 uses reconstructed annual summaries, official bulletin locators and local wi
 U25 uses dimensionless index factors and paired endpoints. See drivers/README.md for source tables and limits.
 
 U26 uses derived indices, fitted bootstrap parameters and simulated endpoints. See housing/README.md for source tables and limits.
+
+U27 uses processed indices, ranks, simulated means and endpoints. See dependence/README.md for source tables and limits.

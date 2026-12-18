@@ -1,0 +1,10 @@
+# Historical targets and achieved correlations (U27)
+
+Run python -B verify.py in the reviewer folder (standard library, Python 3.11+).
+Optional vector table: python -B dependence/draw.py with ReportLab after verification.
+
+* monthly.csv contains derived city index values, no provider prices. The first two pairs come from the earlier baseline snapshot (20261016_212711) and submitted run (boundary_official_A_20261016_230820). The current pair uses price-only HSI. The alternative is the separately normalised secondary-dwelling-price index (U8, U12, U26). A rounded numerical match to an older Pearson coefficient cannot identify how the submitted constant was chosen.
+* submitted.csv contains 500 unpaired ranks of time means and synthetic endpoints per scenario. These reproduce the old Cholesky rank transform and December 2050 results. The full monthly percentile check uses the author archives only.
+* pre.csv supplies 324-month simulated HSI means for the fit through 2019 using a December 2023 origin and common scale. The climate means and full-fit paths are in pairing/simulated.csv. Housing endpoints are in housing/simulated.csv. The script checks all 1,000-path full-target reference and high medians against housing/rematched.csv.
+* Outputs dependence_history, dependence_submitted, dependence_scan and dependence_cross are CSV tables under recomputed. In the latter two, contrast is relative to that row's 2050 reference at fixed seed, size, fit and target. Both is the number of endpoint pairs strictly exceeding both marginal 90th percentiles. Rank error is achieved minus target. Two cells of the crossed design also appear in the scan. Repeats share draws.
+* These are team-generated statistics and simulated outputs under the repository terms. The original prices and restricted inputs are excluded. Rebuilding price fits and synthetic paths requires author-side inputs described in ACCESS.md. The supplied ranks and endpoints do not support a reconstruction of the entire submitted monthly simulation.

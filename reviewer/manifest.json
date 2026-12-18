@@ -2376,8 +2376,8 @@
     },
     {
       "path": "ACCESS.md",
-      "bytes": 4233,
-      "sha256": "a630dc0e1b223d8dfdea595b7f99bf55ae846a8f219bd39f0b7f67027030f975"
+      "bytes": 4355,
+      "sha256": "f11ccfb77dabec647c8365acdeac4013889920b120ca57267ce05bbbb333b703"
     },
     {
       "path": "expected.json",
@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 52930,
-      "sha256": "d528112a92381ad1b422623fe6f672788444f2775cf8eed0b8eab0bf39072b0f"
+      "bytes": 53107,
+      "sha256": "a328c6e5adba8840b31cdc43a76492bf067c7f568fbe240bbeb8ca345d7c6266"
     },
     {
       "path": "README.md",
-      "bytes": 4972,
-      "sha256": "667810dfbc10a87ed8ede54d7623ba1b31c802832387ffcab71214fe9eba282d"
+      "bytes": 5084,
+      "sha256": "6aa80679e0b0546bd0e0aba38afcd56aec8f6eff9d1e39b6632aa9343997b920"
     },
     {
       "path": "river/city.csv",
@@ -2673,6 +2673,36 @@
       "path": "housing/verify_housing.py",
       "bytes": 4288,
       "sha256": "d7812a060dbfc0490cd5cab9394f268948630a022ee84fe95181dc02429a9c6d"
+    },
+    {
+      "path": "dependence/README.md",
+      "bytes": 2023,
+      "sha256": "cfc345e097b4e077bbc599efd84540054297851b21e8148b2b3fc778ac47cb50"
+    },
+    {
+      "path": "dependence/draw.py",
+      "bytes": 8721,
+      "sha256": "220bee8b268ea66a39c7344de27fc2f9cf025434184891357be172155c371437"
+    },
+    {
+      "path": "dependence/monthly.csv",
+      "bytes": 20093,
+      "sha256": "e1fc2f9172c64964e004adfeb3b467031e03676709764d60fde99cee740c192b"
+    },
+    {
+      "path": "dependence/pre.csv",
+      "bytes": 136943,
+      "sha256": "c225b46fdaa143069c758facd9c1e5bdb97a3b07aa0c7e4c513854828ffc1fac"
+    },
+    {
+      "path": "dependence/submitted.csv",
+      "bytes": 85220,
+      "sha256": "96e95e8a4ed7bae738bbb33e5de8342cc7f8563bc1b12b9fb090b2e61d46608a"
+    },
+    {
+      "path": "dependence/verify_dependence.py",
+      "bytes": 4204,
+      "sha256": "ed1cabd1528898fa062778abf58ce6bc87ed7f055ccab0e1681048b0a62e43d2"
     }
   ]
 }
