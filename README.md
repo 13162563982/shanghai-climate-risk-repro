@@ -43,3 +43,9 @@ Version v2.0.3 adds the four-parameter tests and the paired original and correct
 The verifier uses annual district losses and catalogue aggregates. It checks all 16 district sums, the matched catalogue comparisons, the effective reach bound and the defence contrasts under regional stages and a uniform 1 m increase. The counts describe a model grid with shared inputs. The threshold anchors and propagation distances have no independent historical calibration.
 
 The author-side scripts in `science/model_upgrade/finalization/numeric/river4` require the full upstream scientific workspace, including terrain and building inputs that are excluded from this release. The v2.0.2 baseline estimates and figures are unchanged.
+
+## Optional district age comparison
+
+After downloading this revision, run `python -B district_age.py` from the repository root with Python 3.11 or newer. This additional check uses the unmodified v2.0.3 exposure files. It writes `recomputed/district_age.json`. The two community-year designs agree on matched residences and differ only on missing years. In each of 27 comparisons, the rank pairs list the oldest assignment first and the district-by-height mixture second. Keys ending in `_mix_vs_primary` compare CMAB first with the community mixture second. The three historical windows overlap. Counts across settings describe sensitivity, without probability weights.
+
+The standard workflow and v2.0.3 reviewer archive are unchanged. The optional calculation starts from aggregated district-year losses. It cannot verify the underlying building ages or reconstruct individual matches.

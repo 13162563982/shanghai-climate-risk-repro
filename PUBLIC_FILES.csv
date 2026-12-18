@@ -4,9 +4,10 @@ path,bytes,sha256,role
 CITATION.cff,426,948b6b6455ce25aab1b79e61f7e948359c08ee3ee0d56d391ed3be08de79efc1,"Documentation, hashes or setup"
 DATA_SOURCES.md,449,21d2fd80395fd20715702e1ed5471e781bf4a9ad205fbadad51bfd29ef0fe962,"Documentation, hashes or setup"
 LICENSE,1496,d927a37497bd3b56ca6740f32fbf020084f556ccfd3c5c2a3023fc18affb57fa,"Documentation, hashes or setup"
-README.md,7136,307b3d1ece0dcd23f1ca6251311760ea2b5200ff60df3ab1ecff3a9a3244f66f,"Documentation, hashes or setup"
+README.md,8031,13af7bacdcf280fde845a882174a9b36d75c66f43e83f6284dcc01c3041e63b1,Run instructions and scope
 SCIENCE.md,2761,85c534e506435875e9a27dd4425283cd517f9ab1a37fcc21641fc495303546df,"Documentation, hashes or setup"
 check.py,1617,6721c660377f7e163ac761a7ab0d251d460fce86478dd9c5df2fba221e41d7d8,Author software
+district_age.py,2738,3e52a9c19ec8622c0fb70ea4dd4fc79eada5f214daaa3d86958298310cebd03d,Optional comparison of district ranks from public aggregates
 download.py,3770,ed9093eda9b3b41bec8d6f8bb36ea004189288ee6d0fae710ccbc3242a0cacac,Author software
 provenance/cmab_sha256.csv,11854,97c3c4230838812d330d0cb8f591172ae4370acf09cf49c9f747da2ce805d6b3,"Documentation, hashes or setup"
 provenance/evidence_sources.csv,13440,696a195a4e8aab8295162d3205ba676b2a8929d8afefc0caa66d5afba46f39b1,"Documentation, hashes or setup"
