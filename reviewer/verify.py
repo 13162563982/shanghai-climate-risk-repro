@@ -854,6 +854,9 @@ def main() -> None:
         trace = runpy.run_path(str(root / "composite/verify_composite.py"))
         trace["write"](args.output)
         print("Verified Supplementary Table U28.", flush=True)
+        trace = runpy.run_path(str(root / "interaction/verify_interaction.py"))
+        trace["write"](args.output)
+        print("Verified Supplementary Table U29.", flush=True)
     else:
         parser.add_argument("--work", type=Path, default=ROOT / "model_upgrade/run")
         parser.add_argument("--output", type=Path, default=ROOT /

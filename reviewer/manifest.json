@@ -2376,8 +2376,8 @@
     },
     {
       "path": "ACCESS.md",
-      "bytes": 4486,
-      "sha256": "520c704e8fec184779e36bb1fa2145e8631a91af33bfdc32eca9a64505a4b0da"
+      "bytes": 4649,
+      "sha256": "3fd63b204728696f40fc39ab21e874401e63d9f78ba0fe4993bbcaaa2bebc03d"
     },
     {
       "path": "expected.json",
@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 53282,
-      "sha256": "45452754637eb020346008224ed87ff58d800f7654d5ae4825d35da8a066347f"
+      "bytes": 53461,
+      "sha256": "22af7f470f7b331875f5bf4c4a35ee462e71c84acf3dab9e450c12c6da4942b0"
     },
     {
       "path": "README.md",
-      "bytes": 5192,
-      "sha256": "53a6624962d5bee9831f2b8518eec24224d6c3f2699473e2593336d172da23c2"
+      "bytes": 5295,
+      "sha256": "f8381a14270664bc9d162c8074da8264457f60ca505e0bdff53057fddd8880a0"
     },
     {
       "path": "river/city.csv",
@@ -2738,6 +2738,31 @@
       "path": "composite/verify_composite.py",
       "bytes": 6391,
       "sha256": "76de4e170a20678e200074a917f0f53296eded062498885cdf4b98862b8af4b6"
+    },
+    {
+      "path": "interaction/README.md",
+      "bytes": 1701,
+      "sha256": "f33b9af1e6554be7d397bcc817a1e1ebc383f3af9cbc1059a845429b2070c83d"
+    },
+    {
+      "path": "interaction/draw.py",
+      "bytes": 6248,
+      "sha256": "bda9cc821345c476eedb3522b9501a00048cb0bf75d131384b7e137de0ff6c76"
+    },
+    {
+      "path": "interaction/stress_extra.csv.gz",
+      "bytes": 32848,
+      "sha256": "6911cc45026fa6000eb8e388dfe2cec7d6a52fd792ccee4813b21299e04e19dd"
+    },
+    {
+      "path": "interaction/v18_profiles.csv",
+      "bytes": 4393,
+      "sha256": "b7bcc0a580209e82f225c05bf2959b013176b74949a3a0713bebb1d1e77b14ca"
+    },
+    {
+      "path": "interaction/verify_interaction.py",
+      "bytes": 7031,
+      "sha256": "296beb0b86ebbb3cb7224c901d8d6e3770b67c773095d8fb37e4a00222dd4a9c"
     }
   ]
 }

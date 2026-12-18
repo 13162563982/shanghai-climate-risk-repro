@@ -29,3 +29,5 @@ U26 uses derived indices, fitted bootstrap parameters and simulated endpoints. S
 U27 uses processed indices, ranks, simulated means and endpoints. See dependence/README.md for source tables and limits.
 
 U28 uses derived tail series, processed indices, ranks and simulated paths. See composite/README.md for source tables and limits.
+
+U29 uses city-level submitted-model outputs and event-by-district increments in the revised stage stress. See interaction/README.md for source tables and limits.
