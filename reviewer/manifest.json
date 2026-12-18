@@ -2376,8 +2376,8 @@
     },
     {
       "path": "ACCESS.md",
-      "bytes": 3320,
-      "sha256": "b76f9634d0febef20acf63d75d2031452994f4bf7a00da8e1ca7a270db319ae4"
+      "bytes": 3447,
+      "sha256": "e9df7285763aab96251c937793d7bb930ba00718b215389d472c2f11e5c9ac7a"
     },
     {
       "path": "expected.json",
@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 51725,
-      "sha256": "ba04216cb8e17ad3e44eccb2c0c348c5f09941460077ed442260f94d0bdea406"
+      "bytes": 51896,
+      "sha256": "31e6fcf31278d1cc53439605beda2b5393620737886cad090232abfd08039a41"
     },
     {
       "path": "README.md",
-      "bytes": 4410,
-      "sha256": "f24c499ba090500920cb625c73e00db7c6ad1f218d3fe576375b1c060d187412"
+      "bytes": 4495,
+      "sha256": "3c9274ac51168eda7e8fa693d7caacc4315f93486f43a30b4bcf3c7c04631011"
     },
     {
       "path": "river/city.csv",
@@ -2463,6 +2463,26 @@
       "path": "allocation/README.md",
       "bytes": 1455,
       "sha256": "77ef9c0c68d3fe7ad9cebdf77e152fb3a7f1858c9e8c7db4c62cfcd3b689b4b4"
+    },
+    {
+      "path": "timing/counts.csv",
+      "bytes": 349,
+      "sha256": "b9eb934b0d990a9eed42ff7ba5da965e29d04a27b6dec94f711c9efb231e7ea1"
+    },
+    {
+      "path": "timing/ranks.csv",
+      "bytes": 8862,
+      "sha256": "1ba1b0669d1b4d5072e6d59ecbdff9cb806cbca1824d0fd2c422059d5a14ce67"
+    },
+    {
+      "path": "timing/verify_timing.py",
+      "bytes": 3715,
+      "sha256": "d6bbdd9d111e332eb671d4f81341211d913021f6c79322f5b5790c75658fb68e"
+    },
+    {
+      "path": "timing/README.md",
+      "bytes": 1000,
+      "sha256": "95a4f288d1a7577e9c7af3fac1335c0986073b8aa641cb515e64952ede765a50"
     }
   ]
 }

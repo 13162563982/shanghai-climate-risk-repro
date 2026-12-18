@@ -11,3 +11,5 @@ The included data are numerical research outputs, derived indicator inputs and t
 The Huangpu addendum contains annual aggregate loss estimates and no terrain routes, building records or private depth-survey observations.
 
 Table U19 uses aggregate simulation results and the existing paired endpoints. No source records were added.
+
+The U20 additions are aggregate counts and index rank statistics. No building records, quotes or provider files are included.

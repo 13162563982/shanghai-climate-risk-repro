@@ -63,3 +63,5 @@ derived summaries for reproducibility.
 This submission copy adds the Huangpu sensitivity analyses in Supplementary Table U18. The outputs start from simulated aggregates. See river/README.md. The baseline v2.0.2 public tag predates this addendum.
 
 Version v2.0.4 adds the Table U19 attribution and denominator tests. See allocation/README.md.
+
+Version v2.0.5 adds timing/README.md for the age and tail diagnostics in Table U20.

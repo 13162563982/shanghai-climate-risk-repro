@@ -1,6 +1,6 @@
 # Shanghai typhoon risk — R05
 
-Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.4 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
+Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.5 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
 
 ## Run the independent checks
 
@@ -61,3 +61,18 @@ no restricted data. Rebuilding those aggregates in the author environment
 requires the U18 routes, U5 losses and the coupling audit. The scripts are
 under `science/model_upgrade/finalization/numeric/r1m5/`. Run `run.py` and
 `run.py --amplify` after those upstream stages.
+
+## Age classification and historical timing (Supplementary Table U20)
+
+Version v2.0.5 adds a second endpoint for the centred and trailing window comparison.
+Run `python -B check.py` to compute `reviewer/recomputed/timing_U20.json` and
+`reviewer/recomputed/window_support.csv`. See [the timing notes](reviewer/timing/README.md).
+The event calculation uses simulated member records. The association check
+uses monthly rank statistics. The age checks use grouped counts. The underlying
+individual age records and provider prices remain subject to separate access.
+
+The optional `science/model_upgrade/finalization/numeric/r1minor/curves.py`
+draws Supplementary Figures S4, S5 and S12 from the model constants using
+NumPy and ReportLab. Run it with Python 3.11 or newer. It saves curves.pdf
+beside the script. The accompanying author.py depends on the complete local
+author workspace and source data, including upstream price and age inputs.

@@ -827,6 +827,9 @@ def main() -> None:
         allocation = runpy.run_path(str(root / "allocation/verify_allocation.py"))
         allocation["write"](args.output)
         print("Verified Supplementary Table U19.", flush=True)
+        timing = runpy.run_path(str(root / "timing/verify_timing.py"))
+        timing["write"](args.output)
+        print("Verified Supplementary Table U20.", flush=True)
     else:
         parser.add_argument("--work", type=Path, default=ROOT / "model_upgrade/run")
         parser.add_argument("--output", type=Path, default=ROOT /
