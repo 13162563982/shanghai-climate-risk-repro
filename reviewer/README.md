@@ -75,3 +75,5 @@ Version v2.0.8 adds transfer/README.md for Table U23 and Figure S24.
 Version v2.0.9 adds trace/README.md for Table U24 (historical calibration).
 
 Version v2.0.10 adds drivers/README.md for Table U25 (index attribution and sensitivity).
+
+Version v2.0.11 adds housing/README.md for Table U26 (price stress, threshold fits and sensitivity).

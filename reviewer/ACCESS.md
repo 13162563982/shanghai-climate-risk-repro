@@ -23,3 +23,5 @@ U23 uses city-level event aggregates and a CC BY 4.0 extract from Cui et al. (20
 U24 uses reconstructed annual summaries, official bulletin locators and local wind reports. See trace/README.md for source tables and limits.
 
 U25 uses dimensionless index factors and paired endpoints. See drivers/README.md for source tables and limits.
+
+U26 uses derived indices, fitted bootstrap parameters and simulated endpoints. See housing/README.md for source tables and limits.

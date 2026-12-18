@@ -2376,8 +2376,8 @@
     },
     {
       "path": "ACCESS.md",
-      "bytes": 4101,
-      "sha256": "821a201c3f3f0178d8383f233e5c1181237f4b03d2b9426d5cf496c1e419c40a"
+      "bytes": 4233,
+      "sha256": "a630dc0e1b223d8dfdea595b7f99bf55ae846a8f219bd39f0b7f67027030f975"
     },
     {
       "path": "expected.json",
@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 52759,
-      "sha256": "110ce8caee82260d0dd79f945313d27a022606f0413b91dd9b5cc2c01c2c7958"
+      "bytes": 52930,
+      "sha256": "d528112a92381ad1b422623fe6f672788444f2775cf8eed0b8eab0bf39072b0f"
     },
     {
       "path": "README.md",
-      "bytes": 4870,
-      "sha256": "20c6d2189118a50b7509edb3ff26023eda08097077648f1f7a2144d4a5c0b535"
+      "bytes": 4972,
+      "sha256": "667810dfbc10a87ed8ede54d7623ba1b31c802832387ffcab71214fe9eba282d"
     },
     {
       "path": "river/city.csv",
@@ -2608,6 +2608,71 @@
       "path": "drivers/ratios.csv",
       "bytes": 139,
       "sha256": "14f27936d8f1512b3abe6b695114072aeb62c564bff88eef6127939b46c1db3a"
+    },
+    {
+      "path": "housing/README.md",
+      "bytes": 3310,
+      "sha256": "beb2cf11ef8d95e31c5d61d8f3cfec2eb40ee69ba0e27dd630a1ba79274332c3"
+    },
+    {
+      "path": "housing/comparison.csv",
+      "bytes": 61,
+      "sha256": "29196e0ae3ac5a34632b6af5d9c9cd8af0d2678d689c8130eae8e7da78eea142"
+    },
+    {
+      "path": "housing/counts.csv",
+      "bytes": 180,
+      "sha256": "1e559d72ed2cd80a22c7837059a4abede86fc3fbc33bbfd0ae42ed406ca7cc0a"
+    },
+    {
+      "path": "housing/draw.py",
+      "bytes": 14380,
+      "sha256": "7834c3b7bf741121efd5abbe891ca7099da36f1a81334db6a28cfc8cebe931a1"
+    },
+    {
+      "path": "housing/fixed.csv",
+      "bytes": 22885,
+      "sha256": "4f1c5be3278edbd802bb1933f1e123b782119f8d0610a6cb2b2536d73c60a2c6"
+    },
+    {
+      "path": "housing/influence.csv",
+      "bytes": 1261,
+      "sha256": "43a71d66cba295d6e9b949d21d404f3863d9a9b3ba3f00a256e0be391320abce"
+    },
+    {
+      "path": "housing/legacy.csv",
+      "bytes": 1322,
+      "sha256": "811afd2c6451ed856306cc43c9a24a1e211cdfa05b87e1c8a74ddab6ac53c653"
+    },
+    {
+      "path": "housing/levels.csv",
+      "bytes": 58095,
+      "sha256": "803f2d33433375966c4778e184cf2e251c5d32c802f7fa39d6d6d9e69171f7d7"
+    },
+    {
+      "path": "housing/peaks.csv",
+      "bytes": 1188,
+      "sha256": "0bcd7078791aadbda112d1ec2b19dc71e556f75cbc29a69881d9c6f0e4908027"
+    },
+    {
+      "path": "housing/rematched.csv",
+      "bytes": 389,
+      "sha256": "0bbd6efab8fdf75f69bbe589cc39f9b7aab0e8d9a45aaeb2f00632d269212f85"
+    },
+    {
+      "path": "housing/replicates.csv",
+      "bytes": 555142,
+      "sha256": "4747ade3c6a38284bc045b320a9970dd2bb97c51ec0913a023f87bb594417df0"
+    },
+    {
+      "path": "housing/simulated.csv",
+      "bytes": 1123479,
+      "sha256": "7615f3b22e2fe03c5d495a455bf413d52042898baa15cf99cbd62c8dfce6aa0f"
+    },
+    {
+      "path": "housing/verify_housing.py",
+      "bytes": 4288,
+      "sha256": "d7812a060dbfc0490cd5cab9394f268948630a022ee84fe95181dc02429a9c6d"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Shanghai typhoon risk — R05
 
-Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.10 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
+Reproduction materials for *How storm catalogues shape typhoon risk estimates for buildings and housing in Shanghai*. Version v2.0.11 accompanies the response to reviewers at the existing repository address. It has a clean history that contains neither the v1 data snapshot nor its release attachments. Figure 4b now uses the matched factorial contrasts with runoff and coupling disabled for the first five comparisons. The joint tide and setup experiment is reported separately. Figure 7b uses a linear threshold of 1 million 2019 CNY. These plotting corrections leave the simulated losses and index paths unchanged. See [source access](reviewer/ACCESS.md) for FABDEM terms. The reviewer directory contains aggregate housing-index block-length, serial-dependence, fixed-origin forecast, parameter-bootstrap and fit-convergence diagnostics. Provider price records remain excluded.
 
 ## Run the independent checks
 
@@ -128,3 +128,12 @@ Run `python -B check.py` and optionally `python -B reviewer/drivers/draw.py`
 with ReportLab. See [definitions and limits](reviewer/drivers/README.md).
 The [author protocol](science/model_upgrade/finalization/numeric/r2m3/protocol.md)
 documents the exploratory design. Shares describe a formula, not damage causation.
+
+## Housing stress sensitivity (Table U26 and Figure S26)
+
+Compare peak dates, period exclusion, influence of extreme returns and
+conditional 2050 summaries. Run `python -B check.py` and optionally
+`python -B reviewer/housing/draw.py` with ReportLab.
+See [inputs and limits](reviewer/housing/README.md) and
+[design](science/model_upgrade/finalization/numeric/r2m4/protocol.md).
+Provider prices are excluded. Model refitting requires upstream inputs.
