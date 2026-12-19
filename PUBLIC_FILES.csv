@@ -1,10 +1,10 @@
 path,bytes,sha256,role
 .gitattributes,8,705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da,"Documentation, hashes or setup"
 .gitignore,89,13c6ec46620c56e807b4ae70c476b4de0ba072ea77fc34d11634afb21b1b598b,"Documentation, hashes or setup"
-CITATION.cff,427,91d8afa75908766c580380818e19814b2a32b9e10131b86f0e6baa4f4cd2665a,"Documentation, hashes or setup"
+CITATION.cff,427,065bcda82676529d0366b032186f00326d013bdd93e39e1f425ac59ab7b92aeb,"Documentation, hashes or setup"
 DATA_SOURCES.md,449,21d2fd80395fd20715702e1ed5471e781bf4a9ad205fbadad51bfd29ef0fe962,"Documentation, hashes or setup"
 LICENSE,1496,d927a37497bd3b56ca6740f32fbf020084f556ccfd3c5c2a3023fc18affb57fa,"Documentation, hashes or setup"
-README.md,19275,1e726a6152222efe88846589025ef031a38846fa3b6047f4b2f2c8ae05c0bd42,Run instructions and scope
+README.md,19723,21c1c6ccf70c9afd49278b2e3d4459b26082bb3cc21066da2d8a37b54d72345a,Run instructions and scope
 SCIENCE.md,2761,85c534e506435875e9a27dd4425283cd517f9ab1a37fcc21641fc495303546df,"Documentation, hashes or setup"
 check.py,1617,6721c660377f7e163ac761a7ab0d251d460fce86478dd9c5df2fba221e41d7d8,Author software
 district_age.py,2738,3e52a9c19ec8622c0fb70ea4dd4fc79eada5f214daaa3d86958298310cebd03d,Optional comparison of district ranks from public aggregates
@@ -15,7 +15,7 @@ provenance/legacy_sources.csv,7479,5795d755d09e93899399f3261612bc1270726bcbdf71d
 provenance/upgrade_sources.csv,79738,e5deea91dd30c2f3acead89d85ea9c5c4d260495313cd4f687aaf53b4feae97b,"Documentation, hashes or setup"
 provenance/upstream_downloads.csv,40606,0363132d7f2ea1cf3228f43f6ba697c06fcd61b6ac476d81245d33cf7e3ac0af,"Documentation, hashes or setup"
 reviewer/ACCESS.md,5331,edab83beb3664522eff0dde1b8e3861234e07a70fba7116001ee0994cb5abac6,Study output or control
-reviewer/README.md,6620,f7024822f8c83c33ace6bad433a70f303d544250625bd0104cb73c9eac46bdb7,Study output or control
+reviewer/README.md,6725,f6c2e913f4b2582d3e3f3a53d2c86bc7608c40ce3904c75f07e4cfa1c732a081,Study output or control
 reviewer/allocation/README.md,1455,77ef9c0c68d3fe7ad9cebdf77e152fb3a7f1858c9e8c7db4c62cfcd3b689b4b4,Wind and surge attribution: review computation or aggregate
 reviewer/allocation/amplification.csv,54915,d6e8fb545893d244fea8ed8c9c7dc92f044ea812cff504d2b0a6ec48dbd0f8a1,Wind and surge attribution: review computation or aggregate
 reviewer/allocation/protocol.md,1550,f8b332243125da027f6d278a24099b779ef97d231d5db3b2ab2d45077919b4d7,Wind and surge attribution: review computation or aggregate
@@ -30,6 +30,12 @@ reviewer/barriers/n10_s54.csv.gz,1943174,056f7d0490ff0b6e92db694d2672a9e6b6c22ff
 reviewer/barriers/native.csv.gz,289540,eb7cda7c70c8aa8b05acb45cfb7304ccd4a64fab690ad8d0fa825f21fb719382,Protection comparisons: review computation or aggregate
 reviewer/barriers/reaches.csv,4695,afec58e1387b18653c058a7a78186306c9ec359a091f231d5d575e0fc3389eda,Protection comparisons: review computation or aggregate
 reviewer/barriers/verify_barriers.py,3326,7e470c84b01223d4caecdda11449c3d411c74defc9ed99d6069ae74f8bb75da1,Protection comparisons: review computation or aggregate
+reviewer/channels/README.md,3710,8d55c0efe0e1ff7e19d3c3b85e9dd7a4aaaf410959f8fba8ff80a78f62e44b11,Index tests: review computation or aggregate
+reviewer/channels/blocks.csv.gz,126619,59dc821cba66f563c4dc836c85e8cbeb1b7563e70c931d7e2a8d06e68f049d61,Index tests: review computation or aggregate
+reviewer/channels/draw.py,5549,60779564f4c8a20a9fda5e7eff1f0191fe80ef97936cf8d8a15df8fee9d82dae,Index tests: review computation or aggregate
+reviewer/channels/housing.csv,12138,c5b3957e27de05fe076c44b3be6e8220f17d134adc33ba0a04d2557878fe0b3b,Index tests: review computation or aggregate
+reviewer/channels/simulations.csv.gz,934865,157719d09fb5dc4709375a20aa957cd56b50b710a891bcc6a66392e44fb9a2d1,Index tests: review computation or aggregate
+reviewer/channels/verify_channels.py,7753,85d0e5ade0ec51775e9c8532071cb295c5c991ce6ad9979bf8cde6856055f3c2,Index tests: review computation or aggregate
 reviewer/comparison/README.md,3720,d7ccd76ab3046e8b51d5f2b9ce71c938afa12158fc7faacfd34ef58cd03f9272,Bulletin comparisons: review computation or aggregate
 reviewer/comparison/access.csv,2254,28b41eaf69c87cf175a2e611330f80a053047d32633fce806ae03379111c68fc,Bulletin comparisons: review computation or aggregate
 reviewer/comparison/annual.csv,7896,baac9540a36120fecf8f6b4807f12ba5ef0fd0f65d25874cde4b5d49cce51ea4,Bulletin comparisons: review computation or aggregate
@@ -173,7 +179,7 @@ reviewer/levels/draw.py,9743,acb3f4f97ebc4eb048558685fc9f2c95276681036fa7f8ccceb
 reviewer/levels/liang.csv,182,1f31d22636f41c3f9495357188f2d36bff53d637a5f9cfab906f29274198e18e,Stage offset checks: review computation or aggregate
 reviewer/levels/loss.csv.gz,706630,2b3126a7d7a4a08748202ef31194ad17b15474fb36ab59b64e734d513d85c861,Stage offset checks: review computation or aggregate
 reviewer/levels/verify_levels.py,2768,56f372b68b573ba7cc6ec88b337458170a8d0f4ddb1c0e9269cc57f8dc424bbb,Stage offset checks: review computation or aggregate
-reviewer/manifest.json,76247,2a6b885116f2dc28219f66d371a9ddc59ac7b737b9f86ad282dfe58cff4e31bb,Study output or control
+reviewer/manifest.json,77192,b5162734f6872a1cedadd12dc69365e4f66654869636b477dbe050d2554eb13a,Study output or control
 reviewer/offset/README.md,2970,917f176c3034195aa521d80941baa959eb51a5164e30cdc9a19b6ed148525ea3,Paired sea-level experiment: review computation or aggregate
 reviewer/offset/district.csv.gz,134735,4321336204dbf888d3dbfb40bd02749aa6c943302430f7de9bacc7df165a0c67,Paired sea-level experiment: review computation or aggregate
 reviewer/offset/draw.py,10125,d128850727b83f2d65f5e09746808a1261373b25ad76c7c2ceec81b143aecf7b,Paired sea-level experiment: review computation or aggregate
@@ -244,7 +250,7 @@ reviewer/validation/fold_components.csv,38533,284adab2ca7ee5c3ee833c7131ca1c2993
 reviewer/validation/impacts.csv,884,2cb55d5e68736c9892ddfd1d3ef35b283cd8dbcf604f3fb407e175c918a5fdb0,Index tests: review computation or aggregate
 reviewer/validation/variants.csv,43731,7b7203685895e382826f444b50cfe247aee5bf3b021abf37f6e8add6e6a2511d,Index tests: review computation or aggregate
 reviewer/validation/verify_validation.py,10227,3a3c793c6299b0653398e4e8f36486ee7c82f05f92041a5a8657cc3f5a161d41,Index tests: review computation or aggregate
-reviewer/verify.py,55413,b7bb697e12bf98bec3960391723a3ff9aa3f84a95c8522a95ff9d754de05fcd7,Author software
+reviewer/verify.py,55583,71f426b202284bd94b04e2bfc94af8d62a8469944a0401edc48b1f76c170de95,Author software
 science/environment/install.py,3525,ae0ab1362c50df84f6be005a5af21346ba9715b4d17f8ecdce0915367dc379bf,Author software
 science/environment/runtime/sitecustomize.py,1951,48dda707b20d3e5766d83e5cfe0f8ae674fbe811ecd50ce9d3e6fef42c1a508b,Author software
 science/model_upgrade/evidence/water/evaluation_protocol.yaml,2259,132a34e19f0d237209fb866dc9c4b4b0092eb7ea8f28b40f20d6ae4347176db3,"Documentation, hashes or setup"
@@ -331,6 +337,9 @@ science/model_upgrade/finalization/numeric/r36/strata.py,894,7b04b586ad6f3519056
 science/model_upgrade/finalization/numeric/r37/derive.py,7635,95e4600955354c4a6aa44f80e4913fb1294b6ed8323129490347aa3f747c2fbb,Index tests: author code or protocol
 science/model_upgrade/finalization/numeric/r37/protocol.md,2623,1721ac933f687d62343a4135570652179e39e7bc7ab16a64f01eece141c384eb,Index tests: author code or protocol
 science/model_upgrade/finalization/numeric/r37/run_author.py,910,4db6cc52363cba1be1f1e73c6ac653e94ab299437781105f3a315bed7e49b3ea,Index tests: author code or protocol
+science/model_upgrade/finalization/numeric/r38/derive.py,5619,0d5749a19405c9c0d8ecc953d4bd3f392f8b18534ae957554f07f0f19c21ad69,Index tests: author code or protocol
+science/model_upgrade/finalization/numeric/r38/protocol.md,2626,f584a5438902a813d59700d9d2e548957eed7ed68686802678408f9b2e3f822e,Index tests: author code or protocol
+science/model_upgrade/finalization/numeric/r38/run_author.py,910,4db6cc52363cba1be1f1e73c6ac653e94ab299437781105f3a315bed7e49b3ea,Index tests: author code or protocol
 science/model_upgrade/finalization/numeric/rate/fixed_pair.py,2494,d025dbc291da6318245ad8ad2b31661f901aae864142d1d86363ca10d0ab87d1,Author software
 science/model_upgrade/finalization/numeric/rate/paired_arrival.py,2390,c4358fa73d40cb34ad8bf5bf1252732e000067e70c62d12f534919a42a15ca09,Author software
 science/model_upgrade/finalization/numeric/rate/rate_sensitivity.py,4929,34465259f7662050bc48d120f66a9d120ea910cf47f9f11c2d241f2035038181,Author software

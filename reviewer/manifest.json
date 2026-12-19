@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 55413,
-      "sha256": "b7bb697e12bf98bec3960391723a3ff9aa3f84a95c8522a95ff9d754de05fcd7"
+      "bytes": 55583,
+      "sha256": "71f426b202284bd94b04e2bfc94af8d62a8469944a0401edc48b1f76c170de95"
     },
     {
       "path": "README.md",
-      "bytes": 6620,
-      "sha256": "f7024822f8c83c33ace6bad433a70f303d544250625bd0104cb73c9eac46bdb7"
+      "bytes": 6725,
+      "sha256": "f6c2e913f4b2582d3e3f3a53d2c86bc7608c40ce3904c75f07e4cfa1c732a081"
     },
     {
       "path": "river/city.csv",
@@ -3143,6 +3143,36 @@
       "path": "validation/verify_validation.py",
       "bytes": 10227,
       "sha256": "3a3c793c6299b0653398e4e8f36486ee7c82f05f92041a5a8657cc3f5a161d41"
+    },
+    {
+      "path": "channels/README.md",
+      "bytes": 3710,
+      "sha256": "8d55c0efe0e1ff7e19d3c3b85e9dd7a4aaaf410959f8fba8ff80a78f62e44b11"
+    },
+    {
+      "path": "channels/blocks.csv.gz",
+      "bytes": 126619,
+      "sha256": "59dc821cba66f563c4dc836c85e8cbeb1b7563e70c931d7e2a8d06e68f049d61"
+    },
+    {
+      "path": "channels/draw.py",
+      "bytes": 5549,
+      "sha256": "60779564f4c8a20a9fda5e7eff1f0191fe80ef97936cf8d8a15df8fee9d82dae"
+    },
+    {
+      "path": "channels/housing.csv",
+      "bytes": 12138,
+      "sha256": "c5b3957e27de05fe076c44b3be6e8220f17d134adc33ba0a04d2557878fe0b3b"
+    },
+    {
+      "path": "channels/simulations.csv.gz",
+      "bytes": 934865,
+      "sha256": "157719d09fb5dc4709375a20aa957cd56b50b710a891bcc6a66392e44fb9a2d1"
+    },
+    {
+      "path": "channels/verify_channels.py",
+      "bytes": 7753,
+      "sha256": "85d0e5ade0ec51775e9c8532071cb295c5c991ce6ad9979bf8cde6856055f3c2"
     }
   ]
 }
