@@ -1,3 +1,5 @@
+For U47 to U51 see portfolio/README.md. Run python -B verify.py to reproduce portfolio contrasts.
+
 For U43 to U46 and S30 see selection/README.md. Run python -B verify.py to reproduce regional rates and extreme-member diagnostics.
 
 For U40 to U42 and S29 see barriers/README.md. Run python -B verify.py to reproduce paired profile and service contrasts.

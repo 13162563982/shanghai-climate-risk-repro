@@ -1,0 +1,82 @@
+{
+  "C1003.htm": {
+    "url": "https://tjj.sh.gov.cn/tjnj/2024tjnj/C1003.htm",
+    "bytes": 19414,
+    "sha256": "5c92588c217dd76ee4b237ba2c2dfb56de1b8d1d352947bb7e5a74de7c467b63"
+  },
+  "C1004.htm": {
+    "url": "https://tjj.sh.gov.cn/tjnj/2024tjnj/C1004.htm",
+    "bytes": 16098,
+    "sha256": "e1e39c80f384ae41e9591bd5e94a37b6b5e80c1086d7d041d973c62e65a9791a"
+  },
+  "C1005.htm": {
+    "url": "https://tjj.sh.gov.cn/tjnj/2024tjnj/C1005.htm",
+    "bytes": 14821,
+    "sha256": "2838d2256ab2ad615ccc8c828a150deba1c0ccb1d0db1f9b1b9f22a2dba757fd"
+  },
+  "C1006.htm": {
+    "url": "https://tjj.sh.gov.cn/tjnj/2024tjnj/C1006.htm",
+    "bytes": 1029,
+    "sha256": "672e70bffe92bedba1e7eaa964d443c13b19ac7967b3b78815ad694dc6f752c4"
+  },
+  "C1006A.htm": {
+    "url": "https://tjj.sh.gov.cn/tjnj/2024tjnj/C10/C1006A.htm",
+    "bytes": 4991,
+    "sha256": "d83ce984332ced44ba40c7e6ba2fddc5b0e09f7698157f02e2fe52b5afcb28e4"
+  },
+  "C1006B.htm": {
+    "url": "https://tjj.sh.gov.cn/tjnj/2024tjnj/C10/C1006B.htm",
+    "bytes": 4921,
+    "sha256": "22cba5467589f0368e2cf93932f050fd46798e762baa067cd9328a52199379b1"
+  },
+  "C1006C.htm": {
+    "url": "https://tjj.sh.gov.cn/tjnj/2024tjnj/C10/C1006C.htm",
+    "bytes": 9943,
+    "sha256": "c8f3a46884976691197eca914933a5953b4c1accf7eee3418192456423b1fa0b"
+  },
+  "C1006D.htm": {
+    "url": "https://tjj.sh.gov.cn/tjnj/2024tjnj/C10/C1006D.htm",
+    "bytes": 7930,
+    "sha256": "0ac8d0ed9d25c19a239930cde817b970ebdc1424ba78a2841a3060e08b612751"
+  },
+  "C1006E.htm": {
+    "url": "https://tjj.sh.gov.cn/tjnj/2024tjnj/C10/C1006E.htm",
+    "bytes": 31220,
+    "sha256": "352bb6cddde0a7b5e0f5ee17f80bd2637a42142573a138b4fc55a052393b4ce7"
+  },
+  "C1007.htm": {
+    "url": "https://tjj.sh.gov.cn/tjnj/2024tjnj/C1007.htm",
+    "bytes": 30210,
+    "sha256": "de757e002b02bf61c1b49e5d19fcf61fe00e0a0405d134a0f860148d0aeab367"
+  },
+  "cmab.pdf": {
+    "url": "https://www.nature.com/articles/s41597-025-04730-5.pdf",
+    "bytes": 12800853,
+    "sha256": "c47eb9369b62197e4ba7a7db0748b4ea670a1d9de650f0ea28e2625a8d5ecb92"
+  },
+  "geofabrik.zip": {
+    "url": "https://download.geofabrik.de/asia/china/shanghai/shanghai-250101-free.shp.zip",
+    "bytes": 39723256,
+    "sha256": "8067c717ccdb1e0c2052dae3287159af4bf32c75aa214462d39029215f86ac01"
+  },
+  "GHS_BUILT_H_AGBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C30.zip": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_H_GLOBE_R2023A/GHS_BUILT_H_AGBH_E2018_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_H_AGBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C30.zip",
+    "bytes": 28106346,
+    "sha256": "356e6d45e19e49903a353eeed8044defa6f502cc03dfddccfcff5dcd6262cbe7"
+  },
+  "GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0_R6_C30.zip": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0_R6_C30.zip",
+    "bytes": 13218195,
+    "sha256": "5ddf0c357864e0bbb60909303ad81e51b74671244caa4bc7e30ef5e63f852bb3"
+  },
+  "lic.txt": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_H_GLOBE_R2023A/copyright.txt",
+    "bytes": 540,
+    "sha256": "f20723519a580fb35b3499870f0b1baea54f483195105416e547f0014f1610d2"
+  },
+  "odbl.html": {
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "bytes": 51176,
+    "sha256": "b8d8aebb21bf405f93f6e21bbf0d8f0a749844f9812ec58692f189add6402b47"
+  }
+}

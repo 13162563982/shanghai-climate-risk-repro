@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 54900,
-      "sha256": "1f0ddd958ddf28262c43e2c5b9e25e8f4d76ba575179c5e6c667424645c735b7"
+      "bytes": 55073,
+      "sha256": "e89dd7d3b755ada23b927fea5ffa83f018e4db667578cf6187af6d7c35e685eb"
     },
     {
       "path": "README.md",
-      "bytes": 6311,
-      "sha256": "395bf702c9f0e1667e7b8d1dc1881f7c2da120056ad42b4b4437c34e7c1e15da"
+      "bytes": 6410,
+      "sha256": "2ffb8096852b52021b20861d1ce7633c920a30bfa6bf3b4415cbc1c82ff746bc"
     },
     {
       "path": "river/city.csv",
@@ -3023,6 +3023,51 @@
       "path": "selection/verify_selection.py",
       "bytes": 7399,
       "sha256": "de2bc57146ab3d05631ffb04c11041c0f98ea32dcfc0b3e089b9fc0841dfdfeb"
+    },
+    {
+      "path": "portfolio/README.md",
+      "bytes": 4952,
+      "sha256": "0c1fa27c6f4c8483fa44785377fd1ba22fca0a48eedc4d9d6abba7889eb2b069"
+    },
+    {
+      "path": "portfolio/basis.csv",
+      "bytes": 94250,
+      "sha256": "4f6eae8f27bc688ef8b2cdbffd3ea98fe1939f448d6273a5853340516eea212a"
+    },
+    {
+      "path": "portfolio/loss.csv.gz",
+      "bytes": 485246,
+      "sha256": "181c9601bf009d4cbb1cbf329ba132d7b2ba3bcd9ac2dbc11b84302c737af7f2"
+    },
+    {
+      "path": "portfolio/overlay.csv",
+      "bytes": 1424,
+      "sha256": "cf8badf85546e864731d89c216047e06a12bb308fa05d0fdd5449f87187f4636"
+    },
+    {
+      "path": "portfolio/region.csv",
+      "bytes": 1774,
+      "sha256": "864c70e6f359de7cede2f6bf86a2c734ab90dfe69afa885fc328db8925c2b8c3"
+    },
+    {
+      "path": "portfolio/strata.csv",
+      "bytes": 5636,
+      "sha256": "fc61cc7445bddfa057c65f7426fd9ac530b65917a0fe22ebce49b2769bcd73d5"
+    },
+    {
+      "path": "portfolio/strata.csv.gz",
+      "bytes": 16030,
+      "sha256": "ad56f603b7a5d6534af56e92d4d038d6f5fa8fd3e2cb954e8d2f23a8db3bdcd2"
+    },
+    {
+      "path": "portfolio/tiers.csv",
+      "bytes": 6389,
+      "sha256": "ba5bcdba93c0a6946979388932e2a02efc3d8b42e6162d30e41000998d1acc45"
+    },
+    {
+      "path": "portfolio/verify_portfolio.py",
+      "bytes": 4653,
+      "sha256": "43f9f23212ef317eda1768ef53228193832f8165305f8167559c4cafe0e6bf69"
     }
   ]
 }
