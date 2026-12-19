@@ -1,3 +1,5 @@
+For U58 to U63 and S32 see validation/README.md. Run python -B verify.py to reproduce validation contrasts.
+
 For U52 to U57 and S31 see damage/README.md. Run python -B verify.py to reproduce damage contrasts.
 
 For U47 to U51 see portfolio/README.md. Run python -B verify.py to reproduce portfolio contrasts.

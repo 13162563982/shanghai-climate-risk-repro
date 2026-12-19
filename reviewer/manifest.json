@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 55237,
-      "sha256": "8f69536ace4d38a7b821de1ecfb62fdb94ee44a0597d45d3942d8add69d1221a"
+      "bytes": 55413,
+      "sha256": "b7bb697e12bf98bec3960391723a3ff9aa3f84a95c8522a95ff9d754de05fcd7"
     },
     {
       "path": "README.md",
-      "bytes": 6511,
-      "sha256": "706a69bfcd81467f7320d4c2ee2112f70b6f2e36ff3423a8bf380b5ab52a0436"
+      "bytes": 6620,
+      "sha256": "f7024822f8c83c33ace6bad433a70f303d544250625bd0104cb73c9eac46bdb7"
     },
     {
       "path": "river/city.csv",
@@ -3103,6 +3103,46 @@
       "path": "damage/verify_damage.py",
       "bytes": 5198,
       "sha256": "5acdf0c32726b67a0843e8f82de5d39c3dfc2eca3826de393fc316f359ce90b0"
+    },
+    {
+      "path": "validation/README.md",
+      "bytes": 5317,
+      "sha256": "d7e31be595e0b6f132e5a9b979813e38ff4c0f6d7f6b37c44168fab84db9f861"
+    },
+    {
+      "path": "validation/draw.py",
+      "bytes": 4513,
+      "sha256": "e28a2ad100ce5cf2ccba41a208268f3af12e8c75d5df892b5418ec754b48dc6f"
+    },
+    {
+      "path": "validation/draws.csv.gz",
+      "bytes": 1883305,
+      "sha256": "4a736b6a8ef4f559a4008dffc788afacb518b4a4818d9c7d3683ea537be10253"
+    },
+    {
+      "path": "validation/endpoints.csv.gz",
+      "bytes": 240485,
+      "sha256": "da4330ac8ef907d8a725772be53b0bef07bc3d228385d74e300fe23ef29dfb0a"
+    },
+    {
+      "path": "validation/fold_components.csv",
+      "bytes": 38533,
+      "sha256": "284adab2ca7ee5c3ee833c7131ca1c29933446bf0c2b320f914da0ae1f81b2b3"
+    },
+    {
+      "path": "validation/impacts.csv",
+      "bytes": 884,
+      "sha256": "2cb55d5e68736c9892ddfd1d3ef35b283cd8dbcf604f3fb407e175c918a5fdb0"
+    },
+    {
+      "path": "validation/variants.csv",
+      "bytes": 43731,
+      "sha256": "7b7203685895e382826f444b50cfe247aee5bf3b021abf37f6e8add6e6a2511d"
+    },
+    {
+      "path": "validation/verify_validation.py",
+      "bytes": 10227,
+      "sha256": "3a3c793c6299b0653398e4e8f36486ee7c82f05f92041a5a8657cc3f5a161d41"
     }
   ]
 }
