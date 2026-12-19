@@ -866,6 +866,9 @@ def main() -> None:
         spec = runpy.run_path(str(root / "spec/verify_spec.py"))
         spec["write"](args.output)
         print("Verified Supplementary Tables U32 and U33.", flush=True)
+        tables = runpy.run_path(str(root / "comparison/verify_tables.py"))
+        tables["write"](args.output)
+        print("Verified annual, event, score and stage tables.", flush=True)
     else:
         parser.add_argument("--work", type=Path, default=ROOT / "model_upgrade/run")
         parser.add_argument("--output", type=Path, default=ROOT /

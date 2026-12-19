@@ -2376,8 +2376,8 @@
     },
     {
       "path": "ACCESS.md",
-      "bytes": 5037,
-      "sha256": "59bd0cc8e1b2fafcf2a0b95034fc9ec6337751cd4cbc1fbddc9b5b39f70601f4"
+      "bytes": 5331,
+      "sha256": "edab83beb3664522eff0dde1b8e3861234e07a70fba7116001ee0994cb5abac6"
     },
     {
       "path": "expected.json",
@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 53967,
-      "sha256": "504b0b2e3b310c0506314c2824197d875721a517d8d31c346611ee180f4ecb3f"
+      "bytes": 54156,
+      "sha256": "cecb077fc50f4fc8b96477c920fa925bba01f1341c441f8cf1b6594f41280a01"
     },
     {
       "path": "README.md",
-      "bytes": 5598,
-      "sha256": "51aa294954811b2672774a7d53f133e3bdbe5776c937967d53ce254a238c2774"
+      "bytes": 5794,
+      "sha256": "dc02ea3104e060d21ebfecadf2bd8e038ed140a47bc61f081d67104b9a6bae7b"
     },
     {
       "path": "river/city.csv",
@@ -2838,6 +2838,46 @@
       "path": "spec/verify_spec.py",
       "bytes": 2900,
       "sha256": "2136d1228d896966a025fc5a3db75e72330319c882324f772532f4aa74233c59"
+    },
+    {
+      "path": "comparison/README.md",
+      "bytes": 3720,
+      "sha256": "d7ccd76ab3046e8b51d5f2b9ce71c938afa12158fc7faacfd34ef58cd03f9272"
+    },
+    {
+      "path": "comparison/access.csv",
+      "bytes": 2254,
+      "sha256": "28b41eaf69c87cf175a2e611330f80a053047d32633fce806ae03379111c68fc"
+    },
+    {
+      "path": "comparison/annual.csv",
+      "bytes": 7896,
+      "sha256": "baac9540a36120fecf8f6b4807f12ba5ef0fd0f65d25874cde4b5d49cce51ea4"
+    },
+    {
+      "path": "comparison/events.csv",
+      "bytes": 1851,
+      "sha256": "d1abfc4b7931abb009dacf6624d8779a23321c88e963883660d31d80f4ec9416"
+    },
+    {
+      "path": "comparison/reported_events.csv",
+      "bytes": 632,
+      "sha256": "2603569904605577aefc4d56dea5ede3c4fa269ec99955b1824870b80e36f8cb"
+    },
+    {
+      "path": "comparison/scores.csv",
+      "bytes": 787,
+      "sha256": "197acfa0ae704e8926a623bf4160fd6a4edd0a1ff8fde9282feb4895996844cb"
+    },
+    {
+      "path": "comparison/stages.csv",
+      "bytes": 7291,
+      "sha256": "c46c416cf5508e01f636cd43321134158c3c21a746c4f87e2481d08b3fe2ab87"
+    },
+    {
+      "path": "comparison/verify_tables.py",
+      "bytes": 6599,
+      "sha256": "1f8ca44a2811381c80a361b07681a9f301bc6fb5caa7d90d338f373447c1c703"
     }
   ]
 }

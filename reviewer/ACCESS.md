@@ -37,3 +37,5 @@ U30 starts from modelled district-event losses and city event stage and wet-coun
 U31 starts from earlier simulated city EALs and current district EALs. No raw terrain, buildings, or prices are included.
 
 U32 and U33 use model settings and derived index and scenario data. No raw terrain, buildings, or prices are included.
+
+See [the product access table](comparison/access.csv) for excluded inputs, alternatives and source-specific limits. Use only the current release. The superseded deposit is withdrawn. Some historical objects may remain accessible outside the current history. Do not redistribute earlier files.

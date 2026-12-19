@@ -1,3 +1,5 @@
+Open comparison/annual.csv and comparison/events.csv for Tables U10 and U23. See comparison/README.md for units, period scores and stage tests. Run python -B verify.py to regenerate and compare.
+
 # Shanghai typhoon risk R05 reviewer reproduction
 
 Extract this archive and run `python -B verify.py` with Python 3.11 or newer.
