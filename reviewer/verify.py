@@ -863,6 +863,9 @@ def main() -> None:
         offset = runpy.run_path(str(root / "offset/verify_offset.py"))
         offset["write"](args.output)
         print("Verified Supplementary Table U31.", flush=True)
+        spec = runpy.run_path(str(root / "spec/verify_spec.py"))
+        spec["write"](args.output)
+        print("Verified Supplementary Tables U32 and U33.", flush=True)
     else:
         parser.add_argument("--work", type=Path, default=ROOT / "model_upgrade/run")
         parser.add_argument("--output", type=Path, default=ROOT /

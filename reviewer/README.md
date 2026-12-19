@@ -87,3 +87,5 @@ Version v2.0.14 adds interaction/README.md for Table U29 (submitted defence repl
 Version v2.0.15 adds the matched astronomical tide switch in Supplementary Table U30. See tide/README.md.
 
 Version v2.0.16 adds matched sea-level experiments in Supplementary Table U31. See offset/README.md.
+
+Version v2.0.17 adds project node checks and Table U32 and U33 controls. See spec/README.md.
