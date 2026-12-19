@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 54156,
-      "sha256": "cecb077fc50f4fc8b96477c920fa925bba01f1341c441f8cf1b6594f41280a01"
+      "bytes": 54357,
+      "sha256": "0729fa8ab9607813726709065ebbb7de8e1dee59b80bcddafc39a57d06e76aaf"
     },
     {
       "path": "README.md",
-      "bytes": 5794,
-      "sha256": "dc02ea3104e060d21ebfecadf2bd8e038ed140a47bc61f081d67104b9a6bae7b"
+      "bytes": 5918,
+      "sha256": "553dbfc9f4fc6c0f0506e2b158c2f277346cf4722ffc1c42c30b57d2e3ed9b82"
     },
     {
       "path": "river/city.csv",
@@ -2878,6 +2878,26 @@
       "path": "comparison/verify_tables.py",
       "bytes": 6599,
       "sha256": "1f8ca44a2811381c80a361b07681a9f301bc6fb5caa7d90d338f373447c1c703"
+    },
+    {
+      "path": "influence/README.md",
+      "bytes": 1971,
+      "sha256": "a90d7baabd38c85c9e48c86745a65026348a4ca38dfc550da97acd645ce060bd"
+    },
+    {
+      "path": "influence/cases.csv",
+      "bytes": 11856,
+      "sha256": "94b98be923a80f98c916a6c71fed2ca576256d6d4a47877cfdca6b1bdcc2854b"
+    },
+    {
+      "path": "influence/families.csv.gz",
+      "bytes": 52490,
+      "sha256": "9b1f52cb9710ad276a0443e94b4dd667932b775c13112386119fbc224eb5bfa1"
+    },
+    {
+      "path": "influence/verify_influence.py",
+      "bytes": 3796,
+      "sha256": "30feb32a1680119a7f05e39c6b1f30689ce0758d63038ed94bbd3579b856994e"
     }
   ]
 }

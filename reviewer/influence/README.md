@@ -1,0 +1,9 @@
+# District wind and parent influence (U34–U35)
+
+Run python -B verify.py from reviewer. Python 3.11+ needs only the standard library. The trace module first produces trace_cases.csv. The three new files in recomputed are influence_reports.csv (five accounts by three onsets), influence_summary.csv (54 comparisons) and influence_deletions.csv (3,528 paired deletions). Monetary fields are CNY at 2019 prices. The suffix pct denotes percent and pp denotes percentage points.
+
+cases.csv records unrounded modelled four-use district wind loss, maximum sustained speed on the covered building grid and count of buildings above onset. Models are preferred-agency H10 with pressure (H10), H08, H10 using reported maximum wind (reported), H10 pressure at 450 km (wide) and CMA H10 pressure (CMA), otherwise 300 km. Native fixes and hourly interpolation are paired within each model. The five selected accounts come from U24. A positive district sum cannot identify a reported roof or validate repair costs.
+
+families.csv.gz contains citywide parent means over one native track or an hourly track and ten variants (seed 54), using profile A, four uses, no depth multipliers. Curve Tu uses Shanghai bands. The two legacy variants use scale 0.176 or 1. Wind plus base surge plus signed overlap gives total. Omit all members of the same parent from both catalogues, keeping the period length fixed. Cross requires native below and expanded above 50%. The windows overlap. No independent sampling or probability interpretation applies. The verifier checks the full sums against all 16 districts in U5 before reporting omissions.
+
+These are author-produced simulation aggregates. Building inputs, route arrays and the full scientific environment are needed to regenerate them. In the complete author tree, run python -B model_upgrade/finalization/numeric/r31/run_author.py after the main simulation. The public science directory includes the scripts, without those provider inputs.

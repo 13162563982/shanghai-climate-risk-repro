@@ -869,6 +869,9 @@ def main() -> None:
         tables = runpy.run_path(str(root / "comparison/verify_tables.py"))
         tables["write"](args.output)
         print("Verified annual, event, score and stage tables.", flush=True)
+        tables = runpy.run_path(str(root / "influence/verify_influence.py"))
+        tables["write"](args.output)
+        print("Verified district wind cases and paired family omissions.", flush=True)
     else:
         parser.add_argument("--work", type=Path, default=ROOT / "model_upgrade/run")
         parser.add_argument("--output", type=Path, default=ROOT /

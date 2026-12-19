@@ -1,3 +1,5 @@
+For U34 and U35 see influence/README.md. Run python -B verify.py to reproduce district counts and paired parent omissions.
+
 Open comparison/annual.csv and comparison/events.csv for Tables U10 and U23. See comparison/README.md for units, period scores and stage tests. Run python -B verify.py to regenerate and compare.
 
 # Shanghai typhoon risk R05 reviewer reproduction
