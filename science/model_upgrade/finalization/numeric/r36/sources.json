@@ -1,0 +1,50 @@
+[
+  {
+    "name": "wp.pdf",
+    "source": "https://nhess.copernicus.org/articles/21/393/2021/nhess-21-393-2021.pdf",
+    "bytes": 4871473,
+    "sha256": "407358bd7841a87a66b25a7caaaa97b975d9bfaaae963e252fb35603dcdb35a2",
+    "checked": "2026-12-19T10:01:20Z",
+    "scope": "Eberenz et al. 2021 Table A2, 69 mainland events, TDR/RMSF. NHESS CC BY 4.0"
+  },
+  {
+    "name": "cmab.json",
+    "source": "https://api.figshare.com/v2/articles/27992417/versions/2",
+    "bytes": 14600,
+    "sha256": "3cb29f38a71c3a24af6be85dec500f0b269f04fc8dd2e7c9921c2b43233d82d5",
+    "checked": "2026-12-19T10:03:17Z",
+    "scope": "Figshare CMAB v2 metadata. See original terms. No per-building data redistributed."
+  },
+  {
+    "name": "si.docx",
+    "source": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41597-025-04730-5/MediaObjects/41597_2025_4730_MOESM1_ESM.docx",
+    "bytes": 9539775,
+    "sha256": "9bf692df0b284dfb7a27f48e965f3b2630b4b403f05befb2aa82630d74c41cae",
+    "checked": "2026-12-19T10:06:37Z",
+    "scope": "CMAB, Scientific Data, 10.1038/s41597-025-04730-5 supplementary Fig. 9. Consult publisher."
+  },
+  {
+    "name": "climada.py",
+    "source": "https://raw.githubusercontent.com/CLIMADA-project/climada_python/v6.1.0/climada/entity/impact_funcs/trop_cyclone.py",
+    "bytes": 17426,
+    "sha256": "ffd2c4c6f9d90153c8348c8aba89b9641841a64b5af3eba821bd13112fe7a35f",
+    "checked": "2026-12-19T10:01:20Z",
+    "scope": "CLIMADA 6.1.0, China WP3 mapping. GPL, see upstream headers."
+  },
+  {
+    "name": "kr.pdf",
+    "source": "https://mdpi-res.com/d_attachment/sustainability/sustainability-11-02768/article_deploy/sustainability-11-02768.pdf",
+    "bytes": 873211,
+    "sha256": "42bac6477026410237978c20fb03f8165a6ab87738ae483990d78568d7d786a0",
+    "checked": "2026-12-19T10:03:17Z",
+    "scope": "Kim et al. 2019, Tables 1\u20132 and methods. Sustainability CC BY 4.0. Claims, not unconditional risk."
+  },
+  {
+    "name": "fujian.pdf",
+    "source": "https://www.atlantis-press.com/article/25870130.pdf",
+    "bytes": 1468248,
+    "sha256": "27e81cb035522ba4c4aa718b23e262869397bc4c36034a3b7a14d4b82aece9c7",
+    "checked": "2026-12-19T10:05:41Z",
+    "scope": "Huo et al. 2017, 10.2991/aece-16.2017.47. Building investigations, no matched repair rates. CC BY-NC 4.0."
+  }
+]

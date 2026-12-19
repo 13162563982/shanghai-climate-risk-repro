@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 55073,
-      "sha256": "e89dd7d3b755ada23b927fea5ffa83f018e4db667578cf6187af6d7c35e685eb"
+      "bytes": 55237,
+      "sha256": "8f69536ace4d38a7b821de1ecfb62fdb94ee44a0597d45d3942d8add69d1221a"
     },
     {
       "path": "README.md",
-      "bytes": 6410,
-      "sha256": "2ffb8096852b52021b20861d1ce7633c920a30bfa6bf3b4415cbc1c82ff746bc"
+      "bytes": 6511,
+      "sha256": "706a69bfcd81467f7320d4c2ee2112f70b6f2e36ff3423a8bf380b5ab52a0436"
     },
     {
       "path": "river/city.csv",
@@ -3068,6 +3068,41 @@
       "path": "portfolio/verify_portfolio.py",
       "bytes": 4653,
       "sha256": "43f9f23212ef317eda1768ef53228193832f8165305f8167559c4cafe0e6bf69"
+    },
+    {
+      "path": "damage/README.md",
+      "bytes": 3179,
+      "sha256": "831fb1acdcf2708c8d1b2e6e5102b890ae807e07d8729c0afe185ba412814fd1"
+    },
+    {
+      "path": "damage/capital.csv",
+      "bytes": 1357,
+      "sha256": "8d8779eee6b2606c880e3517e90a418dfd055950ac3583d1fac00f75382f88bc"
+    },
+    {
+      "path": "damage/draw.py",
+      "bytes": 4250,
+      "sha256": "2400707f5d2cdea4adc5e0e344c4c282373f96fea3a270845e6e9db564f9ad65"
+    },
+    {
+      "path": "damage/families.csv.gz",
+      "bytes": 580111,
+      "sha256": "d98e46d8013417bfad8786c939fcf590bc6863927d16641d3a2349207a2fb9e3"
+    },
+    {
+      "path": "damage/loss.csv.gz",
+      "bytes": 1689447,
+      "sha256": "14006dd56617c7546bb60b996bfbb48d433897ff0e122a24db0103f2dc956a5e"
+    },
+    {
+      "path": "damage/strata.csv",
+      "bytes": 3338,
+      "sha256": "6e411c34a4534d55ecc4d8f034866fe4b039fe25a01ff82cc7633a849afa7008"
+    },
+    {
+      "path": "damage/verify_damage.py",
+      "bytes": 5198,
+      "sha256": "5acdf0c32726b67a0843e8f82de5d39c3dfc2eca3826de393fc316f359ce90b0"
     }
   ]
 }

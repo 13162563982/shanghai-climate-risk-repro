@@ -1,3 +1,5 @@
+For U52 to U57 and S31 see damage/README.md. Run python -B verify.py to reproduce damage contrasts.
+
 For U47 to U51 see portfolio/README.md. Run python -B verify.py to reproduce portfolio contrasts.
 
 For U43 to U46 and S30 see selection/README.md. Run python -B verify.py to reproduce regional rates and extreme-member diagnostics.
