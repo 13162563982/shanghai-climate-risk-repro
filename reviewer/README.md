@@ -1,3 +1,5 @@
+For U43 to U46 and S30 see selection/README.md. Run python -B verify.py to reproduce regional rates and extreme-member diagnostics.
+
 For U40 to U42 and S29 see barriers/README.md. Run python -B verify.py to reproduce paired profile and service contrasts.
 
 For U36 to U39 see hydro/README.md. Run python -B verify.py to reproduce station differences, paired tidal controls and district ranks.
