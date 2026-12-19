@@ -1,3 +1,5 @@
+For Table 9 and U69 see synthesis/README.md. Run python -B verify.py for the numerical comparisons.
+
 For U64 to U68 and S33 see channels/README.md. Run python -B verify.py to reproduce channels contrasts.
 
 For U58 to U63 and S32 see validation/README.md. Run python -B verify.py to reproduce validation contrasts.

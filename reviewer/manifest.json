@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 55583,
-      "sha256": "71f426b202284bd94b04e2bfc94af8d62a8469944a0401edc48b1f76c170de95"
+      "bytes": 55772,
+      "sha256": "c9722328b6bab2cf3938b94cef1cde255363e8201515d66f141b360a819144a1"
     },
     {
       "path": "README.md",
-      "bytes": 6725,
-      "sha256": "f6c2e913f4b2582d3e3f3a53d2c86bc7608c40ce3904c75f07e4cfa1c732a081"
+      "bytes": 6826,
+      "sha256": "759ced6ca9560d3bdc0cf8789ec56f560a88de7349930fb96054c85540226934"
     },
     {
       "path": "river/city.csv",
@@ -2821,8 +2821,8 @@
     },
     {
       "path": "spec/draw.py",
-      "bytes": 11451,
-      "sha256": "4af63885b634c3de669c577764d78a6c4cb13b7578c5e4c652277dab8ba0ff1e"
+      "bytes": 11736,
+      "sha256": "55dab3aecf997fb25636e474b77ea021e9eaac4d5a3fdcff8d649147c5ee0035"
     },
     {
       "path": "spec/extensions.csv",
@@ -3173,6 +3173,26 @@
       "path": "channels/verify_channels.py",
       "bytes": 7753,
       "sha256": "85d0e5ade0ec51775e9c8532071cb295c5c991ce6ad9979bf8cde6856055f3c2"
+    },
+    {
+      "path": "synthesis/README.md",
+      "bytes": 1350,
+      "sha256": "90fe209d41b51a0323cc620d4174e337c1e8be2324e39468a8e99dc8649227ca"
+    },
+    {
+      "path": "synthesis/draw.py",
+      "bytes": 7414,
+      "sha256": "640ee779eecbb42fcb9097b3544d77e1cea4396d42762b811a62f78d2ffd820d"
+    },
+    {
+      "path": "synthesis/protocol.md",
+      "bytes": 1598,
+      "sha256": "e46b51265ec57258038216339f5273ffb26fa6b4ba80928548a6c42b2853fd4d"
+    },
+    {
+      "path": "synthesis/verify_synthesis.py",
+      "bytes": 10617,
+      "sha256": "9ca4824a5de63f1a99aa374ba03e51384c07806eb8be9f5323a135606b4222d0"
     }
   ]
 }
