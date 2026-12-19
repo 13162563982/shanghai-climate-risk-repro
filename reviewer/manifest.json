@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 54357,
-      "sha256": "0729fa8ab9607813726709065ebbb7de8e1dee59b80bcddafc39a57d06e76aaf"
+      "bytes": 54540,
+      "sha256": "f12e01d37128079c9127a7b444e633d342e883ba95ec4b771d354d6ed110dd54"
     },
     {
       "path": "README.md",
-      "bytes": 5918,
-      "sha256": "553dbfc9f4fc6c0f0506e2b158c2f277346cf4722ffc1c42c30b57d2e3ed9b82"
+      "bytes": 6055,
+      "sha256": "3d2449b26515ce9e60798ffc9ea9b945b53121102d90611a91c774b779a49f61"
     },
     {
       "path": "river/city.csv",
@@ -2898,6 +2898,66 @@
       "path": "influence/verify_influence.py",
       "bytes": 3796,
       "sha256": "30feb32a1680119a7f05e39c6b1f30689ce0758d63038ed94bbd3579b856994e"
+    },
+    {
+      "path": "hydro/README.md",
+      "bytes": 2375,
+      "sha256": "ac28329ceedfea186504a0f3cd67427fe823d8e3fa8ff44fb27604e2ee248015"
+    },
+    {
+      "path": "hydro/anchors.csv",
+      "bytes": 13962,
+      "sha256": "23af44ea399ee2e1667da68fb4a0b2fdd5827a3ae1a8eebeef9421d227e7d5d8"
+    },
+    {
+      "path": "hydro/hourly.csv.gz",
+      "bytes": 160349,
+      "sha256": "6ffe813fe686dd92884e75d6b6484ae3e318370abfdd8e437fccb1943151f062"
+    },
+    {
+      "path": "hydro/levels.csv",
+      "bytes": 181975,
+      "sha256": "3784fc3b5120592c3ff48850f391f735a594df7fc3be4f27aefefe27b8fe7756"
+    },
+    {
+      "path": "hydro/n10_s54.csv.gz",
+      "bytes": 1319584,
+      "sha256": "e9981d6f17ddf2e04de9167aba0780697e7d90a6314f0312ed94884eba070111"
+    },
+    {
+      "path": "hydro/native.csv.gz",
+      "bytes": 158550,
+      "sha256": "66602377ae6c48d0304d06b63f93e35906e8c52d7ce71ac96f1313813a585a8a"
+    },
+    {
+      "path": "hydro/null_hourly.csv.gz",
+      "bytes": 49568,
+      "sha256": "a082ea5d0af97e170e0b3f2f074a18d7770d3c654dc83edff95c7398f76e50f5"
+    },
+    {
+      "path": "hydro/null_n10_s54.csv.gz",
+      "bytes": 198058,
+      "sha256": "9e4cb42ef3299d3b5f633f55097d48af4238089ae2ab6f60634e90009cfdfd28"
+    },
+    {
+      "path": "hydro/null_native.csv.gz",
+      "bytes": 59910,
+      "sha256": "cf0f84642507bbb6136e559556e9123de3d89f9538d996612ab64f84cb131f3e"
+    },
+    {
+      "path": "hydro/sar.csv",
+      "bytes": 575,
+      "sha256": "1da72e1a96988d03ef7b5cb06b380b46afcd0490bf455c2b6cc207c9acb40e83"
+    },
+    {
+      "path": "hydro/station.csv",
+      "bytes": 7137,
+      "sha256": "ad5c999f0084ed3737a51b8a62bfdfdf489c146414e6118ebdf07b6ff8d6e318"
+    },
+    {
+      "path": "hydro/verify_hydro.py",
+      "bytes": 4564,
+      "sha256": "177f3a8d7f9536ef84cb5f2379583c76842855cfdf220b2adbbf0228baed2483"
     }
   ]
 }

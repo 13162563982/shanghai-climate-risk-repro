@@ -1,0 +1,1 @@
+Post hoc sensitivity after observing nine tidal draws. Remove the meteorological anomaly only in each paired A calculation. Keep monthly anomaly, wind damage, overlap deduction, tidal timestamps and event weights fixed. Do not infer a real annual tidal loss or subtract these values from the reference estimate.
