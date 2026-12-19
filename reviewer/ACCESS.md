@@ -33,3 +33,5 @@ U28 uses derived tail series, processed indices, ranks and simulated paths. See 
 U29 uses city-level submitted-model outputs and event-by-district increments in the revised stage stress. See interaction/README.md for source tables and limits.
 
 U30 starts from modelled district-event losses and city event stage and wet-count summaries. No raw terrain, buildings, or prices are included.
+
+U31 starts from earlier simulated city EALs and current district EALs. No raw terrain, buildings, or prices are included.

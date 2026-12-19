@@ -85,3 +85,5 @@ Version v2.0.13 adds composite/README.md for Table U28 (fixed-tail replay and mo
 Version v2.0.14 adds interaction/README.md for Table U29 (submitted defence replay and stage stress).
 
 Version v2.0.15 adds the matched astronomical tide switch in Supplementary Table U30. See tide/README.md.
+
+Version v2.0.16 adds matched sea-level experiments in Supplementary Table U31. See offset/README.md.

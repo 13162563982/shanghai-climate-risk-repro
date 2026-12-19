@@ -46,7 +46,7 @@ note(82,['The earlier specification (V18) and current one (R05) both start at 10
 'through December 2023 before rounding. E + V is the share of the change allocated to population and impervious cover.'])
 table(111,[['Specification','Dec 2023','Hazard H','Population E','Cover V','Damage D','E + V (%)']]+[[n]+cols(l[n],'CRI H E V D EV_pct') for n in ('V18','R05')],[45,267,363,479,572,677,796],22)
 title(202,'Changing dates and changing definitions are separate comparisons')
-note(223,['For each index we switch factors between the base and final windows, averaging over all 72 month pairs and 24 switch orders (ref. 53).',
+note(223,['For each index we switch factors between the base and final windows, averaging over all 72 month pairs and 24 switch orders (ref. 55).',
 'Allowing H alone to vary gives 134.14 and 137.06. Varying E and V alone gives 319.93 and 932.05. Setting D to one gives 429.15 and',
 '1,277.44. Removing D assigns all its interactions to the change. The Shapley contribution instead shares them among the factors.',
 'To explain the gap between versions, we switch entire series and recompute the base in each of 16 combinations. The changes in points are',

@@ -860,6 +860,9 @@ def main() -> None:
         tide = runpy.run_path(str(root / "tide/verify_tide.py"))
         tide["write"](args.output)
         print("Verified Supplementary Table U30.", flush=True)
+        offset = runpy.run_path(str(root / "offset/verify_offset.py"))
+        offset["write"](args.output)
+        print("Verified Supplementary Table U31.", flush=True)
     else:
         parser.add_argument("--work", type=Path, default=ROOT / "model_upgrade/run")
         parser.add_argument("--output", type=Path, default=ROOT /

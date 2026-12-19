@@ -2376,8 +2376,8 @@
     },
     {
       "path": "ACCESS.md",
-      "bytes": 4794,
-      "sha256": "eadba574218834460e98aac2aeda6e4033e90c279ee836196d31f8e33f036e1b"
+      "bytes": 4917,
+      "sha256": "5abb3f6805f10dc6b863ef1c059ba2e51069402e19c0cbeec64ec0649e0d7ee0"
     },
     {
       "path": "expected.json",
@@ -2386,13 +2386,13 @@
     },
     {
       "path": "verify.py",
-      "bytes": 53624,
-      "sha256": "849b391b2dbadf8b1765f91d372ac0995c278fb36556fb1f31e5960fce862b41"
+      "bytes": 53795,
+      "sha256": "1698a0baa8f7898549447d0346fb447fb68d2a2d55dfee94362ea49ad0ac2f57"
     },
     {
       "path": "README.md",
-      "bytes": 5402,
-      "sha256": "353f340ea61e66790e5c1da60c7c2c9dda7dccd56551324e6baa9922fda27903"
+      "bytes": 5504,
+      "sha256": "2b5276505c5713590f7e1b5324e09462155def06be9c2ec7f8aced17f63ccb87"
     },
     {
       "path": "river/city.csv",
@@ -2566,8 +2566,8 @@
     },
     {
       "path": "trace/draw.py",
-      "bytes": 9817,
-      "sha256": "f93c4edddc61c785dc13b5e9a75c143f328742fbbc00715dc5e2774810a2d464"
+      "bytes": 9709,
+      "sha256": "b7f6dde83ec008849b85cdf10c92a5367d664b1e9fbf7b885bfca096918638a6"
     },
     {
       "path": "trace/README.md",
@@ -2591,8 +2591,8 @@
     },
     {
       "path": "drivers/draw.py",
-      "bytes": 11038,
-      "sha256": "a40e66f877a61acc21cc53f035a2e92d56ab96801343d2752930597f6e0d1cb6"
+      "bytes": 10912,
+      "sha256": "5c5eabfbe67f4db2f091f0a39bb3f2daca900ec0707cf2b6461f4541c9378aa1"
     },
     {
       "path": "drivers/README.md",
@@ -2788,6 +2788,31 @@
       "path": "tide/verify_tide.py",
       "bytes": 4972,
       "sha256": "dac7027d671332219a9394cb3e8b378425402c1f57725430a97f21198fd2677b"
+    },
+    {
+      "path": "offset/README.md",
+      "bytes": 2970,
+      "sha256": "917f176c3034195aa521d80941baa959eb51a5164e30cdc9a19b6ed148525ea3"
+    },
+    {
+      "path": "offset/district.csv.gz",
+      "bytes": 134735,
+      "sha256": "4321336204dbf888d3dbfb40bd02749aa6c943302430f7de9bacc7df165a0c67"
+    },
+    {
+      "path": "offset/draw.py",
+      "bytes": 10125,
+      "sha256": "d128850727b83f2d65f5e09746808a1261373b25ad76c7c2ceec81b143aecf7b"
+    },
+    {
+      "path": "offset/submitted.csv",
+      "bytes": 1537,
+      "sha256": "f753135d7790ebd5aeddd41e24f8f8900c7a5cb7b4e791f91b38a6ae44ea6d77"
+    },
+    {
+      "path": "offset/verify_offset.py",
+      "bytes": 3657,
+      "sha256": "855a91cee53b3022726e43711d1e3da4be526a26cae157cbf436129ed7667527"
     }
   ]
 }

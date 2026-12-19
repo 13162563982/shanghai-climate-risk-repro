@@ -55,7 +55,7 @@ for i,row in enumerate(rs):
 note(501,['A dash means unavailable. The 1995 event table supplies no annual Shanghai amount. Empty indicates a placeholder. Absent indicates no Shanghai entry.',
 'The nominal column uses the disaster year as a convention where unstated. Headings switch from 100 million to 10,000 CNY in 2020. CPI ratio = Shanghai CPI 2019 / CPI of year.',
 'The revised series includes five zeros inferred from explicit zero marine totals and one direct zero (2023). Missing years remain blank. A is the open native-track model.',
-'The wind replay uses the 104.26 m/s base on p. 122. The old target includes 17 filled zeros and one reported zero. Sources: Marine Disaster Bulletins (ref. 9) and Shanghai CPI (ref. 42).'])
+'The wind replay uses the 104.26 m/s base on p. 122. The old target includes 17 filled zeros and one reported zero. Sources: Marine Disaster Bulletins (ref. 9) and Shanghai CPI (ref. 43).'])
 p.showPage()
 begin('Upgrade Table U24. What did the earlier fit measure?',122)
 title(85,'The historical target and the two changes in scope')
