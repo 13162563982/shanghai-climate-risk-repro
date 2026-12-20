@@ -21,7 +21,7 @@ def bar(pg,sub):
     txt(52,32,'ZHU AND CHEN   |   SHANGHAI TYPHOON RISK',9.4,'Helvetica-Bold',teal)
     line(42);txt(52,70,'Upgrade Table U30. Astronomical tide under common site forcing',17.5,'Helvetica-Bold')
     txt(52,92,sub,12,'Helvetica-Bold',teal)
-    line(555);txt(52,572,'R05 model upgrade',9,color=muted);txt(790,572,str(pg),9,color=muted,right=True)
+    line(555);txt(52,572,'R06 revised analysis',9,color=muted);txt(790,572,str(pg),9,color=muted,right=True)
 def notes(y,*rows):
     for i,s in enumerate(rows):txt(52,y+15*i,s,color=muted)
 def tbl(y,head,rows,col):

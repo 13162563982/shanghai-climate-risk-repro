@@ -84,6 +84,6 @@ def make(base=D.parent):
  'c, Members entering the target (510 of 649) at 3°, seed 54. Peak wind and closest approach need not coincide. d, First 40 members ranked among',
  'all 649. The ten highlighted in c belong to seven families. Neither the draw ranges nor the selected extremes estimate historical probabilities.']):
   t(44,499+i*14,s,10)
- line(44,554,798,554,pale);t(44,575,'R05 model upgrade',9,True,teal);t(798,575,'165',10,True,navy,2)
+ line(44,554,798,554,pale);t(44,575,'R06 revised analysis',9,True,teal);t(798,575,'165',10,True,navy,2)
  c.showPage();c.save()
 if __name__=='__main__':make()

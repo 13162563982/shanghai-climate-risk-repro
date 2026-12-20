@@ -1,1 +1,0 @@
-Exploratory extension after the primary scan. Repeat all 101 offsets with the 15 existing perturbation catalogues, five seeds by 10, 30 and 50 perturbations. Report every crossing and range. Check all zero-offset events against archived outputs. Retain the original seed 54 and ten members for the primary comparison.

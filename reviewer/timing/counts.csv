@@ -1,9 +1,0 @@
-source,low,high,first,last,class,n,agree
-CMAB,1,6,1990,2001,A_old,46750,46750
-CMAB,7,30,2001,2001,B_old,4515,4515
-CMAB,1,6,2002,2002,A_new,8166,8166
-CMAB,7,30,2002,2002,B_new,8393,8393
-community,1,6,1990,2001,A_old,48401,48401
-community,7,30,2001,2001,B_old,5222,5222
-community,1,6,2002,2002,A_new,5433,5433
-community,7,30,2002,2002,B_new,8071,8071

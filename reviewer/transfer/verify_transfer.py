@@ -102,6 +102,6 @@ def write(out,root=D.parent):
   report=(obs[yr]*nominal/51.4739 if yr==2021 else obs[yr]) if nominal else None
   trace.append(dict(**r,annual_pct=100*net/1e6/annual(pf,'raw')[yr] if not cm and pf!='C' and annual(pf,'raw')[yr] else None,report_m=report,wind_m=w,cfdid_id=reg[r['name']]['record_id'],typhoon_nominal_m=reg[r['name']]['nominal_million_CNY']))
  assert len(trace)==54
- assert abs(sum(t['annual_pct'] for t in trace if t['name'] in ('Ampil','Rumbia') and t['profile']=='A' and t['cm']=='0')-99.99455522)<1.e-6
+ assert abs(sum(t['annual_pct'] for t in trace if t['name'] in ('Ampil','Rumbia') and t['profile']=='A' and t['cm']=='0')-99.994619)<1.e-6
  save('events',trace)
 if __name__=='__main__':write(D.parent/'recomputed',Path(sys.argv[1]) if len(sys.argv)>1 else D.parent)

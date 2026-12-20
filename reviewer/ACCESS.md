@@ -1,41 +1,13 @@
-# Data access and replication boundaries
+# Data access for R06.1
 
-The included data are numerical research outputs, derived indicator inputs and transcribed official amounts. The file manifest binds them to this version. The provider records used in preprocessing are distinct from the files in this archive. See sources.csv and Supplementary Table U12 for source identifiers and data products. Years with no usable Shanghai surge amount are blank in data/bulletin.csv. The source_locator column quotes Chinese table or section identifiers.
+Paths here refer to the root of the reviewer ZIP. Inside the GitHub source tree add reviewer/ to each code path. The ZIP and its processed input tables are separate from this public repository. Use comparison/access.csv for product conditions and sources.csv for the locators in U12. Processed verification inputs are managed separately subject to the applicable sharing terms. There is no general offer to transfer restricted data privately.
 
-* Wind and track evaluation used NOAA IBTrACS v4r01 (https://doi.org/10.25921/82ty-9e16) and NOAA station-year files (https://www.ncei.noaa.gov/pub/data/noaa/). Use the specified version and storm IDs. Current updates to an archive may change membership.
-* Examples of local flood evidence are Tu et al. (https://doi.org/10.5194/nhess-23-3247-2023), Ke (2014), Table 4.7, and the marine disaster bulletins at https://www.mnr.gov.cn/sj/sjfw/hy/gbgg/zghyzhgb/. Only facts on sector-wide losses or room counts are tabulated. Neither reported amount identifies a single-peril repair expense for the mapped buildings.
-* Obtain FABDEM V1-2 from the University of Bristol (https://doi.org/10.5523/bris.s5hqmjcdj8yo2ibzi9b4ew3sn) under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). The provider directs commercial-use enquiries to fabdem@fathom.global. No source tile, resampled elevation grid or building-level routing data are redistributed. The research results carry no licence to reuse any third-party source product. Obtain WorldCover 2021 v200 under CC BY 4.0 from https://doi.org/10.5281/zenodo.7254221. Consult OpenStreetMap copyright and ODbL at https://www.openstreetmap.org/copyright. Obtain district assignment geometry GS(2024)0650 under its provider's terms from https://cloudcenter.tianditu.gov.cn/administrativeDivision. Neither this vector file nor an older practice-only township file is distributed.
-* The station-based interpolated temperature grids were obtained as provider-processed grids. Open GSOD observations at https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/ do not guarantee exact reproduction of that interpolation. The Shanghai monthly listing series and district prices came through https://www.gotohui.com/ and community records from https://shanghai.anjuke.com/. Separate provider access and matching versions are required. No individual quotations, residential addresses, raw building records, provider temperature rasters or vendor packages are included. The legacy Amap POI files have no role in these checks.
-* Processed monthly indicators, district summaries and model event amounts permit the stated calculations without those source files. The program does not independently validate geocoding, imputation, hazard simulation, numerical hydrodynamics or original price fits. No access to an exact historical provider snapshot is guaranteed. This archive has no licensing effect on third-party material. No repository identifier for an unpublished release is implied.
+Earlier scripts clipped monthly weather and sea-level grids with the D20 township outline, limited by its supplier to personal practice. The revised coastline uses OpenStreetMap. The geometry is excluded, but permission for the earlier processing remains unresolved. U75 tests smaller footprints only. It does not establish the effect of removing that dependency.
 
-The Huangpu addendum contains annual aggregate loss estimates and no terrain routes, building records or private depth-survey observations.
+We withdrew the v1 deposit. Some historical objects remained accessible at the last check. An older v2.0.27 summary also posed a risk of inferring provider prices. Here we pool price tiers across districts, omit detailed district substitutes and remove unused pricing fields. Aggregates can retain information about provider records. No guarantee of anonymity or downstream reuse rights follows from aggregation.
 
-Table U19 uses aggregate simulation results and the existing paired endpoints. No source records were added.
+The reviewer archive contains processed event and district losses, climate and housing index components, path summaries and paired comparisons. Its annual and event tables distinguish missing amounts, reported zeros and zeros inferred from explicit zero totals for all marine hazards. Supplementary Table U12 and the access register identify the data providers, product versions and access conditions. The archive supports the specified recalculations from processed data. Rebuilding the hazard fields, individual building losses and price model requires additional source records.
 
-The U20 additions are aggregate counts and index rank statistics. No building records, quotes or provider files are included.
+Lifang Data Society supplied the processed meteorological grids through a membership service. Only the daily temperature product has a documented NOAA interpolation procedure, and the 2021–2023 wind fields extend beyond the dates documented in the cited CMFD registration. The city, district and community listing series came from Gotohui (https://www.gotohui.com/), and community attributes came from Anjuke (https://shanghai.anjuke.com/). Access to these records may require membership or payment. The authors cannot redistribute these records or guarantee that the providers will supply the same historical versions. The providers set current fees and response times. No agreement guaranteeing later access to those versions has been confirmed.
 
-U21 adds model-generated path summaries and random permutation indices only. No price histories or building data.
-
-U22 adds district loss aggregates and a CC BY 4.0 adaptation of the Liang et al. tables. See levels/README.md for full attribution.
-
-U23 uses city-level event aggregates and a CC BY 4.0 extract from Cui et al. (2026), CFDID v1.1. See transfer/README.md for source tables and limits.
-
-U24 uses reconstructed annual summaries, official bulletin locators and local wind reports. See trace/README.md for source tables and limits.
-
-U25 uses dimensionless index factors and paired endpoints. See drivers/README.md for source tables and limits.
-
-U26 uses derived indices, fitted bootstrap parameters and simulated endpoints. See housing/README.md for source tables and limits.
-
-U27 uses processed indices, ranks, simulated means and endpoints. See dependence/README.md for source tables and limits.
-
-U28 uses derived tail series, processed indices, ranks and simulated paths. See composite/README.md for source tables and limits.
-
-U29 uses city-level submitted-model outputs and event-by-district increments in the revised stage stress. See interaction/README.md for source tables and limits.
-
-U30 starts from modelled district-event losses and city event stage and wet-count summaries. No raw terrain, buildings, or prices are included.
-
-U31 starts from earlier simulated city EALs and current district EALs. No raw terrain, buildings, or prices are included.
-
-U32 and U33 use model settings and derived index and scenario data. No raw terrain, buildings, or prices are included.
-
-See [the product access table](comparison/access.csv) for excluded inputs, alternatives and source-specific limits. Use only the current release. The superseded deposit is withdrawn. Some historical objects may remain accessible outside the current history. Do not redistribute earlier files.
+CMAB v7 is available from Figshare (file 53799290, ref. 68). DataCite lists CC BY 4.0, while the Figshare v7 API returns blank licence fields. We omit the source files. District assignment used a conversion of the May 2024 Tianditu county dataset, GS(2024)0650, distributed by Lifang Data Society with standardised codes. Obtain the source geometry from https://cloudcenter.tianditu.gov.cn/administrativeDivision. The processed vectors are excluded. The displayed districts and river use geoBoundaries and OpenStreetMap under ODbL 1.0 (https://www.openstreetmap.org/copyright). FABDEM V1-2 is distributed under CC BY-NC-SA 4.0 (ref. 65). The archive excludes the original tiles, resampled elevations and building-level routes. Commercial-use enquiries should be directed to fabdem@fathom.global.

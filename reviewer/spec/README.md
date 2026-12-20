@@ -1,7 +1,0 @@
-# Curve trace and current parameters (Tables U32 and U33)
-
-Run python -B verify.py from reviewer first. The standard-library check writes spec_flood.csv and spec_controls.json under recomputed. Run python -B spec/draw.py with ReportLab to draw U32_U33.pdf. Numerical checks start with the same processed monthly factors, rank data and simulated district results as U20, U25 and U31. The register distinguishes design choices and published sources. Entries describing provenance require source inspection.
-
-nodes.csv contains the four seven-point project schedules in science/portable/legacy/Climate/00_config.py, with project IDs. extensions.csv gives the already scaled values used beyond 3 m in science/programs/upgrade_vulnerability.py. Do not scale those twice. Interpolation uses the project grid. Neither file reproduces a FEMA table or independent Shanghai observations. The conversion to feet does not adjust floor elevation. The external technical context is FEMA, Hazus-MH 2.1 Flood Model Technical Manual, chapter 5, Table 5.3, pp. 5-17 to 5-18. See https://www.fema.gov/sites/default/files/2020-09/fema_hazus_flood-model_technical-manual_2.1.pdf .
-
-WP3 is the China Mainland row of CLIMADA 6.1.0 tc_impf_cal_v01_TDR1.0.csv. See Eberenz et al. (2021), https://doi.org/10.5194/nhess-21-393-2021 . The six multipliers are model assumptions. The primary water curves use Tu et al. (2023), Table 3, https://doi.org/10.5194/nhess-23-3247-2023 and Ke (2014), Table 4.7. No third-party manuals, price records, terrain tiles or individual buildings are distributed here.

@@ -79,8 +79,8 @@ def tabulate():
     lookup={(q['catalogue'],q['start_year'],q['profile'],q['forcing']):q for q in rows}
     rc=lookup['n10_s54',1945,'C','primary']
     tc=lookup['n10_s54',1945,'C','site_plus_tide']
-    assert abs(rc['total_cut_pct']-1.38692122)<1e-6 and rc['surge_cny']==0
-    assert abs(tc['surge_cny']/1e6-37.93724)<1e-5 and abs(tc['surge_cut_pct']-97.940448)<1e-5
+    assert abs(rc['total_cut_pct']-1.40552371)<1e-6 and rc['surge_cny']==0
+    assert abs(tc['surge_cny']/1e6-47.24668)<1e-5 and abs(tc['surge_cut_pct']-97.54982957362276)<1e-5
     return rows,districts
 
 def write(output):

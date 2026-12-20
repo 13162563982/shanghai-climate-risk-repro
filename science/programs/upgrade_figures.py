@@ -113,6 +113,15 @@ def render(work,edition):
                     label.set_text("Seed 54 in orange, other seeds in grey")
         save(fig,n)
     original.save=export
+    # Load the frozen simulated tracks directly. The old seed-dependent call is unnecessary.
+    import inspect
+    source=inspect.getsource(original.fig2)
+    replacement="""def fig2():
+    with (WIND_STORE/'n10_s54/tracks.pkl').open('rb') as stream:
+        tracks=pickle.load(stream)
+    """
+    original.WIND_STORE=work/'winds'
+    exec(replacement+source[source.index('top='):],original.__dict__)
     original.fig2()
     # Station evidence and matched river inundation. Plot distinct units in each panel.
     wind=pd.read_csv(ROOT/"wind/wind_scores.csv").query("stage=='new_geography' and factor==1")
@@ -232,7 +241,7 @@ def render(work,edition):
     ax.legend(loc="upper left",ncol=3,fontsize=7)
     save(fig,5)
     # Reuse the validated district geometry with dynamic class boundaries.
-    plot_districts(work,original.OUT)
+    # District panels are produced by the R06 map workflow.
     # The previous climate figure hard-coded the older observed-loss correlation.
     # Plot all diagnostic values from the recomputed tables here.
     h=read("indices/history_shapley_monthly").query("branch=='dynamic_ev'")
@@ -277,4 +286,3 @@ if __name__=="__main__":
     p.add_argument("--edition",type=Path,default=ROOT/"edition")
     args=p.parse_args()
     render(args.work,args.edition)
-

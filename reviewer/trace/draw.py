@@ -20,7 +20,7 @@ def begin(s,i):
  line(37,34,805,34,teal,1)
  text(37,59,s,17,ink,True)
  line(37,560,805,560)
- text(37,577,'R05 model upgrade',9,slate);text(805,577,str(i),9,slate,False,'r')
+ text(37,577,'R06   |   Shanghai typhoon risk',9,slate);text(805,577,str(i),9,slate,False,'r')
 def table(y,rs,xs,dy):
  for i,row in enumerate(rs):
   p.setFillColor(HexColor(ink if i==0 else (light if i%2 else '#FFFFFF')))
@@ -80,7 +80,7 @@ rs=[['Original profiles','Wind (bn CNY)','Surge (bn CNY)','Total (bn CNY)','Wind
 for z,n in zip(prod,['Open','Legacy defence']):rs.append([n]+[f"{float(z[k]):.3f}" for k in ('wind','surge','total','wind_pct')])
 table(435,rs,[45,327,485,640,796],18)
 note(507,['That run used a 112.8 m/s base, CNY 63.33 trillion of exposure and the separate March 24 transfer behind the 0.176 multiplier (U9). Annual losses sum over 16 districts.',
-'The old wind share and 21.46% reduction did not follow from the March 23 fit. The production scripts did not read D21 at runtime. No independent repair series is implied.',
+f"V18 district assignment (Tables 1–2). The {float(m['reduction']):.2f}% reduction is separate from the March fit. Production used no D21 repair data.",
 'Current estimates use the four-use reconstruction portfolio, literature wind parameters and regional flood curves. U10 and U23 assess the revised model.'])
 p.showPage()
 begin('Upgrade Table U24. What can local wind accounts test?',123)

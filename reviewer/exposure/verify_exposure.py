@@ -62,7 +62,7 @@ def main():
     write('exposure_city.csv',city)
     write('exposure_district.csv',district)
     test=next(r for r in city if r['catalogue']=='n10_s54' and r['start_year']==1945 and r['profile']=='A' and r['design']=='primary')
-    if abs(test['total']-3288427602.)>.01:raise ValueError('Frozen reference mismatch')
+    if abs(test['total']-3289048051.849)>.01:raise ValueError('Frozen reference mismatch')
     receipt=dict(**totals,district_years=len(seen),city_rows=len(city),district_rows=len(district),
         scope='Reannualised and ranked from paired district-year simulations. No address or original price data included.')
     (OUT/'verification.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf8')

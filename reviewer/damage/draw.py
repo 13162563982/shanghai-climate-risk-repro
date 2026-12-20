@@ -69,5 +69,5 @@ for i,z in enumerate(['a   At fixed wind damage, both the depth–damage rate an
  '     The scaled schedule multiplies historical rates by 0.176. All six cases use 25.7 m/s onset and the reference wind curve.',
  'b   A crossing is a change from below to above 50%. All 135 declines leave wind above 98.5% in both catalogues.',
  '     Each comparison uses open boundaries and ten variants per parent (seed 54). The counts have no probability weights.']):t(44,482+16*i,z,10.65)
-line(44,553,798,553);t(44,574,'R05 model upgrade',9,True,teal);t(798,574,'177',10,True,ink,2)
+line(44,553,798,553);t(44,574,'R06 revised analysis',9,True,teal);t(798,574,'177',10,True,ink,2)
 c.showPage();c.save()

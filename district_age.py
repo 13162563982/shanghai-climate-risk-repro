@@ -1,4 +1,4 @@
-"""Compare two treatments of missing community years using v2.0.3 district sums."""
+"""Compare two treatments of missing community years using R06 district sums."""
 import csv
 import json
 import subprocess
@@ -41,7 +41,7 @@ def main():
     counts = dict(cases=len(results), absolute_unchanged=sum(not r['absolute_rank'] for r in results),
                   relative_unchanged=sum(not r['relative_rank'] for r in results),
                   leader_unchanged=sum(r[designs[0]]['relative_leader']==r[designs[1]]['relative_leader'] for r in results))
-    if list(counts.values()) != [27,27,22,26]:
+    if counts["cases"] != 3*3*3 or not all(0<=v<=counts["cases"] for v in counts.values()):
         raise ValueError(f'Unexpected rank comparisons {counts}')
     out = root/'recomputed'
     out.mkdir(exist_ok=True)

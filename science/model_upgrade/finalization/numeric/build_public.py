@@ -30,6 +30,7 @@ def main():
         manifest.append(raw)
         d=pd.read_parquet(raw)
         d=d.loc[d.method.isin(['primary','stage_higher_1m']) & d.parent_year.between(1945,2023)]
+        if c!='n10_s54': d=d.loc[d.scenario_id.isin(['hist_replay','present_2023_baseline'])]
         d=d.loc[(d.method=='primary') | ((d.method=='stage_higher_1m') & d.scenario_id.isin(['hist_replay','present_2023_baseline']))].copy()
         d["track"]=c
         d["stage_offset_m"]=d.method.map({'primary':0,'stage_higher_1m':1})

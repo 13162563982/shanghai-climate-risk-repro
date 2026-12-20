@@ -132,9 +132,9 @@ def current(configs):
                         largest_two_fraction=fsum(v for _,v in m[:2])/total if m else 0.))
     assert len(cities)==468 and len(districts)==22464
     r=next(q for q in cities if (q['catalogue'],q['stage_offset_m'],q['start_year'],q['config'])==('n10_s54',1.,1945,'all_zero'))
-    assert abs(r['C_surge']-17407000)<2000
+    assert abs(r['C_surge']-20651075)<2000
     ref=next(q for q in cities if (q['catalogue'],q['stage_offset_m'],q['start_year'],q['config'])==('n10_s54',0.,1945,'all_1'))
-    assert abs(ref['A_increment']-229640.527619442)<1e-5
+    assert abs(ref['A_increment']-231823.679064)<1e-5
     return cities,districts,support
 
 def write(output):
@@ -147,4 +147,5 @@ def write(output):
 
 if __name__=='__main__':
     write(HERE.parent/'recomputed')
+
 

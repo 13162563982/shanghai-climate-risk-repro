@@ -64,5 +64,5 @@ for i,t in enumerate(['a,b, Activity combines normalised monthly cyclone counts 
  'tested after inspecting errors. No comparison establishes out-of-sample skill for monetary loss. See Tables U58–U63.']):
  txt(43,497+14*i,t,10)
 line(43,554,799,554)
-txt(43,574,'R05 model upgrade',9,1,teal);txt(798,574,'184',10,1,ink,'r')
+txt(43,574,'R06   |   Shanghai typhoon risk',9,1,teal);txt(798,574,'184',10,1,ink,'r')
 c.showPage();c.save()

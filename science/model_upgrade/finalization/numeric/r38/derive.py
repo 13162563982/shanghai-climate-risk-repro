@@ -33,7 +33,7 @@ for a,b in [('E','population'),('V','isr')]:
  p=g.set_index('year')[b];base[a]=p.loc[base.index.year].values/p.loc[1993]
 ev=pd.read_parquet(events)
 s=pd.concat([pd.read_parquet(I.parent/'loss'/n) for n in ['event_n10_s54.parquet','event_native.parquet']],ignore_index=True)
-s=s[s.method=='primary'].copy()
+s=s[(s.method=='primary')&((s.catalog!='hist')|(s.scenario_id=='hist_replay'))].copy()
 s['frequency_factor']=1.
 pd.testing.assert_frame_equal(s.reset_index(drop=True),ev,check_exact=True)
 h=z.p.history(base,ev,{})

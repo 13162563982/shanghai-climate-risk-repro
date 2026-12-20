@@ -82,5 +82,5 @@ for i,t in enumerate(['a, The submitted projection scaled the housing tail by me
  'compare December 2050 under SSP5-8.5 with the same-year reference using listing prices. See Tables U64–U68 for restrictions.']):
  txt(43,500+14*i,t,10)
 line(43,554,799,554)
-txt(43,574,'R05 model upgrade',9,1,teal);txt(798,574,'190',10,1,ink,'r')
+txt(43,574,'R06   |   Shanghai typhoon risk',9,1,teal);txt(798,574,'190',10,1,ink,'r')
 c.showPage();c.save()

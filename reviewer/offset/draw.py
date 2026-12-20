@@ -19,7 +19,7 @@ def bar(pg,sub):
     txt(52,32,'ZHU AND CHEN   |   SHANGHAI TYPHOON RISK',9.4,'Helvetica-Bold',teal)
     line(42);txt(52,70,'Upgrade Table U31. Sea-level offsets under paired wind forcing',17.5,'Helvetica-Bold')
     txt(52,92,sub,12,'Helvetica-Bold',teal)
-    line(555);txt(52,572,'R05 model upgrade',9,color=muted);txt(790,572,str(pg),9,color=muted,right=True)
+    line(555);txt(52,572,'R06 revised analysis',9,color=muted);txt(790,572,str(pg),9,color=muted,right=True)
 def notes(y,*rows):
     for i,s in enumerate(rows):txt(52,y+15*i,s,color=muted)
 def tbl(y,head,rows,col):
@@ -57,7 +57,7 @@ tbl(168,header,rows,widths)
 notes(386,'Stored uses the archived meteorological stage plus monthly anomaly, with the offset added to that sum. The submitted profile routine left wind',
  'setup unchanged, although the wind damage calculation used scenario winds. Its separate surge hazard file did not supply the profile calculation.',
  'Scaled multiplies the setup term by the square of the actual wind-field ratio (1.03244276 or 1.04415751). All other inputs within each pair are fixed.',
- 'Both versions of the archive agree on the submitted totals across 16 districts. Replaying a model does not validate its monetary estimates.')
+ 'These totals use the submitted district boundaries (U24). Replaying a model does not validate its monetary estimates.')
 txt(52,465,'How to read the paired comparisons',11,'Helvetica-Bold',teal)
 notes(486,'Compare two offsets within a setup rule to isolate the level effect. Compare the same offset between rules to isolate wind setup. The earlier',
  '0.30 and 0.50 m assumptions have no documented quantile or local subsidence calculation. Their reference period could not be established.',
@@ -66,7 +66,7 @@ notes(486,'Compare two offsets within a setup rule to isolate the level effect. 
 p.showPage()
 bar(144,'b    Sea-level offsets at fixed scenario winds in the revised model')
 notes(111,'All amounts from here on are millions of 2019 CNY per year. The 1945–2023 catalogue uses ten perturbations per parent and seed 54. Columns',
- 'follow panel a, with A open and C defended. Wind factors are 1.0324 and 1.0442. The A reference is 3,288.428 total and 45.608 attributed to surge.')
+ 'follow panel a, with A open and C defended. Wind factors are 1.0324 and 1.0442. The A reference is 3,289.048 total and 46.228 attributed to surge.')
 names={'zero':'Wind only','lower':'Likely low','global50':'Global P50','upper':'Likely high','former':'Former','grid':'Grid','grid_noBG':'Grid excl. BG','lusi':'Lüsi','lusi_noBG':'Lüsi excl. BG'}
 tbl(148,header,[[s+' / '+n,*cols(get(s,l))] for s in ['245','585'] for l,n in names.items()],widths)
 notes(513,'245 and 585 denote SSP2-4.5 and SSP5-8.5. Global endpoints and medians follow AR6 WGI Table 9.9 relative to 1995–2014. Grid 1005901210',
@@ -127,5 +127,5 @@ notes(471,'Each line holds winds, assets and routes fixed within a catalogue and
  'symbols may overlap. The fractions are conditional on this model and do not estimate the observed citywide division of losses.',
  'In Table U31d, wind forcing includes direct damage and wind setup. The remainder is the joint change less the two separate changes. It need',
  'not vanish when the vulnerability coupling parameter is zero. Rounding can affect the displayed sum.')
-line(555);txt(52,572,'R05 model upgrade',9,color=muted);txt(790,572,'146',9,color=muted,right=True)
+line(555);txt(52,572,'R06 revised analysis',9,color=muted);txt(790,572,'146',9,color=muted,right=True)
 p.save()

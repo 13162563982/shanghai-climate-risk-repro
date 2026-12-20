@@ -143,13 +143,14 @@ def verify():
     save('river_curve_city.csv',rc);save('river_curve_district_ranks.csv',rd)
     ref=[r for r in kp if r['catalogue']=='n10_s54' and r['start_year']==1945]
     by={r['config']:r for r in ref}
-    if abs(by['all_1']['A_total']-by['all_zero']['A_total']-229640.528)>.01:raise ValueError('Kappa result mismatch')
+    if abs(by['all_1']['A_total']-by['all_zero']['A_total']-231823.679)>.01:raise ValueError('Kappa result mismatch')
     stress=next(r for r in rc if r['catalogue']=='n10_s54' and r['start_year']==1945 and r['offset_m']==1)
     if stress['affected_events']!=7 or stress['changed_relative_ranks']!=2:raise ValueError('River check failed')
-    if abs(ar[2]['A_surge_multiple']-2.342876)>.000001:raise ValueError('Scenario comparison mismatch')
+    if abs(ar[2]['A_surge_multiple']-2.373733)>.000001:raise ValueError('Scenario comparison mismatch')
     receipt=dict(source_files=len(sums), district_event_rows=len(seen), ar6_rows=len(ar), kappa_defence_rows=len(kp),
         kappa_district_rows=len(kr),river_pairs=len(rc),river_district_pairs=len(rd),
         scope='Reaggregation from district-event amounts and sparse differences. No hazard or asset simulation.')
     (OUT/'verification.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf8')
     print(json.dumps(receipt,indent=2))
 if __name__=='__main__':verify()
+

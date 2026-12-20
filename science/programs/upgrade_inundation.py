@@ -40,7 +40,7 @@ SITES = (
 
 
 @njit(cache=True)
-def flood_path(elevation, sources, step, reaches, crest):
+def flood_path_legacy(elevation, sources, step, reaches, crest):
     """Minimax pass heights, ties resolved by route length and source index."""
     nrow, ncol = elevation.shape
     costs = np.full(elevation.shape, np.inf)
@@ -79,6 +79,57 @@ def flood_path(elevation, sources, step, reaches, crest):
                 heapq.heappush(heap,(level,new_length,label,y,x))
     return costs, distances, labels
 
+
+@njit(cache=True)
+def dynamic(z,so,cols,idx,step):
+ # Add sites in elevation batches. Maintain shortest distances over every currently passable node.
+ # A node's first reachable elevation is its minimax. Evaluate shortest paths at precisely that level.
+ NN=len(z);inf=100000000;distance=np.full(NN,inf);labels=np.full(NN,-1,dtype=np.int32)
+ out=np.full(NN,np.inf);dist=np.full(NN,np.inf);lab=np.full(NN,-1)
+ queue=np.empty(NN,dtype=np.int32);enqueued=np.zeros(NN,dtype=np.bool_)
+ seen=np.empty(NN,dtype=np.int32)
+ start=0
+ while start<len(idx):
+  t=z[idx[start]];end=start;tail=0;head=0;count=0
+  while end<len(idx) and z[idx[end]]==t:
+   i=idx[end];end+=1
+   if so[i]>=0:distance[i]=0;labels[i]=so[i]
+   else:
+    for j in (i-1,i+1,i-cols,i+cols):
+     if distance[j]+1<distance[i] or (distance[j]+1==distance[i] and labels[j]<labels[i]):
+      distance[i]=distance[j]+1;labels[i]=labels[j]
+   if distance[i]<inf:
+    queue[tail]=i;tail+=1;enqueued[i]=True;seen[count]=i;count+=1
+  while head<tail:
+   i=queue[head%NN];head+=1;enqueued[i]=False
+   for j in (i-1,i+1,i-cols,i+cols):
+    if not z[j]<=t:continue
+    if distance[j]>distance[i]+1 or (distance[j]==distance[i]+1 and labels[j]>labels[i]):
+     if distance[j]==inf:seen[count]=j;count+=1
+     distance[j]=distance[i]+1;labels[j]=labels[i]
+     if not enqueued[j]:queue[tail%NN]=j;tail+=1;enqueued[j]=True
+  for k in range(count):
+   j=seen[k];out[j]=t;dist[j]=distance[j]*step;lab[j]=labels[j]
+  start=end
+ return out,dist,lab
+
+def flood_path(elevation, sources, step, reaches, crest):
+    """Snapshot the shortest path and smallest source id at first accessible height.
+    Higher passes never replace a cell's snapshot, but can shorten its live label
+    for use by destinations whose lowest pass is higher. Apply reach afterwards.
+    """
+    if step <= 0 or reaches < 0 or sources.shape != elevation.shape:
+        raise ValueError('incompatible grid or range')
+    level=np.where(np.isfinite(elevation),np.maximum(elevation,crest),np.nan)
+    z=np.pad(level,1,constant_values=np.nan)
+    origin=np.pad(sources.astype(np.int32),1,constant_values=-1)
+    order=np.argsort(z.ravel(),kind='stable')
+    order=order[np.isfinite(z.ravel()[order])]
+    vals=dynamic(z.ravel(),origin.ravel(),z.shape[1],order,step)
+    h,d,k=[x.reshape(z.shape)[1:-1,1:-1].copy() for x in vals]
+    over=d>reaches
+    h[over]=np.inf; d[over]=np.inf; k[over]=-1
+    return h,d,k.astype(np.int16)
 
 def verify_topology():
     terrain = np.array([[0.,0.,0.,5.,0.],[0.,0.,0.,5.,0.],[np.nan,0.,3.,5.,0.]])
@@ -178,7 +229,7 @@ def build(upstream,out,step):
                 z=ground[iy,ix].astype(float),supported=support,remapped=remapped)
     receipt = {"grid_m":step,"surface":"FABDEM EGM2008 design coordinate",
                "barrier_limits":"uniform scenario levels at connected shore sources",
-               "topology":"four-neighbour minimax route with nearest source stage and reach cap",
+               "topology":"R06.1 four-neighbour minimax, shortest on complete sublevel set, smallest site id, then reach and crest",
                "assets":len(iy),"direct_assets":int(good.sum()),"remapped_assets":int(remapped.sum()),
                "unsupported_assets":int((~support).sum()),"layers":{}}
     route = {}

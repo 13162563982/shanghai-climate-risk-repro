@@ -5,7 +5,7 @@ J=Path(__file__).resolve().parent
 sys.path.insert(0,str(J.parent/'river4'))
 from scan import *
 assert sha(J/'protocol.md')=='f8b332243125da027f6d278a24099b779ef97d231d5db3b2ab2d45077919b4d7'
-assert sha(D/'extended/asset_routes.npz')=='bbc6fadbb57a0ce177c99b77a4281274a0dce8a09a8efb40886a17c48cb32c29'
+assert sha(D/'extended/asset_routes.npz')=='80ac75ae76bea9f441575a2ec4aec6a07bb9762d50aa03c0dfeba3ba0051ff7f'
 r=Replay(argparse.Namespace(work=RUN,upstream=UPSTREAM))
 p,d,ids=routes(r)
 a=r.assets

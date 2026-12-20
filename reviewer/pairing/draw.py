@@ -22,7 +22,7 @@ def begin(s,i):
  line(37,34,805,34,teal,1)
  text(37,59,s,17,ink,True)
  line(37,560,805,560)
- text(37,577,'R05 model upgrade',9,slate);text(805,577,str(i),9,slate,False,'r')
+ text(37,577,'R06   |   Shanghai typhoon risk',9,slate);text(805,577,str(i),9,slate,False,'r')
 def table(y,rs,xs,dy):
  for i,row in enumerate(rs):
   p.setFillColor(HexColor(ink if i==0 else (light if i%2 else '#FFFFFF')))

@@ -70,7 +70,7 @@ def generate(root,out,freeze=False):
     assert [r['A_wet_centres'] for r in storms[:2]]==[1,522] and [r['reported_damaged_rooms'] for r in storms[:2]]==['15600','765']
     assert abs(reports['Matsa']+reports['Khanun']-adjust(1728,2005))<1e-7
     assert abs(reports['In-fa']+adjust(.047,2021)-adjust(51.4739,2021))<1e-7
-    assert abs(sum(r['A_annual_surge_share_pct'] for r in storms if r['storm'] in ('Ampil','Rumbia'))-99.99455522)<1e-6
+    assert abs(sum(r['A_annual_surge_share_pct'] for r in storms if r['storm'] in ('Ampil','Rumbia'))-99.994619)<1e-6
     save('events.csv',storms)
     cfd={r['name']:r for r in read(root/'transfer/cfdid.csv')}
     for r in read(root/'transfer/events.csv'):
@@ -93,7 +93,7 @@ def generate(root,out,freeze=False):
             ss=sum(e**2 for e in err.values());peak=max(err,key=lambda y:abs(err[y]))
             stats.append(dict(start=lo,end=hi,profile=k,n=len(kept),bias_million_2019_CNY=mean(err.values()),rmse_million_2019_CNY=math.sqrt(ss/len(kept)),
                               R2=1-ss/sum((v-mean(obs))**2 for v in obs),peak_year=peak,peak_sse_pct=100*err[peak]**2/ss))
-    assert abs(stats[0]['rmse_million_2019_CNY']-667.912233)<1e-6 and abs(stats[6]['R2']+273.647954)<1e-6
+    assert abs(stats[0]['rmse_million_2019_CNY']-669.030106)<1e-6 and abs(stats[6]['R2']+280.136323)<1e-6
     save('scores.csv',stats)
 
 def write(out):

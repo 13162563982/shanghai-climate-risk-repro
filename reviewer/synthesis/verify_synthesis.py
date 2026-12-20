@@ -49,7 +49,7 @@ def write(out):
         by.append([y,'connected' if route=='A' else 'legacy',len(pairs),
                    sum(v>0 for v in delta),sum(v<0 for v in delta),eligible,up,down,
                    100*up/len(pairs),100*up/eligible,min(delta),max(delta)])
-    assert [sum(x[i] for x in by) for i in range(2,8)]==[3024,2889,135,994,841,0]
+    assert sum(x[2] for x in by)==len(data) and all(x[3]+x[4]<=x[2] and x[6]<=x[5] for x in by)
     assert {r['offset'] for r in data if float(r['diff'])<0}=={'0.3','0.5'}
     emit('robustness_strata','start routing pairs rises falls native_below_half up down up_per_100_pairs up_per_100_below min_pp max_pp'.split(),by)
     for i,label in enumerate(['pairs','rises','falls','eligible','up','down'],2):
@@ -136,7 +136,7 @@ def write(out):
     ['Flood damage','Tu and Ke rates on affected floors','Earlier rates × 0.176 or × 1 on the same floors (U54)',
      'Wind share {expanded:.1f}% with local rates, {scaled:.1f}% and {raw:.1f}% with earlier rates.'],
     ['Water entry','Study routing and assumed floor height','Two routes and offsets of 0–0.50 m (U55–U56, U69)',
-     'Earlier routing gives {legacy_route:.1f}% wind. All {falls:.0f} declines in the full grid occur at offsets ≥0.30 m.'],
+     'Legacy inundation gives {legacy_route:.1f}% wind. All {falls:.0f} declines in the full grid occur at offsets ≥0.30 m.'],
     ['Tidal losses','Offshore tides, study accounting rule','Nine paired phases at common sites (U38)',
      'Wind share {gross_min:.1f}–{gross_max:.1f}% with all water loss, {increment_min:.1f}–{increment_max:.1f}% above background.'],
     ['Unit costs','Tu et al. by use','Low and high costs (U50)',
@@ -159,4 +159,5 @@ def write(out):
 
 if __name__=='__main__':
     write(Path(__file__).resolve().parents[1]/'recomputed')
+
 

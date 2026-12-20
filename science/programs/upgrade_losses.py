@@ -184,7 +184,7 @@ class Replay:
         names = ["primary"] if reference_only or name not in ("native","hourly","n10_s54") else list(METHODS)
         catalogue = "expanded" if count else name
         scenarios = ["hist_replay" if catalogue=="native" else "present_2023_baseline"]
-        if name=="n10_s54":
+        if name in ("native","hourly","n10_s54"):
             scenarios += ["ssp245_ar6_primary","ssp585_ar6_primary"]
         sla = np.array([self.sla.get((y,m),0.) for y,m in zip(snap.event_year,snap.event_month)])
         city,district = [],[]
@@ -200,6 +200,8 @@ class Replay:
             forcings = {"regional":np.repeat(regional[:,None],len(self.sites),axis=1)}
             sequence = names if scenario in ("hist_replay","present_2023_baseline") else [
                 x for x in names if x in ("primary","stage_higher_1m","paired_offshore_tide","all_low","all_high")]
+            if name in ("native","hourly") and scenario.startswith("ssp"):
+                sequence=["primary"]
             if "directional" in sequence:
                 forcings["directional"] = hourly_directional(tracks,self.sites,factor)+(sla+slr)[:,None]
             if "paired_offshore_tide" in sequence:
@@ -210,14 +212,14 @@ class Replay:
                     family,depth_kind,forcing,onset,offset,modified = METHODS[method]
                     needed.setdefault((depth_kind,forcing,offset),[]).append(method)
                 matrices = {method:np.empty((len(ids),16,2,5)) for method in sequence}
-                wet = {kind:np.zeros((len(ids),3)) for kind in needed}
+                wet = {kind:np.zeros((len(ids),4)) for kind in needed}
                 for i in range(len(ids)):
                     wind = winds[i,index]*factor
                     for kind,related in needed.items():
                         depth_kind,forcing,offset = kind
                         stage = forcings[forcing][i]+offset
                         depth = self.depths(stage,regional[i]+offset,depth_kind,profile)
-                        wet[kind][i] = np.count_nonzero(depth[self.use<4]),depth.max(),stage.max()
+                        wet[kind][i] = np.count_nonzero(depth[self.use<4]),depth.max(),stage.max(),np.count_nonzero((depth>0)&(self.use==0))
                         for method in related:
                             family,_,_,onset,_,modified = METHODS[method]
                             old = family.startswith("legacy")
@@ -233,7 +235,12 @@ class Replay:
                     rec[METRICS] = value[:,1:]
                     rec["residential_loss"] = values[:,:,1,4].sum(axis=1)
                     rec["residential_exposure"] = values[:,:,1,0].sum(axis=1)
-                    rec[["wet_buildings","max_depth_m","TWL_m"]] = wet[depth_kind,forcing,offset]
+                    rec["residential_wind"]=values[:,:,1,1].sum(axis=1)
+                    rec["residential_gross_water"]=values[:,:,1,2].sum(axis=1)
+                    rec["residential_net_water"]=rec.residential_gross_water+values[:,:,1,3].sum(axis=1)
+                    rec["residential_overlap"]=-values[:,:,1,3].sum(axis=1) if not METHODS[method][-1] and not METHODS[method][0].startswith("legacy") else np.nan
+                    np.testing.assert_allclose(rec.residential_loss,rec.residential_wind+rec.residential_net_water,rtol=1e-12,atol=.0001)
+                    rec[["wet_buildings","max_depth_m","TWL_m","residential_wet_buildings"]] = wet[depth_kind,forcing,offset]
                     rec["legacy_adjusted_total"] = value[:,4]
                     city.append(rec)
                     d = values.sum(axis=2)

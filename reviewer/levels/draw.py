@@ -20,7 +20,7 @@ def begin(s,i):
  line(37,34,805,34,teal,1)
  text(37,59,s,17,ink,True)
  line(37,560,805,560)
- text(37,577,'R05 model upgrade',9,slate);text(805,577,str(i),9,slate,False,'r')
+ text(37,577,'R06 revised analysis',9,slate);text(805,577,str(i),9,slate,False,'r')
 def table(y,rs,xs,dy):
  for i,row in enumerate(rs):
   p.setFillColor(HexColor(ink if i==0 else (light if i%2 else '#FFFFFF')))
@@ -88,10 +88,10 @@ for y in windows:
 table(334,t,[46,275,400,534,667,793],18)
 note(427,['All windows end in 2023. Panel c uses ten perturbations and seed 54. Panel d includes that sample and extends the comparison to',
 '10, 30 and 50 perturbations per parent with seeds 54, 1501, 2843, 4181 and 7907. Counts describe ensembles, not probabilities.',
-'For 1980-2023 in A the eight crossings first appear at grid points from 77 to 98 cm. The remaining seven are beyond the tested range',
+'For 1980-2023 in A nine crossings first appear at grid points from 76 to 100 cm. The remaining six are beyond the tested range',
 'or do not occur. Discrete damage bands and the wetting threshold preclude interpreting these brackets as exact equal-loss levels.',
 '',
-'For the 1980-2023 reference perturbations at +100 cm, residual surge losses in A, B and C are 632.64, 630.52 and 8.17 million CNY.',
+'For the 1980-2023 reference perturbations at +100 cm, residual surge losses in A, B and C are 655.62, 650.37 and 9.72 million CNY.',
 'At +60 cm all 15 open ensembles rank Pudong first in total loss and Huangpu first in loss per unit of reconstruction value. The public',
 'stage_district.csv reports both rankings for all 16 districts at six offsets, including all three idealised defence profiles.'])
 p.showPage()

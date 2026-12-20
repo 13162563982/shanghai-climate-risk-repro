@@ -96,7 +96,7 @@ def summarize(work, draws=2000):
                  avoided_eal_cny_per_year=a.total-b.total))
     defence=pd.DataFrame(defence)
     selected=city_event[(city_event.method=="primary") & (
-        (city_event.catalogue=="native") | ((city_event.catalogue=="expanded") &
+        ((city_event.catalogue=="native") & (city_event.scenario_id=="hist_replay")) | ((city_event.catalogue=="expanded") &
          (city_event.seed==54) & (city_event.perturbed_members==10)))].copy()
     selected["frequency_factor"]=1.
     index_dir=work/"indices"
@@ -128,4 +128,5 @@ def main():
 
 
 if __name__=="__main__":main()
+
 

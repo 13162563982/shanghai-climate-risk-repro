@@ -36,8 +36,8 @@ for k,cat in enumerate(['native','hourly','n10_s54']):
 line(44,460,798,460)
 for i,s in enumerate(['Each line connects two calculations for one offshore tidal draw. Draws 1 to 9 run from top to bottom within each period.',
  'The square includes all water loss in the storm window. The circle subtracts matched water loss without meteorological forcing',
- 'from both A and C before computing the reduction. Wind loss and the deduction for overlap are unchanged. The two percentages',
+ 'from both A and C before computing the reduction. The wind loss and overlap rule stay fixed. The two percentages',
  'use different open denominators (Table U41). Paired draws are sensitivity tests and carry no assigned probabilities.']):
  t(44,482+i*16,s,10.6)
-line(44,553,798,553);t(44,574,'R05 model upgrade',9,True,teal);t(780,574,'160',10,True)
+line(44,553,798,553);t(44,574,'R06 revised analysis',9,True,teal);t(780,574,'160',10,True)
 c.showPage();c.save()

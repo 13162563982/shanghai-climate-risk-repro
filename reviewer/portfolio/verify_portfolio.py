@@ -13,7 +13,7 @@ def write(path):
  reg={r['district']:r for r in read('region.csv')}
  p={(r['district'],r['design']):r for n in ('basis.csv','strata.csv') for r in read(n)}
  districts=list(reg);designs=list(dict.fromkeys(r['design'] for r in read('basis.csv')))
- assert len(p)==97*16 and len(designs)==93 and len(districts)==16
+ assert len(p)==94*16 and len(designs)==90 and len(districts)==16
  weights={};uses=['only'+str(i) for i in range(4)]
  for v in uses:
   weights[v]=sum(float(p[d,v]['reported']) for d in districts)/sum(float(p[d,v]['area']) for d in districts)
@@ -37,7 +37,7 @@ def write(path):
    key=(r['catalogue'],r['profile'],int(r['era']),r['district'],r['design'])
    assert key not in data
    data[key]=float(r['wind']),float(r['water'])
- assert len(data)==97*16*27
+ assert len(data)==94*16*27
  city=[];dist=[];baseline={}
  for cat,y,pr in itertools.product(['native','hourly','n10_s54'],[1945,1980,1995],'ABC'):
   den=(2024-y)*(11 if cat=='n10_s54' else 1)
@@ -79,5 +79,12 @@ def write(path):
     b=sum(float(r[key]) for r in rows);a=sum(float(r[key]) for r in rows if r['tier']==level)
     audits.append(dict(metric=yr+'_'+key,key=level,num=a,den=b,pct=100*a/b))
  emit('audit',audits)
+ prices=read('u49_display.csv')
+ assert [r['design'] for r in prices]==['listing','district','city','trim']
+ ref=float(prices[0]['total_m'])
+ for r in prices:
+  assert abs(float(r['wind_m'])+float(r['water_m'])-float(r['total_m']))<.0151
+  r['change_pct_from_rounded']=round(100*(float(r['total_m'])/ref-1),2)
+ emit('u49_display_check',prices)
 if __name__=='__main__':write(D.parent/'recomputed')
 

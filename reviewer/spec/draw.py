@@ -19,7 +19,7 @@ def bar(pg,sub):
     txt(52,32,'ZHU AND CHEN   |   SHANGHAI TYPHOON RISK',9.4,'Helvetica-Bold',teal)
     line(42);txt(52,70,('Upgrade Table U32. Earlier flood damage functions' if pg==147 else 'Upgrade Table U33. Parameters used in the revised analysis'),17.5,'Helvetica-Bold')
     txt(52,92,sub,12,'Helvetica-Bold',teal)
-    line(555);txt(52,572,'R05 model upgrade',9,color=muted);txt(790,572,str(pg),9,color=muted,right=True)
+    line(555);txt(52,572,'R06   |   Shanghai typhoon risk',9,color=muted);txt(790,572,str(pg),9,color=muted,right=True)
 def notes(y,*rows):
     for i,s in enumerate(rows):txt(52,y+15*i,s,color=muted)
 def tbl(y,head,rows,col):
@@ -90,7 +90,7 @@ panel(148,'a   Catalogue, loading and water levels',[
 ['Wind multiplier','1.0324 / 1.0442 in 2050','Basin median conversion (20–21)','Fixed-wind pairs (U31)'],
 ['Air / water density','1.225 / 1,025 kg per cubic m','Physical constants, A.3','Gravity 9.81 m per s²'],
 ['Shelf and fetch','55 m deep, fetch up to 550 km','Regional assumptions, §1.2.1','Fetch capped at 3 radii'],
-['Surface drag','(0.75 + 0.067 V) / 1000','Wind in m/s (refs. 28–29), A.3','Assumed cap 0.0025'],
+['Surface drag','(0.75 + 0.067 V) / 1000','10 m wind, Garratt (1977), A.3','Assumed cap 0.0025'],
 ['Water level','Pressure, setup, monthly anomaly','Refs. 22, 24–27. Missing anomaly 0','Site tests (U3, U30, U36–U37)'],
 ['Astronomical tide','Omitted in primary run','Design switch, §1.2.1','9 harmonics (23, U30, U38)'],
 ['Sea-level offset','+0.20 / +0.23 m from 1995–2014','AR6 global medians (31–33)','Regional and former (U31)'],
@@ -98,7 +98,7 @@ panel(148,'a   Catalogue, loading and water levels',[
 ['Coastal entry','A open, B and C at 6 m','Idealised crest, §1.5','Evidence (45–49, U40–U42)'],
 ['Coastal reach','0.5–45 km, slope 0.0001','Assumed exponential decay, A.3','Exponent coefficient 3']
 ],['Paired values refer to SSP2-4.5 / SSP5-8.5. Y counts calendar years. The annual member weight is 1 / [Y (1 + number of variants)].',
-'Wind setup scales with the square of the wind factor. The offset is added once. A common vertical datum for all events is unavailable.',
+'Garratt fit at 4–21 m/s, extrapolated. A.3 defines coastal wind. Scale setup once by the squared wind factor. No common vertical datum.',
 'The crest and distances are idealised. U38 and U41 separate storm increments from background water over nine matched tidal phases.'])
 panel(149,'b   River routing, reconstruction and damage',[
 ['River response','A and B start at 0 m, C at 2.86 m','Bounded cubic assumption, A.3','C onset 2.36–3.36 m (U18)'],
@@ -141,3 +141,4 @@ panel(150,'c   Monthly indices and paired projections',[
 'The damage term uses smoothed losses. Pairing (ref. 60) transfers a monthly estimate to path means. U64 reports sampling uncertainty.',
 'The alternative three-term weights are 0.40, 0.30 and 0.30 for gap, volatility and tail. See U20 for the same 115 complete months.'])
 p.save()
+

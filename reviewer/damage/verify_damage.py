@@ -77,7 +77,7 @@ def write(path):
  for r in grid:common[r['year'],r['profile'],r['onset']]+=r['cross']
  assert [list(common.values()).count(n) for n in range(4)]==[5,5,5,3]
  def near(a,b):assert math.isclose(a,b,abs_tol=.000006),(a,b)
- for cat,goal in zip(('native','hourly','n10_s54'),(.626025,.659197,.942049)):near(index[1980,'A','base',cat,0,1]['share'],goal)
+ for cat,goal in zip(('native','hourly','n10_s54'),(.6243459827,.6576024674,.941557)):near(index[1980,'A','base',cat,0,1]['share'],goal)
  emit('city',outputs);emit('pairs',uni);emit('ranks',detail)
  mat=[]
  for r in read('strata.csv'):

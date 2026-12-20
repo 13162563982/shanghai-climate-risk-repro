@@ -22,7 +22,7 @@ def top(page,subtitle):
     line(42)
     text(52,70,'Upgrade Table U29. Wind–surge damage interaction',20,'Helvetica-Bold')
     text(52,92,subtitle,12,'Helvetica-Bold',teal)
-    line(555);text(52,572,'R05 model upgrade',9,c=muted);text(790,572,str(page),9,c=muted,right=True)
+    line(555);text(52,572,'R06 revised analysis',9,c=muted);text(790,572,str(page),9,c=muted,right=True)
 def note(y,*ss):
     for i,s in enumerate(ss):text(52,y+15*i,s,9.5,c=muted)
 def table(y,header,rows,widths):
@@ -71,7 +71,7 @@ note(441,'The submitted coefficient vector was (0.60, 0.40, 0.25, 0.50). The arc
 p.showPage()
 top(140,'B | Revised model with and without an extra metre of water level')
 note(112,'Annual loss in million 2019 CNY. Seed 54, ten perturbations per parent, 1945–2023. Runoff is off in every row.',
-     'The +1 m stress holds wind fixed, has no assigned probability and retains the R05 river response and terrain routes.')
+     'The +1 m stress holds wind fixed, has no assigned probability and uses the revised river response and terrain routes.')
 rows=[]
 for z in (0,1):
     for k,lab in [('all_zero','0'),('legacy_vector','V18 vector'),('all_1','1')]:

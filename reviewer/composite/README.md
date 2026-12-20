@@ -1,9 +1,0 @@
-# Fixed tail and the composite index (U28 and S27)
-
-Run python -B verify.py from the reviewer folder with Python 3.11+. Optional vector output after verification: python -B composite/draw.py (ReportLab).
-
-The submitted one-pass order uses the ranks of 306-month means in dependence/submitted.csv. v18_shift.csv is the change to the December 2050 HSI contributed by the projected CRI rule relative to a fixed tail. It is common across housing paths within each scenario. scales.json records historical derived indices and normalisation constants. Reconstructing the V18 shift or checking all archived monthly percentiles requires the author-side projections. The reviewer check recomputes the 2050 percentiles and contrasts from the supplied ranks, endpoints and shifts.
-
-R05 monthly pure path pairs come from data/index_monthly_paths.csv.gz. Strict endpoint ranks in data/index_paired_endpoints.csv.gz recover the original fixed and dynamic assignments. On each housing path, the three-component score equals 2/3 of the two-component unscaled score plus 1/3 of the normalised physical tail. Apply each definition's own base-100 denominator and a rolling mean of the physical component, using 11 warm-up months (tail.csv). Check the resulting time means and endpoints. Compute the joint index before summarising paths. support.csv gives simulated medians for the existing five-seed window and support diagnostics. These are deterministic transformations and conditional model results. No provider price records are included.
-
-The four composite_*.csv outputs are per-scenario percentiles and contrasts, monthly panels, the growth identity audit and support sensitivity. Scenarios share the same pure-price distribution. The fixed and dynamic results agree under reference and use the same origin. Monthly bands express simulation dispersion. They do not estimate uncertainty in the real housing market, a feedback loop or climate-induced repricing.

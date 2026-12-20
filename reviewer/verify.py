@@ -1,4 +1,4 @@
-"""Build and check the aggregate-only Shanghai R05 reviewer archive.
+"""Build and check the aggregate-only Shanghai R06 reviewer archive.
 
 The builder requires the author's scientific Python environment. The included
 verify.py entry uses the standard library and the numeric inputs in the archive.
@@ -482,6 +482,7 @@ def verify(root: Path, output: Path) -> dict:
     if historical_cri is not None:
         summary["historical_cri"] = historical_cri
         import runpy
+        check_profiles(root,manifest)
         summary["additional_checks"]=runpy.run_path(str(root/"upgrade_public.py"))["run"](root,manifest,output)
     principal_cfg = {"method": "primary", "catalogue": "expanded", "seed": 54, "perturbed_members": 10,
                      "scenario_id": "present_2023_baseline", "start_year": 1945}
@@ -503,319 +504,33 @@ def verify(root: Path, output: Path) -> dict:
     return summary
 
 
-def frame_csv_gzip(frame, path: Path) -> None:
-    with path.open("wb") as source, gzip.GzipFile(filename="", fileobj=source, mode="wb",
-                                                 compresslevel=6, mtime=0) as container:
-        with io.TextIOWrapper(container, encoding="utf-8", newline="") as stream:
-            frame.to_csv(stream, index=False, float_format="%.17g", lineterminator="\n")
 
-
-def expected_author_losses(frame, district: bool):
-    expected = []
-    keys = list(KEY) + (["district"] if district else [])
-    for year in YEARS:
-        eligible = frame.loc[frame.parent_year.between(year, END)].copy()
-        divisor = (eligible.perturbed_members + 1) * (END - year + 1)
-        eligible.loc[:, list(VALUES[:4])] = eligible.loc[:, list(VALUES[:4])].div(divisor, axis=0)
-        g = eligible.groupby(keys, sort=True, dropna=False)
-        result = g[list(VALUES[:4])].sum()
-        result["exposure"] = g.exposure.first()
-        civil = result.reset_index()
-        civil["start_year"] = year
-        if district:
-            civil["total_per_thousand"] = 1000.0 * civil.total / civil.exposure
-            for metric, rank_col in (("total", "absolute_rank"), ("total_per_thousand", "relative_rank")):
-                civil[rank_col] = civil.groupby(list(KEY))[metric].rank(method="min", ascending=False)
-        else:
-            civil["families"] = g.parent_event_key.nunique().to_numpy()
-            civil["wind_share"] = (civil.wind / civil.total.replace(0., float("nan")))
-        expected.extend(json.loads(civil.to_json(orient="records", double_precision=15)))
-    return expected
-
-
-def build_loss_case(work: Path, catalogue: str, staging: Path, smoke: bool):
-    import numpy as np
-    import pandas as pd
-
-    data_path = staging / "data"
-    events = pd.read_parquet(work / "loss" / f"event_{catalogue}.parquet")
-    district = pd.read_parquet(work / "loss" / f"district_{catalogue}.parquet")
-    district["district"] = district.district.map(DISTRICT_NAMES)
-    configs = events[list(KEY)].drop_duplicates().sort_values(list(KEY)).reset_index(drop=True)
-    configs["configuration"] = np.arange(len(configs))
-    names = sorted(district.district.unique())
-    if len(names) != 16:
-        raise ValueError(f"{catalogue} contains {len(names)} district labels, expected all 16")
-    if len(events) * len(names) != len(district):
-        raise ValueError(f"Expected one row per event and district for {catalogue}")
-    expected_cities = expected_author_losses(events, False) if smoke else []
-    expected_districts = expected_author_losses(district, True) if smoke else []
-    events = events.merge(configs, on=list(KEY), validate="many_to_one", sort=False)
-    district = district.merge(configs, on=list(KEY), validate="many_to_one", sort=False)
-    rows = ["configuration", "event_key"]
-    events = events.sort_values(rows)
-    district = district.sort_values(rows + ["district"])
-    expected_names = np.tile(np.asarray(names), len(events))
-    if not np.array_equal(expected_names, district.district) or not np.array_equal(
-            events[rows].to_numpy(), district.iloc[::16][rows].to_numpy()):
-        raise ValueError(f"{catalogue} has incomplete district/event coverage")
-    values = district[list(VALUES)].to_numpy().reshape(len(events), len(names)*len(VALUES))
-    block = pd.concat([events[rows].reset_index(drop=True), pd.DataFrame(values, columns=[
-        f"{name}_{col}" for name in names for col in VALUES])], axis=1)
-    event_path = data_path / f"{catalogue}_events.csv.gz"
-    district_path = data_path / f"{catalogue}_districts.csv.gz"
-    frame_csv_gzip(events[["configuration", *EVENT, *VALUES, *EXTRA]], event_path)
-    frame_csv_gzip(block, district_path)
-    result = {"name": catalogue, "event_path": event_path.relative_to(staging).as_posix(),
-              "district_path": district_path.relative_to(staging).as_posix(),
-              "members_per_family": int(events.perturbed_members.iloc[0]) + 1,
-              "configurations": configs[list(KEY)].values.tolist(),
-              "event_records": len(events), "district_event_records": len(district)}
-    return result, names, expected_cities, expected_districts
-
-
-def stage_indices(folder: Path, staging: Path, expected: dict) -> None:
-    import pandas as pd
-
-    month_paths = pd.read_parquet(folder / "audit_paths.parquet")
-    endpoints = pd.read_csv(folder / "paired_endpoints.csv")
-    all_endpoints = pd.read_csv(folder / "endpoints.csv")
-    origin_fields = [*PATH_TAG, *(f"{label}_2023" for label in SERIES)]
-    report_fields = [*PATH_TAG, *(f"{s}_{t}" for s in SERIES for t in
-                                  ("p10", "p50", "p90", "from_2023_pct", "from_sameyear_pct"))]
-    present = pd.concat([month_paths.loc[month_paths.month.eq(324), list(PATH_TAG)], endpoints[list(PATH_TAG)]])
-    covered = all_endpoints.merge(present.drop_duplicates(), on=list(PATH_TAG), how="inner", validate="one_to_one")
-    if len(covered) != len(present.drop_duplicates()):
-        raise ValueError("At least one audited index endpoint is missing in the author summary")
-    expected["index_endpoints"] = json.loads(covered[report_fields].to_json(orient="records", double_precision=15))
-    # Use the table that feeds the manuscript. The fixed-drift branch exposes
-    # only December path values, so its comparison is in index_endpoints.
-    author_months = pd.read_csv(folder / "monthly_quantiles.csv", parse_dates=["date"])
-    author_months["month"] = (author_months.date.dt.year - 2024) * 12 + author_months.date.dt.month
-    wanted = month_paths.loc[month_paths.branch.eq("dynamic_ev"), [*PATH_TAG, "month"]].drop_duplicates()
-    covered_months = author_months.merge(wanted, on=[*PATH_TAG, "month"], how="inner")
-    monthly = covered_months.pivot(index=[*PATH_TAG, "month"], columns="index", values=["p10", "p50", "p90"])
-    monthly.columns = [f"{label}_{quantile}" for quantile, label in monthly.columns]
-    if len(monthly) != len(wanted):
-        raise ValueError("Some month-path outputs have no author monthly index results")
-    expected["index_monthly"] = json.loads(monthly.reset_index().to_json(orient="records", double_precision=15))
-    frame_csv_gzip(month_paths[[*PATH_TAG, "month", "path", "CRI", "HSI"]], staging/"data/index_monthly_paths.csv.gz")
-    frame_csv_gzip(endpoints[[*PATH_TAG, "path", "CRI_last", "HSI_last", "CRI_mean", "HSI_mean"]],
-                   staging/"data/index_paired_endpoints.csv.gz")
-    covered[origin_fields].to_csv(staging / "data/index_origin_2023.csv", index=False,
-                                  float_format="%.17g", lineterminator="\n")
-    historical = pd.read_csv(folder / "history_shapley_monthly.csv")
-    historical = historical.loc[historical.branch.eq("dynamic_ev"), ["date", "CRI", "H", "E", "V", "D"]].copy()
-    historical = historical.sort_values("date").reset_index(drop=True)
-    if len(historical) != 367 or historical.iloc[0]["date"][:7] != "1993-06" or historical.iloc[-1]["date"][:7] != "2023-12":
-        raise ValueError("Expected the complete June 1993–December 2023 dynamic CRI decomposition")
-    frame_csv_gzip(historical, staging / "data/cri_historical_components.csv.gz")
-    expected["cri_history"] = {"rows": len(historical), "start": "1993-06", "end": "2023-12",
-                                "final": {key: float(historical.iloc[-1][key]) for key in ("CRI", "H", "E", "V", "D")}}
-
-
-def stage_publication_tables(work: Path, expected: dict) -> None:
-    import pandas as pd
-
-    author = work / "tables"
-    orig_profiles = {label: name for name, label in PROFILE_ID.items()}
-    for key, filename in {"cities": "city", "districts": "district", "defence": "defence",
-                          "seed_ranges": "seed_ranges"}.items():
-        frame = pd.read_csv(author / f"{filename}.csv")
-        if "profile" in frame.columns:
-            frame = frame.rename(columns={"scenario": "scenario_id"})
-            frame["profile"] = frame.profile.map(orig_profiles)
-        expected[key] = json.loads(frame.to_json(orient="records", double_precision=15))
-
-
-def stage_factorial(work: Path, staging: Path, expected: dict) -> None:
-    import pandas as pd
-    for stem, key in (("district", "factorial_districts"), ("city", "factorial_cities"),
-                      ("paired", "factorial_pairs")):
-        frame = pd.read_csv(work / "factorial" / f"{stem}.csv")
-        frame["onset"] = frame.onset.astype(float)
-        if stem == "district":
-            frame[[*FACTOR_KEY, "district", "exposure", *FACTOR_METRICS[:3]]].to_csv(
-                staging / "data/factorial_district.csv", index=False, float_format="%.17g", lineterminator="\n")
-            frame = frame[[*FACTOR_KEY,"district","total","relative","surge","total_rank","relative_rank"]]
-        if stem == "paired":
-            expected["factorial_crossings"] = {str(year): int(value) for year, value in
-                                               frame.groupby("start_year").crosses_half.sum().items()}
-        expected[key] = json.loads(frame.to_json(orient="records", double_precision=15))
-
-
-def build(work: Path, destination: Path, smoke: bool) -> None:
-    staging = work / "reviewer_pack"
-    staging.mkdir(exist_ok=True, parents=True)
-    (staging / "data").mkdir(exist_ok=True)
-    names = CATALOGUES[:2] if smoke else CATALOGUES
-    manifest = {"catalogues": [], "has_indices": not smoke, "has_factorial": not smoke, "format_version": 2}
-    expected = {"cities": [], "districts": []}
-    for name in names:
-        case, districts, cities, by_district = build_loss_case(work, name, staging, smoke)
-        if manifest.setdefault("districts", districts) != districts:
-            raise ValueError("Study district labels differ across catalogues")
-        manifest["catalogues"].append(case)
-        expected["cities"].extend(cities)
-        expected["districts"].extend(by_district)
-        print(f"Staged {name} with {case['event_records']:,} modelled events", flush=True)
-    if not smoke:
-        stage_publication_tables(work, expected)
-        stage_factorial(work, staging, expected)
-        stage_indices(work / "indices", staging, expected)
-    (staging / "expected.json").write_text(json.dumps(expected, ensure_ascii=False, allow_nan=False), "utf-8")
-    shutil.copyfile(Path(__file__), staging / "verify.py")
-    data_files = [staging / row[key] for row in manifest["catalogues"] for key in ("event_path", "district_path")]
-    if not smoke:
-        data_files.extend(staging / "data" / filename for filename in
-                          ("index_monthly_paths.csv.gz", "index_paired_endpoints.csv.gz", "index_origin_2023.csv",
-                           "factorial_district.csv", "cri_historical_components.csv.gz"))
-    if not smoke:
-        import upgrade_public
-        data_files.extend(upgrade_public.stage(ROOT,work,staging))
-        manifest["format_version"]=3
-        manifest["frequency_note"]="Archive frequency is 1/(81 * members per family). Annual losses use the parent window length (79, 44 or 29 years) and divide by member count."
-    members = [*data_files, staging / "expected.json", staging / "verify.py"]
-    manifest["files"] = [{"path": item.relative_to(staging).as_posix(), "bytes": item.stat().st_size,
-                          "sha256": file_digest(item)} for item in members]
-    (staging / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", "utf-8")
-    readme = REVIEWER_README if not smoke else "# Draft verification for the native and hourly loss files.\n"
-    (staging / "README.md").write_text(readme, "utf-8")
-    members.extend([staging / "manifest.json", staging / "README.md"])
-    destination.parent.mkdir(exist_ok=True, parents=True)
-    temp_zip = destination.with_suffix(".zip.part")
-    with zipfile.ZipFile(temp_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
-        for item in sorted(members):
-            name = item.relative_to(staging).as_posix()
-            info = zipfile.ZipInfo(name)
-            info.compress_type = zipfile.ZIP_STORED if item.suffix == ".gz" else zipfile.ZIP_DEFLATED
-            with item.open("rb") as source, archive.open(info, "w") as sink:
-                shutil.copyfileobj(source, sink)
-    temp_zip.replace(destination)
-    print(f"{destination} ({destination.stat().st_size:,} bytes)", flush=True)
-
-
-def test_archive(destination: Path, workspace: Path) -> None:
-    workspace.mkdir(exist_ok=True, parents=True)
-    disable_network = (
-        "import runpy, sys\n"
-        "def reject_network(event, details):\n"
-        "    if event.startswith('socket.'):\n"
-        "        raise OSError('Network disabled for reviewer verification')\n"
-        "sys.addaudithook(reject_network)\n"
-        "sys.argv = sys.argv[1:]\n"
-        "runpy.run_path(sys.argv[0], run_name='__main__')\n"
-    )
-    result_dirs = []
-    checks = []
-    for relative in ("ascii", "中文 路径/较深 文件夹/审稿"):
-        folder = workspace / relative
-        with zipfile.ZipFile(destination) as archive:
-            members = archive.namelist()
-            assert all(not Path(member).is_absolute() and ".." not in Path(member).parts for member in members)
-            archive.extractall(folder)
-        output = folder / "recomputed"
-        cwd = workspace if relative == "ascii" else folder
-        command = [sys.executable, "-I", "-B", "-X", "utf8", "-c", disable_network,
-                   str(folder / "verify.py"), "--output", str(output)]
-        result = subprocess.run(command, cwd=cwd, check=True, capture_output=True, text=True, encoding="utf-8")
-        result_dirs.append(output)
-        checks.append({"path": relative, "status": "passed", "stdout": json.loads(result.stdout)})
-    first, second = result_dirs
-    names = sorted(item.name for item in first.iterdir() if item.is_file())
-    same = {name: file_digest(first / name) for name in names}
-    if any(file_digest(second / name) != digest for name, digest in same.items()):
-        raise ValueError("Recomputed tables differ between relocated reviewer archive tests")
-    corrupt_copy = workspace / "input-corruption-check"
-    with zipfile.ZipFile(destination) as archive:
-        archive.extractall(corrupt_copy)
-    manifest = json.loads((corrupt_copy / "manifest.json").read_text("utf-8"))
-    name = manifest["catalogues"][0]["event_path"]
-    with (corrupt_copy / name).open("r+b") as stream:
-        start = stream.read(1)
-        stream.seek(0)
-        stream.write(bytes([start[0] ^ 0x10]))
-    failed = subprocess.run([sys.executable, "-I", "-B", "-X", "utf8", "-c", disable_network,
-                             str(corrupt_copy / "verify.py")], cwd=workspace,
-                            capture_output=True, text=True, encoding="utf-8")
-    if failed.returncode == 0 or f"Invalid input {name}: expected SHA-256" not in failed.stderr:
-        raise RuntimeError("The corrupt archival input was not flagged by its file name and checksum")
-    result = {"archive_sha256": file_digest(destination), "relocated": checks, "identical_outputs": same,
-              "corruption": {"path": name, "status": "flagged by file name and SHA-256"}}
-    (workspace / "reviewer_verification_receipt.json").write_text(json.dumps(result, indent=2, ensure_ascii=False)
-                                                               + "\n", "utf-8")
-    print(f"Verified {len(names)} identical outputs from two locations and rejected corrupt {name}")
-
-
-REVIEWER_README = """# Shanghai typhoon risk R05 reviewer reproduction
-
-Extract this archive and run `python -B verify.py` with Python 3.11 or newer.
-The entry point needs the standard library and has no network calls. It writes
-recomputed CSV tables to `recomputed` and checks key numeric summaries against
-independently aggregated author outputs. Read `manifest.json` for SHA-256
-checksums, the catalogue names, and the mapping from configuration numbers to
-catalogue, seed, member count, scenario, loss method and defence profile.
-
-The compressed inputs contain event-level city results and district aggregates
-across the native, hourly and 5-seed by 3-size perturbation catalogues. They contain
-no building-level inventory, addresses, claims or listing records. The verifier
-checks all supplied event weights, the 16-district sums and compound loss
-accounting. It recomputes annual wind and surge components, district rankings and
-A/B/C contrasts for 1945–2023, 1980–2023 and 1995–2023. Costs use 2019 CNY. The
-surge contribution includes the joint adjustment. An event receives the parent's
-window-specific annual frequency divided by its archived number of members.
-The three profiles represent open boundaries, the idealised coastal crest,
-and the added idealised Huangpu protection.
-
-The open-profile factorial study uses annual district aggregates as its starting
-point for all 162 catalogue-by-window, propagation, wind onset and damage curve
-combinations on the matched four-use portfolio. The verifier recomputes relative
-losses per thousand, ordinal ranks, city shares, 54 paired changes in percentage
-points and strict upward crossings of half the total. The nine primary groups
-are also checked against the event-level reconstruction.
-
-See ACCESS.md and sources.csv for source locators and access restrictions.
-The verifier also runs cri/verify_cri.py on 372 processed monthly inputs, reconstructs
-the damage multiplier and monthly CRI, reruns the 24-order attribution, computes annual
-model/bulletin contrasts and retrospective fold errors, and runs the independent
-coupling, river-response, valuation and frequency/severity checks. See the module READMEs for their inputs.
-
-The archive includes aggregate housing-model diagnostics used in the revision:
-price-only correlation intervals for 6-, 12- and 24-month moving blocks, current
-145-month serial-dependence statistics, fixed-origin holdout scores, parameter
-bootstrap summaries, and fit-convergence and boundary counts. These are derived
-summaries; restricted provider price records are not included and cannot be
-reconstructed from this archive.
-
-The package also provides the 1993–2023 monthly CRI and its H/E/V/D decomposition.
-The verifier checks that the four Shapley contributions reconstruct each index value,
-that the monthly dates are continuous, and that the December 2023 anchor matches the
-reported value. The decomposition is a historical output series, not a substitute for
-the upstream population, hazard and land-cover inputs used to estimate it.
-
-The index inputs are paired simulated paths. The verifier recomputes monthly
-quantiles for the pure housing alternative in the dynamic scenario and December
-2050 quantiles for its fixed hazard drift counterpart. It recomputes matched
-500-path index endpoints for the pure, fixed and dynamic tail-loss alternatives
-and their changes relative to the December 2023 index anchors and the 2050
-reference. The December 2023 anchors are frozen model inputs. CCHI for each
-path is the square root of the product of CRI and HSI.
-
-The tabular outputs support independent reconstruction of the plotted loss
-and index estimates. Wind-field, inundation and building-level loss generation,
-housing-price model estimation, forest plots or map production, and the complete
-stochastic uncertainty experiments require the author environment and inputs.
-Read the main paper and Supplementary Information for the data sources,
-limitations and geographic scope. The included model output tables contain
-derived summaries for reproducibility.
-"""
-
+def check_profiles(root,manifest):
+    import csv,gzip,math
+    from collections import defaultdict
+    with (root/'validation/variants.csv').open(encoding='utf-8-sig') as f: controls=list(csv.DictReader(f))
+    if len(controls)!=372:raise ValueError('U62: incomplete history')
+    for cat,label,den in [('native','hist',1),('n10_s54','synth',11)]:
+        group=next(c for c in manifest['catalogues'] if c['name']==cat)
+        totals=defaultdict(float)
+        with gzip.open(root/group['event_path'],'rt',encoding='utf-8-sig') as f:
+            for row in csv.DictReader(f):
+                cfg=group['configurations'][int(row['configuration'])]
+                if cfg[3] in ('hist_replay','present_2023_baseline') and cfg[4]=='primary':
+                    totals[int(row['year']),int(row['month']),cfg[5]]+=float(row['total'])/den
+        for i,r in enumerate(controls):
+            if r['date']!=f'{1993+i//12}-{i%12+1:02}-01':raise ValueError('U62 calendar mismatch')
+            for short,prof in zip('ABC',['nodef','coastal_crest_only','full_defence']):
+                if not math.isclose(totals[1993+i//12,i%12+1,prof],float(r[short+'_'+label]),rel_tol=1e-12,abs_tol=.0001):
+                    raise ValueError('U62 event mismatch: '+label+short+' '+r['date'])
+    print('U62 event histories aligned with 372 months and six series.',flush=True)
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     if Path(__file__).name == "verify.py":
         parser.add_argument("--output", type=Path, default=Path(__file__).parent / "recomputed")
         args = parser.parse_args()
+        if not __debug__: raise RuntimeError("Run without -O to retain validation checks")
         verify(Path(__file__).parent, args.output)
         import runpy
         root = Path(__file__).resolve().parent
@@ -896,18 +611,9 @@ def main() -> None:
         tables = runpy.run_path(str(root / "synthesis/verify_synthesis.py"))
         tables["write"](args.output)
         print("Verified assumptions and conditional results.", flush=True)
-    else:
-        parser.add_argument("--work", type=Path, default=ROOT / "model_upgrade/run")
-        parser.add_argument("--output", type=Path, default=ROOT /
-                            "model_upgrade/edition/submission/R05_upgrade_reviewer_reproduction.zip")
-        parser.add_argument("--smoke", action="store_true")
-        parser.add_argument("--test", action="store_true")
-        args = parser.parse_args()
-        destination, work = args.output.resolve(), args.work.resolve()
-        build(work, destination, args.smoke)
-        if args.test:
-            test_archive(destination, work / ("reviewer_smoke_test" if args.smoke else "reviewer_migration_tests"))
+        subprocess.run([sys.executable,"-B",str(root/"district_age.py")],cwd=root,check=True)
+        subprocess.run([sys.executable,"-B",str(root/"physics/verify.py")],cwd=root/"physics",check=True)
+        subprocess.run([sys.executable,"-B",str(root/"indices/verify.py")],cwd=root/"indices",check=True)
+        subprocess.run([sys.executable,"-B",str(root/"sources/verify.py")],cwd=root/"sources",check=True)
 
-
-if __name__ == "__main__":
-    main()
+if __name__=="__main__":main()

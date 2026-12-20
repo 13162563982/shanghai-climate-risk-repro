@@ -47,6 +47,6 @@ def write(out):
   bracket='above_at_zero' if first==0 else ('not_reached' if first is None else f'{first-1}-{first}')
   cross.append(dict(**meta,bracket_cm=bracket,first_cm=first,share60=rows[-41]['wind_pct'],share100=rows[-1]['wind_pct']))
  assert len(rows)==15453 and len(district)==14688
- assert [r['first_cm'] for r in cross if r['start']==1980 and r['profile']=='A' and r['catalogue'] in ('native','hourly','n10_s54')]==[22,None,18]
+ assert [r['first_cm'] for r in cross if r['start']==1980 and r['profile']=='A' and r['catalogue'] in ('native','hourly','n10_s54')]==[22,None,17]
  save('stage_city.csv',rows);save('stage_brackets.csv',cross);save('stage_district.csv',district)
 if __name__=='__main__':write(D.parent/'recomputed')

@@ -94,7 +94,7 @@ def cost_table():
     member=r'program\excel\C1902.xls'
     local=sources/'Shanghai_yearbook2020_C1902.xls'
     if not local.exists():
-        local.write_bytes(subprocess.check_output([r'C:\Program Files\7-Zip\7z.exe','x','-so',str(ISO),member]))
+        local.write_bytes(subprocess.check_output(['7z.exe','x','-so',str(ISO),member]))
     # Read the original BIFF worksheet independently of third-party unit-cost estimates.
     yearbook=xlrd.open_workbook(str(local)).sheet_by_index(0)
     assert yearbook.cell_value(2,4)==2019

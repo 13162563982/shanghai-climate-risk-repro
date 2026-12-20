@@ -41,7 +41,7 @@ def run(root,manifest,out):
             errors.append(dict(start=start,end=end,profile=k,n=len(e),zero=obs.count(0),mean=st.fmean(e),
                 rmse=math.sqrt(ss/len(e)),R2=1-ss/sum((b-st.fmean(obs))**2 for b in obs),max_year=r[max(range(len(e)),key=lambda i:abs(e[i]))]['year'],max_share_pct=100*max(t*t for t in e)/ss))
     save(out/'annual_cross_scope.csv',errors)
-    if len(ann)!=29 or errors[0]['n']!=18 or errors[0]['zero']!=6 or abs(errors[0]['rmse']-667.91223)>.0001:raise ValueError('Annual data mismatch')
+    if len(ann)!=29 or errors[0]['n']!=18 or errors[0]['zero']!=6 or any(abs(a['rmse']-float(b['rmse_million_2019_CNY']))>.0001 or abs(a['mean']-float(b['bias_million_2019_CNY']))>.0001 or a['profile']!=b['profile'] for a,b in zip(errors,read(root/'comparison/scores.csv'),strict=True)):raise ValueError('Annual data mismatch')
     fold=list(read(root/'data/folds.csv'))
     r={'n':len(fold),'origins':len(set(x['origin'] for x in fold))}
     for key in ['p50','persistence']:
@@ -154,3 +154,4 @@ def stage(base,work,staging):
     add(F/'citations/source_locations.csv','sources.csv')
     add(F/'release_access.md','ACCESS.md')
     return files
+

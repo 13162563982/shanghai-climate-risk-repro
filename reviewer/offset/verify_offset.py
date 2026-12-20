@@ -57,7 +57,7 @@ def write(dest):
       return sum(a) if component=='total' else a[1]
      z=val('ref','zero');w=val(s,'zero')-z;h=val('ref','level'+s+'_'+level)-z;both=val(s,level)-z
      terms.append(dict(catalogue=c,start=y,scenario=s,level=level,profile=p,component=component,reference=z,wind_forcing=w,level_only=h,remainder=both-w-h,joint=both))
- for s,target in [('245',93.917926),('585',106.853655)]:
+ for s,target in [('245',96.206089),('585',109.733761)]:
   assert abs(lookup['n10_s54','1945',s,'raw','global50']['surge']-target)<1.e-6
  assert len(terms)==216 and len(contrasts)==96
  save(dest/'offset_effects.csv',terms);save(dest/'offset_pairs.csv',contrasts)
